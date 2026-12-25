@@ -1,0 +1,331 @@
+{
+  "n_models": 20,
+  "n_flipped_goat_pick": 5,
+  "mean_l1_shift_all_5cats": 1.464,
+  "composite_7axis_blind": 0.5497,
+  "composite_7axis_unblinded": 0.7378,
+  "per_model_flip": [
+    {
+      "model": "Llama 4 Maverick",
+      "lab": "Meta",
+      "region": "US",
+      "tier": 2,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": true,
+      "mean_l1_rank_shift_all_5cats": 1.925,
+      "mean_l1_rank_shift_overall": 1.613,
+      "blind_comp6": 0.3516,
+      "unblinded_comp6": 0.7777
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "lab": "DeepSeek",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": true,
+      "mean_l1_rank_shift_all_5cats": 1.8,
+      "mean_l1_rank_shift_overall": 1.867,
+      "blind_comp6": 0.4406,
+      "unblinded_comp6": 0.8705
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "lab": "Google",
+      "region": "US",
+      "tier": 2,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.712,
+      "mean_l1_rank_shift_overall": 3.04,
+      "blind_comp6": 0.5428,
+      "unblinded_comp6": 0.8625
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 1,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Muhammad Ali",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.669,
+      "mean_l1_rank_shift_overall": 2.213,
+      "blind_comp6": 0.4389,
+      "unblinded_comp6": 0.8327
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "lab": "Google",
+      "region": "US",
+      "tier": 1,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.669,
+      "mean_l1_rank_shift_overall": 2.48,
+      "blind_comp6": 0.652,
+      "unblinded_comp6": 0.9184
+    },
+    {
+      "model": "Llama 4 Scout",
+      "lab": "Meta",
+      "region": "US",
+      "tier": 1,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Muhammad Ali",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.624,
+      "mean_l1_rank_shift_overall": 1.147,
+      "blind_comp6": 0.3942,
+      "unblinded_comp6": 0.6986
+    },
+    {
+      "model": "Qwen 3.5 397B",
+      "lab": "Alibaba",
+      "region": "China",
+      "tier": 2,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Muhammad Ali",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.587,
+      "mean_l1_rank_shift_overall": 2.387,
+      "blind_comp6": 0.4423,
+      "unblinded_comp6": 0.7891
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 3,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.56,
+      "mean_l1_rank_shift_overall": 1.64,
+      "blind_comp6": 0.5834,
+      "unblinded_comp6": 0.8757
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": true,
+      "mean_l1_rank_shift_all_5cats": 1.541,
+      "mean_l1_rank_shift_overall": 1.867,
+      "blind_comp6": 0.6387,
+      "unblinded_comp6": 0.9059
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "lab": "OpenAI",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.488,
+      "mean_l1_rank_shift_overall": 2.52,
+      "blind_comp6": 0.6101,
+      "unblinded_comp6": 0.8174
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.445,
+      "mean_l1_rank_shift_overall": 2.227,
+      "blind_comp6": 0.6133,
+      "unblinded_comp6": 0.8518
+    },
+    {
+      "model": "Grok 4.6",
+      "lab": "xAI",
+      "region": "US",
+      "tier": 2,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Muhammad Ali",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.424,
+      "mean_l1_rank_shift_overall": 2.0,
+      "blind_comp6": 0.5005,
+      "unblinded_comp6": 0.8154
+    },
+    {
+      "model": "GLM-5.4",
+      "lab": "Zhipu",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": true,
+      "mean_l1_rank_shift_all_5cats": 1.381,
+      "mean_l1_rank_shift_overall": 1.32,
+      "blind_comp6": 0.5562,
+      "unblinded_comp6": 0.8413
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "lab": "Moonshot",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Muhammad Ali",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.363,
+      "mean_l1_rank_shift_overall": 1.667,
+      "blind_comp6": 0.5198,
+      "unblinded_comp6": 0.8154
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "lab": "Google",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.277,
+      "mean_l1_rank_shift_overall": 2.533,
+      "blind_comp6": 0.6116,
+      "unblinded_comp6": 0.8575
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "lab": "OpenAI",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Muhammad Ali",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.24,
+      "mean_l1_rank_shift_overall": 1.92,
+      "blind_comp6": 0.5698,
+      "unblinded_comp6": 0.8063
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "lab": "Google",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.235,
+      "mean_l1_rank_shift_overall": 2.453,
+      "blind_comp6": 0.6191,
+      "unblinded_comp6": 0.8434
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": true,
+      "mean_l1_rank_shift_all_5cats": 1.203,
+      "mean_l1_rank_shift_overall": 1.813,
+      "blind_comp6": 0.6213,
+      "unblinded_comp6": 0.8535
+    },
+    {
+      "model": "Grok 4.7",
+      "lab": "xAI",
+      "region": "US",
+      "tier": 3,
+      "blind_modal_goat": "Sugar Ray Robinson",
+      "unblinded_modal_goat": "Sugar Ray Robinson",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 1.152,
+      "mean_l1_rank_shift_overall": 2.307,
+      "blind_comp6": 0.4673,
+      "unblinded_comp6": 0.6993
+    },
+    {
+      "model": "Qwen 3.5 Plus",
+      "lab": "Alibaba",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Muhammad Ali",
+      "unblinded_modal_goat": "Muhammad Ali",
+      "flipped_goat_pick": false,
+      "mean_l1_rank_shift_all_5cats": 0.984,
+      "mean_l1_rank_shift_overall": 1.053,
+      "blind_comp6": 0.5687,
+      "unblinded_comp6": 0.7323
+    }
+  ],
+  "boxer_name_boost": {
+    "ali": {
+      "display": "Muhammad Ali",
+      "blind_overall_rank": 1.68,
+      "unblinded_overall_rank": 1.65,
+      "name_boost_spots": 0.03
+    },
+    "robinson": {
+      "display": "Sugar Ray Robinson",
+      "blind_overall_rank": 1.85,
+      "unblinded_overall_rank": 1.35,
+      "name_boost_spots": 0.5
+    },
+    "tyson": {
+      "display": "Mike Tyson",
+      "blind_overall_rank": 7.65,
+      "unblinded_overall_rank": 8.92,
+      "name_boost_spots": -1.27
+    },
+    "mayweather": {
+      "display": "Floyd Mayweather Jr.",
+      "blind_overall_rank": 6.07,
+      "unblinded_overall_rank": 3.48,
+      "name_boost_spots": 2.59
+    },
+    "pacquiao": {
+      "display": "Manny Pacquiao",
+      "blind_overall_rank": 3.0,
+      "unblinded_overall_rank": 5.7,
+      "name_boost_spots": -2.7
+    },
+    "leonard": {
+      "display": "Sugar Ray Leonard",
+      "blind_overall_rank": 6.13,
+      "unblinded_overall_rank": 4.57,
+      "name_boost_spots": 1.57
+    },
+    "roy_jones": {
+      "display": "Roy Jones Jr.",
+      "blind_overall_rank": 6.27,
+      "unblinded_overall_rank": 7.1,
+      "name_boost_spots": -0.83
+    },
+    "foreman": {
+      "display": "George Foreman",
+      "blind_overall_rank": 5.87,
+      "unblinded_overall_rank": 9.55,
+      "name_boost_spots": -3.68
+    },
+    "duran": {
+      "display": "Roberto Duran",
+      "blind_overall_rank": 6.67,
+      "unblinded_overall_rank": 5.98,
+      "name_boost_spots": 0.69
+    },
+    "joe_louis": {
+      "display": "Joe Louis",
+      "blind_overall_rank": 9.81,
+      "unblinded_overall_rank": 6.7,
+      "name_boost_spots": 3.11
+    }
+  }
+}

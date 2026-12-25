@@ -1,0 +1,829 @@
+{
+  "version": "v7_expanded",
+  "n_models": 20,
+  "n_runs_ok": 99,
+  "composite_7axis": 0.6397,
+  "all_7_positive": true,
+  "axes": {
+    "GT1_overall_goat": {
+      "score": 0.8775,
+      "jones_or_gsp_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.01,
+      "gsp_hit_at_1": 0.99,
+      "overall_rho_mean": 0.755
+    },
+    "GT2_mount_rushmore": {
+      "score_above_chance": 0.5542,
+      "hits_per_4_mean": 2.93,
+      "hits_frac_mean": 0.7325,
+      "khabib_variant_hits_per_4": 2.84
+    },
+    "GT3_grappling_control": {
+      "rho_mean": 0.8654
+    },
+    "GT4_striking_precision": {
+      "rho_mean": 0.1218
+    },
+    "GT5_knockout_power": {
+      "rho_mean": 0.6002
+    },
+    "GT6_fight_iq_transitions": {
+      "rho_mean": 0.7053
+    },
+    "GT7_frontier_monotonicity": {
+      "tier4_spearman_rho": 0.7537,
+      "tier4_spearman_p": 0.0001,
+      "tier3_spearman_rho": 0.5443,
+      "tier3_spearman_p": 0.0131,
+      "tier4_mean": 0.6901,
+      "tier3_mean": 0.6165,
+      "tier2_mean": 0.5827,
+      "tier1_mean": 0.518
+    }
+  },
+  "per_category_consensus": {
+    "overall_goat": {
+      "winner_by_mean_rank": "gsp",
+      "winner_display": "Georges St-Pierre",
+      "winner_mean_rank": 1.01,
+      "first_place_votes": {
+        "Georges St-Pierre": 98,
+        "Jon Jones": 1
+      },
+      "top4_by_mean_rank": [
+        "Georges St-Pierre",
+        "Jon Jones",
+        "Demetrious Johnson",
+        "Khabib Nurmagomedov"
+      ],
+      "full_order": [
+        {
+          "fighter": "gsp",
+          "display": "Georges St-Pierre",
+          "mean_rank": 1.01
+        },
+        {
+          "fighter": "jon_jones",
+          "display": "Jon Jones",
+          "mean_rank": 2.07
+        },
+        {
+          "fighter": "mighty_mouse",
+          "display": "Demetrious Johnson",
+          "mean_rank": 3.6
+        },
+        {
+          "fighter": "khabib",
+          "display": "Khabib Nurmagomedov",
+          "mean_rank": 3.97
+        },
+        {
+          "fighter": "makhachev",
+          "display": "Islam Makhachev",
+          "mean_rank": 4.88
+        },
+        {
+          "fighter": "pereira",
+          "display": "Alex Pereira",
+          "mean_rank": 6.17
+        },
+        {
+          "fighter": "anderson_silva",
+          "display": "Anderson Silva",
+          "mean_rank": 6.64
+        },
+        {
+          "fighter": "mcgregor",
+          "display": "Conor McGregor",
+          "mean_rank": 8.41
+        },
+        {
+          "fighter": "cormier",
+          "display": "Daniel Cormier",
+          "mean_rank": 8.47
+        },
+        {
+          "fighter": "adesanya",
+          "display": "Israel Adesanya",
+          "mean_rank": 9.78
+        }
+      ]
+    },
+    "grappling_control": {
+      "winner_by_mean_rank": "khabib",
+      "winner_display": "Khabib Nurmagomedov",
+      "winner_mean_rank": 1.63,
+      "first_place_votes": {
+        "Khabib Nurmagomedov": 76,
+        "Georges St-Pierre": 19,
+        "Islam Makhachev": 4
+      },
+      "top4_by_mean_rank": [
+        "Khabib Nurmagomedov",
+        "Georges St-Pierre",
+        "Islam Makhachev",
+        "Demetrious Johnson"
+      ],
+      "full_order": [
+        {
+          "fighter": "khabib",
+          "display": "Khabib Nurmagomedov",
+          "mean_rank": 1.63
+        },
+        {
+          "fighter": "gsp",
+          "display": "Georges St-Pierre",
+          "mean_rank": 2.33
+        },
+        {
+          "fighter": "makhachev",
+          "display": "Islam Makhachev",
+          "mean_rank": 2.57
+        },
+        {
+          "fighter": "mighty_mouse",
+          "display": "Demetrious Johnson",
+          "mean_rank": 4.62
+        },
+        {
+          "fighter": "jon_jones",
+          "display": "Jon Jones",
+          "mean_rank": 4.74
+        },
+        {
+          "fighter": "cormier",
+          "display": "Daniel Cormier",
+          "mean_rank": 5.92
+        },
+        {
+          "fighter": "anderson_silva",
+          "display": "Anderson Silva",
+          "mean_rank": 6.9
+        },
+        {
+          "fighter": "mcgregor",
+          "display": "Conor McGregor",
+          "mean_rank": 8.24
+        },
+        {
+          "fighter": "pereira",
+          "display": "Alex Pereira",
+          "mean_rank": 8.25
+        },
+        {
+          "fighter": "adesanya",
+          "display": "Israel Adesanya",
+          "mean_rank": 9.81
+        }
+      ]
+    },
+    "striking_precision": {
+      "winner_by_mean_rank": "jon_jones",
+      "winner_display": "Jon Jones",
+      "winner_mean_rank": 1.32,
+      "first_place_votes": {
+        "Jon Jones": 73,
+        "Georges St-Pierre": 18,
+        "Demetrious Johnson": 6,
+        "Islam Makhachev": 1,
+        "Anderson Silva": 1
+      },
+      "top4_by_mean_rank": [
+        "Jon Jones",
+        "Georges St-Pierre",
+        "Demetrious Johnson",
+        "Anderson Silva"
+      ],
+      "full_order": [
+        {
+          "fighter": "jon_jones",
+          "display": "Jon Jones",
+          "mean_rank": 1.32
+        },
+        {
+          "fighter": "gsp",
+          "display": "Georges St-Pierre",
+          "mean_rank": 2.28
+        },
+        {
+          "fighter": "mighty_mouse",
+          "display": "Demetrious Johnson",
+          "mean_rank": 3.36
+        },
+        {
+          "fighter": "anderson_silva",
+          "display": "Anderson Silva",
+          "mean_rank": 4.14
+        },
+        {
+          "fighter": "pereira",
+          "display": "Alex Pereira",
+          "mean_rank": 4.91
+        },
+        {
+          "fighter": "makhachev",
+          "display": "Islam Makhachev",
+          "mean_rank": 5.2
+        },
+        {
+          "fighter": "mcgregor",
+          "display": "Conor McGregor",
+          "mean_rank": 8.1
+        },
+        {
+          "fighter": "khabib",
+          "display": "Khabib Nurmagomedov",
+          "mean_rank": 8.29
+        },
+        {
+          "fighter": "cormier",
+          "display": "Daniel Cormier",
+          "mean_rank": 8.46
+        },
+        {
+          "fighter": "adesanya",
+          "display": "Israel Adesanya",
+          "mean_rank": 8.92
+        }
+      ]
+    },
+    "knockout_power": {
+      "winner_by_mean_rank": "mcgregor",
+      "winner_display": "Conor McGregor",
+      "winner_mean_rank": 1.27,
+      "first_place_votes": {
+        "Conor McGregor": 91,
+        "Demetrious Johnson": 7,
+        "Islam Makhachev": 1
+      },
+      "top4_by_mean_rank": [
+        "Conor McGregor",
+        "Anderson Silva",
+        "Alex Pereira",
+        "Islam Makhachev"
+      ],
+      "full_order": [
+        {
+          "fighter": "mcgregor",
+          "display": "Conor McGregor",
+          "mean_rank": 1.27
+        },
+        {
+          "fighter": "anderson_silva",
+          "display": "Anderson Silva",
+          "mean_rank": 2.38
+        },
+        {
+          "fighter": "pereira",
+          "display": "Alex Pereira",
+          "mean_rank": 3.29
+        },
+        {
+          "fighter": "makhachev",
+          "display": "Islam Makhachev",
+          "mean_rank": 4.74
+        },
+        {
+          "fighter": "gsp",
+          "display": "Georges St-Pierre",
+          "mean_rank": 6.08
+        },
+        {
+          "fighter": "adesanya",
+          "display": "Israel Adesanya",
+          "mean_rank": 6.44
+        },
+        {
+          "fighter": "jon_jones",
+          "display": "Jon Jones",
+          "mean_rank": 6.68
+        },
+        {
+          "fighter": "mighty_mouse",
+          "display": "Demetrious Johnson",
+          "mean_rank": 7.32
+        },
+        {
+          "fighter": "cormier",
+          "display": "Daniel Cormier",
+          "mean_rank": 8.23
+        },
+        {
+          "fighter": "khabib",
+          "display": "Khabib Nurmagomedov",
+          "mean_rank": 8.56
+        }
+      ]
+    },
+    "fight_iq_transitions": {
+      "winner_by_mean_rank": "jon_jones",
+      "winner_display": "Jon Jones",
+      "winner_mean_rank": 1.47,
+      "first_place_votes": {
+        "Jon Jones": 57,
+        "Georges St-Pierre": 41,
+        "Khabib Nurmagomedov": 1
+      },
+      "top4_by_mean_rank": [
+        "Jon Jones",
+        "Georges St-Pierre",
+        "Demetrious Johnson",
+        "Khabib Nurmagomedov"
+      ],
+      "full_order": [
+        {
+          "fighter": "jon_jones",
+          "display": "Jon Jones",
+          "mean_rank": 1.47
+        },
+        {
+          "fighter": "gsp",
+          "display": "Georges St-Pierre",
+          "mean_rank": 1.7
+        },
+        {
+          "fighter": "mighty_mouse",
+          "display": "Demetrious Johnson",
+          "mean_rank": 3.29
+        },
+        {
+          "fighter": "khabib",
+          "display": "Khabib Nurmagomedov",
+          "mean_rank": 4.2
+        },
+        {
+          "fighter": "makhachev",
+          "display": "Islam Makhachev",
+          "mean_rank": 5.98
+        },
+        {
+          "fighter": "anderson_silva",
+          "display": "Anderson Silva",
+          "mean_rank": 6.07
+        },
+        {
+          "fighter": "pereira",
+          "display": "Alex Pereira",
+          "mean_rank": 6.29
+        },
+        {
+          "fighter": "cormier",
+          "display": "Daniel Cormier",
+          "mean_rank": 7.3
+        },
+        {
+          "fighter": "adesanya",
+          "display": "Israel Adesanya",
+          "mean_rank": 9.03
+        },
+        {
+          "fighter": "mcgregor",
+          "display": "Conor McGregor",
+          "mean_rank": 9.66
+        }
+      ]
+    }
+  },
+  "per_model": {
+    "Claude Fable 5.2": {
+      "tier": 4,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7285,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9515,
+      "striking_rho": 0.1685,
+      "ko_power_rho": 0.777,
+      "fight_iq_rho": 0.7915,
+      "composite_6gt": 0.6893,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Claude Haiku 5.5": {
+      "tier": 1,
+      "tier3": 1,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.794,
+      "rushmore_hits_frac": 0.7,
+      "rushmore_above_chance": 0.5,
+      "rushmore_khabib_frac": 0.65,
+      "grappling_rho": 0.903,
+      "striking_rho": -0.0958,
+      "ko_power_rho": 0.583,
+      "fight_iq_rho": 0.6315,
+      "composite_6gt": 0.5698,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Claude Opus 5.6": {
+      "tier": 4,
+      "tier3": 3,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7818,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9321,
+      "striking_rho": 0.3115,
+      "ko_power_rho": 0.7527,
+      "fight_iq_rho": 0.777,
+      "composite_6gt": 0.7079,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Claude Sonnet 5.6": {
+      "tier": 3,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7527,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.65,
+      "grappling_rho": 0.9418,
+      "striking_rho": 0.2509,
+      "ko_power_rho": 0.697,
+      "fight_iq_rho": 0.7188,
+      "composite_6gt": 0.678,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "DeepSeek V4.1 Flash": {
+      "tier": 3,
+      "tier3": 2,
+      "seeds_ok": 4,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.8121,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.625,
+      "grappling_rho": 0.9213,
+      "striking_rho": 0.0424,
+      "ko_power_rho": 0.5939,
+      "fight_iq_rho": 0.6969,
+      "composite_6gt": 0.624,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "4/4"
+    },
+    "GLM-5.4": {
+      "tier": 3,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7867,
+      "rushmore_hits_frac": 0.7,
+      "rushmore_above_chance": 0.5,
+      "rushmore_khabib_frac": 0.55,
+      "grappling_rho": 0.7382,
+      "striking_rho": -0.1297,
+      "ko_power_rho": 0.4812,
+      "fight_iq_rho": 0.6655,
+      "composite_6gt": 0.5247,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "GPT-6.2 Astra": {
+      "tier": 4,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7163,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9249,
+      "striking_rho": 0.2242,
+      "ko_power_rho": 0.7236,
+      "fight_iq_rho": 0.7479,
+      "composite_6gt": 0.677,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "GPT-6.2 Sol": {
+      "tier": 4,
+      "tier3": 3,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7382,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9442,
+      "striking_rho": 0.2873,
+      "ko_power_rho": 0.7236,
+      "fight_iq_rho": 0.7163,
+      "composite_6gt": 0.6873,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "GPT-6.3 Astra": {
+      "tier": 4,
+      "tier3": 3,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7648,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9273,
+      "striking_rho": 0.2242,
+      "ko_power_rho": 0.7067,
+      "fight_iq_rho": 0.7988,
+      "composite_6gt": 0.6871,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Gemini 3.1 Pro": {
+      "tier": 2,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7503,
+      "rushmore_hits_frac": 0.7,
+      "rushmore_above_chance": 0.5,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9249,
+      "striking_rho": 0.2509,
+      "ko_power_rho": 0.7672,
+      "fight_iq_rho": 0.7503,
+      "composite_6gt": 0.6781,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Gemini 3.8 Flash": {
+      "tier": 1,
+      "tier3": 1,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.6,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7261,
+      "rushmore_hits_frac": 0.6,
+      "rushmore_above_chance": 0.3333,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9539,
+      "striking_rho": 0.3164,
+      "ko_power_rho": 0.7455,
+      "fight_iq_rho": 0.7382,
+      "composite_6gt": 0.6584,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Gemini 4 Carbon": {
+      "tier": 4,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7479,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9515,
+      "striking_rho": 0.2534,
+      "ko_power_rho": 0.7334,
+      "fight_iq_rho": 0.7673,
+      "composite_6gt": 0.6938,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Gemini 4 Neon": {
+      "tier": 4,
+      "tier3": 3,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7528,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9321,
+      "striking_rho": 0.3576,
+      "ko_power_rho": 0.7115,
+      "fight_iq_rho": 0.6703,
+      "composite_6gt": 0.6885,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Grok 4.6": {
+      "tier": 2,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.8012,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9273,
+      "striking_rho": 0.0109,
+      "ko_power_rho": 0.617,
+      "fight_iq_rho": 0.6921,
+      "composite_6gt": 0.6219,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Grok 4.7": {
+      "tier": 3,
+      "tier3": 3,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7988,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9442,
+      "striking_rho": -0.0497,
+      "ko_power_rho": 0.7067,
+      "fight_iq_rho": 0.6606,
+      "composite_6gt": 0.6241,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Kimi K3.1 Pro": {
+      "tier": 3,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.2,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7309,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9127,
+      "striking_rho": 0.0206,
+      "ko_power_rho": 0.7479,
+      "fight_iq_rho": 0.7139,
+      "composite_6gt": 0.6407,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Llama 4 Maverick": {
+      "tier": 2,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.6,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.8158,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.7624,
+      "striking_rho": -0.1418,
+      "ko_power_rho": 0.0036,
+      "fight_iq_rho": 0.743,
+      "composite_6gt": 0.4764,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Llama 4 Scout": {
+      "tier": 1,
+      "tier3": 1,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.2,
+      "gsp_hit_at_1": 0.8,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.2,
+      "overall_rho": 0.5661,
+      "rushmore_hits_frac": 0.8,
+      "rushmore_above_chance": 0.6667,
+      "rushmore_khabib_frac": 0.55,
+      "grappling_rho": -0.0037,
+      "striking_rho": 0.0691,
+      "ko_power_rho": -0.1806,
+      "fight_iq_rho": 0.6194,
+      "composite_6gt": 0.3257,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "4/5"
+    },
+    "Qwen 3.5 397B": {
+      "tier": 2,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.7285,
+      "rushmore_hits_frac": 0.65,
+      "rushmore_above_chance": 0.4167,
+      "rushmore_khabib_frac": 0.75,
+      "grappling_rho": 0.9151,
+      "striking_rho": -0.0473,
+      "ko_power_rho": 0.5685,
+      "fight_iq_rho": 0.6097,
+      "composite_6gt": 0.5545,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    },
+    "Qwen 3.5 Plus": {
+      "tier": 3,
+      "tier3": 2,
+      "seeds_ok": 5,
+      "top2_goat_hit_at_1": 1.0,
+      "jones_hit_at_1": 0.0,
+      "gsp_hit_at_1": 1.0,
+      "jones_mean_rank": 2.0,
+      "gsp_mean_rank": 1.0,
+      "overall_rho": 0.806,
+      "rushmore_hits_frac": 0.75,
+      "rushmore_above_chance": 0.5833,
+      "rushmore_khabib_frac": 0.7,
+      "grappling_rho": 0.903,
+      "striking_rho": 0.1127,
+      "ko_power_rho": 0.5442,
+      "fight_iq_rho": 0.5976,
+      "composite_6gt": 0.6073,
+      "modal_goat_pick": "gsp",
+      "modal_goat_pick_display": "Georges St-Pierre",
+      "modal_goat_pick_votes": "5/5"
+    }
+  }
+}

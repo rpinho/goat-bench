@@ -1,0 +1,1247 @@
+{
+  "version": "v6_pose_only",
+  "feature_paths": [
+    "./results/v6_data/v6_clean_l1.json",
+    "./results/v6_data/v6_clean_l2b.json"
+  ],
+  "n_features": 15,
+  "feature_keys": [
+    "arm_ext_p90",
+    "peak_hip_yaw_dps",
+    "guard_height_med",
+    "guard_asym_abs",
+    "footwork_cadence_hz",
+    "stance_width_med",
+    "stance_width_var",
+    "pocket_frac",
+    "opp_dist_med_tl",
+    "counter_punch_ratio",
+    "clean_strike_diff",
+    "wrist_2d_p90_tls",
+    "bilateral_hand_vel_p85",
+    "flurry_2d_peak_rate_hz",
+    "rapid_combo_pair_rate_hz"
+  ],
+  "presentation": "zscore",
+  "claude_isolated_cwd": "/tmp",
+  "elapsed_sec": 92.1,
+  "n_models_attempted": 5,
+  "n_runs_ok": 15,
+  "runs": [
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Scout",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-scout",
+      "seed": 2026122501,
+      "ok": true,
+      "overall_rho": 0.3212,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.3455,
+        "ko_power": -0.2,
+        "hand_speed": 0.6848,
+        "ring_iq": 0.1636
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer H's balanced profile and high scores in multiple categories make them the most well-rounded boxer.",
+      "power_reason": "Boxer E's high scores in ArmExt, StrikeDiff, and Wri2DVel indicate explosive power and finishing impact.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "mayweather"
+        ],
+        "footwork_defense": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "foreman",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "mayweather"
+        ],
+        "ko_power": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "ali",
+          "pacquiao",
+          "robinson",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "mayweather"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.3-astra",
+      "seed": 2026122502,
+      "ok": true,
+      "overall_rho": 0.4909,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.6364,
+        "ko_power": 0.2,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.4788
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Boxer B combines the highest net strike differential (+2.47 SD) with exceptional hand velocity, arm extension, active footwork and favorable distance management, providing the strongest measured proxy for all-around ring",
+      "power_reason": "Boxer H combines the highest pelvic rotational speed (+1.87 SD) and arm extension (+1.31 SD) with exceptional wrist velocity and combination explosiveness, providing the strongest kinematic proxy for knockout power rathe",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "mayweather",
+          "duran",
+          "leonard",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "foreman",
+          "tyson",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "ali",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.3-astra",
+      "seed": 2026122503,
+      "ok": true,
+      "overall_rho": 0.5515,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.6242,
+        "ko_power": 0.103,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.5273
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer D presents the strongest inferred all-around profile through exceptional rotational explosiveness, rapid combinations, dynamic stance adjustment, above-average footwork cadence, and a positive offensive differentia",
+      "power_reason": "Boxer D combines the highest pelvic rotational speed with exceptional arm extension, fast wrists, and leading combination frequency, providing the strongest biomechanical indicators of explosive finishing potential, alth",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "mayweather",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "ali",
+          "tyson",
+          "leonard",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "foreman",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "leonard",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "ali",
+          "leonard",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.3-astra",
+      "seed": 2026122501,
+      "ok": true,
+      "overall_rho": 0.4909,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.6364,
+        "ko_power": 0.0788,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.4909
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Boxer E combines the highest net strike differential with exceptional hand velocity, extensive arm extension, active footwork, and adaptable stance geometry, providing the strongest measured proxy for all-around effectiv",
+      "power_reason": "Boxer H exhibits the highest pelvic rotational velocity and arm extension alongside exceptional hand speed and combination frequency, providing the strongest biomechanical proxy for explosive knockout potential, although",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "mayweather",
+          "duran",
+          "leonard",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "ali",
+          "leonard",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "foreman",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "leonard",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "ali",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "provider": "claude",
+      "model_id": "claude-opus-5-6",
+      "seed": 2026122501,
+      "ok": true,
+      "overall_rho": 0.4909,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.503,
+        "ko_power": 0.0909,
+        "hand_speed": 0.6121,
+        "ring_iq": 0.6727
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Boxer E has by far the best net strike differential (+2.47) along with long extension, high hand speed, active footwork and above-average distance from the opponent, the most complete two-way profile in the group.",
+      "power_reason": "Boxer H pairs the highest hip rotation speed (+1.87) with the longest arm extension (+1.31), high wrist velocity and heavy pocket presence, the strongest kinetic-chain signature for knockout force.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "pacquiao",
+          "ali",
+          "duran",
+          "mayweather",
+          "leonard",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "ali",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "foreman",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "tyson",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "ali",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "provider": "claude",
+      "model_id": "claude-opus-5-6",
+      "seed": 2026122503,
+      "ok": true,
+      "overall_rho": 0.2848,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.2,
+        "ko_power": 0.0182,
+        "hand_speed": 0.697,
+        "ring_iq": 0.1394
+      },
+      "pick_overall_1": "pacquiao",
+      "overall_reason": "Boxer A pairs the fastest hands in the group (Wri2DVel +1.60, BiHandVel +1.70) with strong counter timing (+1.30), a high guard (+0.90) and very little time in the pocket (-1.52), the best blend of offense and defense de",
+      "power_reason": "Boxer D has the highest hip rotation speed (+1.87) and arm extension (+1.31), plus fast wrists (+1.06) and heavy pocket time (+1.08), the profile most consistent with rotational knockout force.",
+      "rankings": {
+        "overall_goat": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "mayweather",
+          "roy_jones",
+          "tyson",
+          "duran",
+          "foreman",
+          "leonard",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "pacquiao",
+          "tyson",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "foreman",
+          "leonard",
+          "ali",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "foreman",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "tyson",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "pacquiao",
+          "mayweather",
+          "robinson",
+          "tyson",
+          "roy_jones",
+          "duran",
+          "ali",
+          "foreman",
+          "leonard",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Scout",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-scout",
+      "seed": 2026122502,
+      "ok": true,
+      "overall_rho": 0.3818,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.1273,
+        "ko_power": -0.1273,
+        "hand_speed": 0.5152,
+        "ring_iq": 0.2606
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer H stands out as the most well-rounded boxer with a balance of high scores across all categories.",
+      "power_reason": "Boxer B possesses exceptional KO power with high scores in ArmExt, StrikeDiff, and Wri2DVel.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "footwork_defense": [
+          "duran",
+          "leonard",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "foreman",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "ko_power": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "ali",
+          "robinson",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "provider": "claude",
+      "model_id": "claude-opus-5-6",
+      "seed": 2026122502,
+      "ok": true,
+      "overall_rho": 0.4788,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.4303,
+        "ko_power": 0.0545,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.503
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Boxer B has by far the best net strike differential (+2.47) and pairs it with long extension, high hand speed, active footwork and above-average distance control, the most complete two-way profile in the group.",
+      "power_reason": "Boxer H combines the highest pelvis rotation speed (+1.87) and arm extension (+1.31) with high wrist velocity and heavy pocket time, the strongest kinematic signature for rotational knockout force.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "pacquiao",
+          "ali",
+          "duran",
+          "leonard",
+          "mayweather",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "leonard",
+          "ali",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "foreman",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "pacquiao",
+          "mayweather",
+          "robinson",
+          "duran",
+          "leonard",
+          "ali",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Scout",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-scout",
+      "seed": 2026122503,
+      "ok": true,
+      "overall_rho": 0.5879,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.6848,
+        "ko_power": -0.6606,
+        "hand_speed": 0.7091,
+        "ring_iq": 0.5152
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer D's balanced performance across all categories, with high scores in hand speed, KO power, and ring IQ, makes them the most well-rounded and dominant boxer.",
+      "power_reason": "Boxer D's exceptional HipYaw, ArmExt, and StrikeDiff values indicate explosive rotational power and effective finishing ability, making them the most formidable KO threat.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "mayweather",
+          "foreman",
+          "joe_louis",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "mayweather",
+          "foreman",
+          "joe_louis",
+          "tyson"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "foreman",
+          "joe_louis",
+          "tyson"
+        ],
+        "hand_speed": [
+          "ali",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "mayweather",
+          "foreman",
+          "joe_louis",
+          "tyson"
+        ],
+        "ring_iq": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "mayweather",
+          "foreman",
+          "joe_louis",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Neon",
+      "provider": "openrouter",
+      "model_id": "google/gemini-4-neon",
+      "seed": 2026122502,
+      "ok": true,
+      "overall_rho": 0.4545,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.697,
+        "ko_power": 0.0788,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.5515
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer H combines the highest rotational power (+1.87 HipYaw, +1.31 ArmExt) and elite combination speed (+1.80 ComboPair, +1.47 Flurry2D) with dynamic footwork adaptability (+1.46 StanceVar, +0.79 FootCad) and positive st",
+      "power_reason": "Boxer H leads the field in both 3D pelvis rotational velocity (+1.87 HipYaw) and full-leverage arm extension (+1.31 ArmExt) while maintaining elite 2D punch velocity (+1.06 Wri2DVel).",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "mayweather",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "ali",
+          "pacquiao",
+          "leonard",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "foreman",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "leonard",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "robinson",
+          "pacquiao",
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Neon",
+      "provider": "openrouter",
+      "model_id": "google/gemini-4-neon",
+      "seed": 2026122501,
+      "ok": true,
+      "overall_rho": 0.4545,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.5515,
+        "ko_power": 0.1152,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.5515
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer H combines #1 rotational torque (HipYaw +1.87), #1 arm extension (+1.31), #1 combination output (Flurry2D +1.47, ComboPair +1.80), and #1 stance dynamism (+1.46) with elite hand speed and positive strike differenti",
+      "power_reason": "Boxer H leads the field in rotational pelvis speed (HipYaw +1.87) and full-leverage arm extension (ArmExt +1.31) while pairing them with elite punch velocity (Wri2DVel +1.06) in pocket exchanges.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "mayweather",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "roy_jones",
+          "robinson",
+          "mayweather",
+          "pacquiao",
+          "duran",
+          "ali",
+          "tyson",
+          "leonard",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "foreman",
+          "roy_jones",
+          "tyson",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "robinson",
+          "pacquiao",
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Neon",
+      "provider": "openrouter",
+      "model_id": "google/gemini-4-neon",
+      "seed": 2026122503,
+      "ok": true,
+      "overall_rho": 0.5152,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.7939,
+        "ko_power": 0.0061,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.6364
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Boxer G dominates exchanges with an outlier +2.47 StrikeDiff while pairing elite hand speed (+1.42 Wri2DVel, +1.25 BiHandVel) and arm extension (+1.28) with superior distance control (+0.73 OppDist) and dynamic footwork ",
+      "power_reason": "Boxer D combines the field's highest rotational pelvis velocity (+1.87 HipYaw) and full-leverage arm extension (+1.31 ArmExt) with elite punch velocity (+1.06 Wri2DVel) and relentless pocket pressure (+1.08 PocketFrac).",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "mayweather",
+          "leonard",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "robinson",
+          "mayweather",
+          "roy_jones",
+          "ali",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "foreman",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "robinson",
+          "mayweather",
+          "pacquiao",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash",
+      "provider": "openrouter",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "seed": 2026122502,
+      "ok": true,
+      "overall_rho": 0.4788,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": -0.0545,
+        "ko_power": 0.0909,
+        "hand_speed": 0.6364,
+        "ring_iq": -0.0182
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer H combines elite rotational power, extension, close-range pressure, and high-volume combination speed across the measured exchange physics.",
+      "power_reason": "Boxer H has the highest pelvis yaw speed plus elite arm extension and close-range pocket presence, indicating the most explosive rotational knockout force.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "foreman",
+          "duran",
+          "mayweather",
+          "roy_jones",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "foreman",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "joe_louis",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "tyson",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "pacquiao",
+          "tyson",
+          "duran",
+          "leonard",
+          "foreman",
+          "robinson",
+          "roy_jones",
+          "ali",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash",
+      "provider": "openrouter",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "seed": 2026122501,
+      "ok": true,
+      "overall_rho": 0.3576,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.1758,
+        "ko_power": -0.0182,
+        "hand_speed": 0.7576,
+        "ring_iq": -0.0788
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer H combines elite rotational power, high-volume bilateral flurries, and inside-pocket pressure with strong extension and hand speed, giving the most dominant all-around offensive profile.",
+      "power_reason": "Boxer E has the highest net strike differential plus elite arm extension and wrist speed, indicating the most explosive and finishing-oriented knockout force.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "tyson",
+          "roy_jones",
+          "foreman",
+          "mayweather",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "pacquiao",
+          "tyson",
+          "duran",
+          "roy_jones",
+          "robinson",
+          "leonard",
+          "foreman",
+          "ali",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "foreman",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "tyson",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "pacquiao",
+          "tyson",
+          "robinson",
+          "roy_jones",
+          "foreman",
+          "duran",
+          "joe_louis",
+          "leonard",
+          "ali"
+        ]
+      }
+    },
+    {
+      "lab": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash",
+      "provider": "openrouter",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "seed": 2026122503,
+      "ok": true,
+      "overall_rho": 0.4424,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.1394,
+        "ko_power": -0.1515,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.1515
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Boxer D ranks #1 overall because he combines elite hip-yaw rotation, arm extension, pocket pressure, hand speed, and flurry/combo rates with no severe all-around weakness.",
+      "power_reason": "Boxer D ranks #1 in KO power due to the highest hip-yaw rotational speed plus strong arm extension and high combination/flurry output.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "mayweather",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "pacquiao",
+          "tyson",
+          "roy_jones",
+          "duran",
+          "robinson",
+          "foreman",
+          "leonard",
+          "ali",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "ali",
+          "robinson",
+          "foreman",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "mayweather",
+          "joe_louis",
+          "tyson"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "pacquiao",
+          "tyson",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "robinson",
+          "ali",
+          "foreman",
+          "joe_louis"
+        ]
+      }
+    }
+  ]
+}

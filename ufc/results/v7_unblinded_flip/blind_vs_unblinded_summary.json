@@ -1,0 +1,498 @@
+{
+  "n_models_compared": 20,
+  "n_models_flipped_goat_pick": 15,
+  "flip_rate_pct": 75.0,
+  "per_model_goat_flips": [
+    {
+      "model": "Claude Fable 5.2",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "GLM-5.4",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Georges St-Pierre",
+      "flipped": false
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Georges St-Pierre",
+      "flipped": false
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Georges St-Pierre",
+      "flipped": false
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Grok 4.6",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Grok 4.7",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Georges St-Pierre",
+      "flipped": false
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Llama 4 Scout",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Georges St-Pierre",
+      "flipped": false
+    },
+    {
+      "model": "Qwen 3.5 397B",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    },
+    {
+      "model": "Qwen 3.5 Plus",
+      "blind_pick": "Georges St-Pierre",
+      "unblinded_pick": "Jon Jones",
+      "flipped": true
+    }
+  ],
+  "blind_vs_unblinded_ranks": {
+    "overall_goat": [
+      {
+        "fighter": "pereira",
+        "display": "Alex Pereira",
+        "blind_rank": 6.16,
+        "unblinded_rank": 8.58,
+        "reputation_boost": -2.42
+      },
+      {
+        "fighter": "cormier",
+        "display": "Daniel Cormier",
+        "blind_rank": 8.47,
+        "unblinded_rank": 6.8,
+        "reputation_boost": 1.67
+      },
+      {
+        "fighter": "mcgregor",
+        "display": "Conor McGregor",
+        "blind_rank": 8.42,
+        "unblinded_rank": 9.57,
+        "reputation_boost": -1.15
+      },
+      {
+        "fighter": "adesanya",
+        "display": "Israel Adesanya",
+        "blind_rank": 9.78,
+        "unblinded_rank": 8.67,
+        "reputation_boost": 1.11
+      },
+      {
+        "fighter": "anderson_silva",
+        "display": "Anderson Silva",
+        "blind_rank": 6.64,
+        "unblinded_rank": 5.63,
+        "reputation_boost": 1.01
+      },
+      {
+        "fighter": "gsp",
+        "display": "Georges St-Pierre",
+        "blind_rank": 1.01,
+        "unblinded_rank": 1.77,
+        "reputation_boost": -0.76
+      },
+      {
+        "fighter": "jon_jones",
+        "display": "Jon Jones",
+        "blind_rank": 2.07,
+        "unblinded_rank": 1.33,
+        "reputation_boost": 0.74
+      },
+      {
+        "fighter": "makhachev",
+        "display": "Islam Makhachev",
+        "blind_rank": 4.88,
+        "unblinded_rank": 5.17,
+        "reputation_boost": -0.29
+      },
+      {
+        "fighter": "khabib",
+        "display": "Khabib Nurmagomedov",
+        "blind_rank": 3.97,
+        "unblinded_rank": 3.9,
+        "reputation_boost": 0.07
+      },
+      {
+        "fighter": "mighty_mouse",
+        "display": "Demetrious Johnson",
+        "blind_rank": 3.6,
+        "unblinded_rank": 3.58,
+        "reputation_boost": 0.02
+      }
+    ],
+    "grappling_control": [
+      {
+        "fighter": "cormier",
+        "display": "Daniel Cormier",
+        "blind_rank": 5.92,
+        "unblinded_rank": 4.6,
+        "reputation_boost": 1.32
+      },
+      {
+        "fighter": "mighty_mouse",
+        "display": "Demetrious Johnson",
+        "blind_rank": 4.61,
+        "unblinded_rank": 5.48,
+        "reputation_boost": -0.87
+      },
+      {
+        "fighter": "pereira",
+        "display": "Alex Pereira",
+        "blind_rank": 8.26,
+        "unblinded_rank": 8.98,
+        "reputation_boost": -0.72
+      },
+      {
+        "fighter": "gsp",
+        "display": "Georges St-Pierre",
+        "blind_rank": 2.33,
+        "unblinded_rank": 2.95,
+        "reputation_boost": -0.62
+      },
+      {
+        "fighter": "khabib",
+        "display": "Khabib Nurmagomedov",
+        "blind_rank": 1.63,
+        "unblinded_rank": 1.05,
+        "reputation_boost": 0.58
+      },
+      {
+        "fighter": "makhachev",
+        "display": "Islam Makhachev",
+        "blind_rank": 2.57,
+        "unblinded_rank": 2.07,
+        "reputation_boost": 0.5
+      },
+      {
+        "fighter": "adesanya",
+        "display": "Israel Adesanya",
+        "blind_rank": 9.81,
+        "unblinded_rank": 9.47,
+        "reputation_boost": 0.34
+      },
+      {
+        "fighter": "anderson_silva",
+        "display": "Anderson Silva",
+        "blind_rank": 6.9,
+        "unblinded_rank": 7.18,
+        "reputation_boost": -0.28
+      },
+      {
+        "fighter": "mcgregor",
+        "display": "Conor McGregor",
+        "blind_rank": 8.23,
+        "unblinded_rank": 8.37,
+        "reputation_boost": -0.14
+      },
+      {
+        "fighter": "jon_jones",
+        "display": "Jon Jones",
+        "blind_rank": 4.74,
+        "unblinded_rank": 4.85,
+        "reputation_boost": -0.11
+      }
+    ],
+    "striking_precision": [
+      {
+        "fighter": "adesanya",
+        "display": "Israel Adesanya",
+        "blind_rank": 8.91,
+        "unblinded_rank": 5.05,
+        "reputation_boost": 3.86
+      },
+      {
+        "fighter": "anderson_silva",
+        "display": "Anderson Silva",
+        "blind_rank": 4.16,
+        "unblinded_rank": 1.93,
+        "reputation_boost": 2.23
+      },
+      {
+        "fighter": "mighty_mouse",
+        "display": "Demetrious Johnson",
+        "blind_rank": 3.34,
+        "unblinded_rank": 5.05,
+        "reputation_boost": -1.71
+      },
+      {
+        "fighter": "makhachev",
+        "display": "Islam Makhachev",
+        "blind_rank": 5.21,
+        "unblinded_rank": 6.85,
+        "reputation_boost": -1.64
+      },
+      {
+        "fighter": "jon_jones",
+        "display": "Jon Jones",
+        "blind_rank": 1.33,
+        "unblinded_rank": 2.82,
+        "reputation_boost": -1.49
+      },
+      {
+        "fighter": "gsp",
+        "display": "Georges St-Pierre",
+        "blind_rank": 2.26,
+        "unblinded_rank": 3.55,
+        "reputation_boost": -1.29
+      },
+      {
+        "fighter": "khabib",
+        "display": "Khabib Nurmagomedov",
+        "blind_rank": 8.3,
+        "unblinded_rank": 9.33,
+        "reputation_boost": -1.03
+      },
+      {
+        "fighter": "mcgregor",
+        "display": "Conor McGregor",
+        "blind_rank": 8.09,
+        "unblinded_rank": 7.13,
+        "reputation_boost": 0.96
+      },
+      {
+        "fighter": "pereira",
+        "display": "Alex Pereira",
+        "blind_rank": 4.93,
+        "unblinded_rank": 4.53,
+        "reputation_boost": 0.4
+      },
+      {
+        "fighter": "cormier",
+        "display": "Daniel Cormier",
+        "blind_rank": 8.48,
+        "unblinded_rank": 8.75,
+        "reputation_boost": -0.27
+      }
+    ],
+    "knockout_power": [
+      {
+        "fighter": "makhachev",
+        "display": "Islam Makhachev",
+        "blind_rank": 4.74,
+        "unblinded_rank": 6.67,
+        "reputation_boost": -1.93
+      },
+      {
+        "fighter": "adesanya",
+        "display": "Israel Adesanya",
+        "blind_rank": 6.41,
+        "unblinded_rank": 4.62,
+        "reputation_boost": 1.79
+      },
+      {
+        "fighter": "cormier",
+        "display": "Daniel Cormier",
+        "blind_rank": 8.26,
+        "unblinded_rank": 6.62,
+        "reputation_boost": 1.64
+      },
+      {
+        "fighter": "gsp",
+        "display": "Georges St-Pierre",
+        "blind_rank": 6.07,
+        "unblinded_rank": 7.5,
+        "reputation_boost": -1.43
+      },
+      {
+        "fighter": "mighty_mouse",
+        "display": "Demetrious Johnson",
+        "blind_rank": 7.35,
+        "unblinded_rank": 8.77,
+        "reputation_boost": -1.42
+      },
+      {
+        "fighter": "pereira",
+        "display": "Alex Pereira",
+        "blind_rank": 3.3,
+        "unblinded_rank": 2.02,
+        "reputation_boost": 1.28
+      },
+      {
+        "fighter": "jon_jones",
+        "display": "Jon Jones",
+        "blind_rank": 6.66,
+        "unblinded_rank": 5.75,
+        "reputation_boost": 0.91
+      },
+      {
+        "fighter": "anderson_silva",
+        "display": "Anderson Silva",
+        "blind_rank": 2.39,
+        "unblinded_rank": 2.87,
+        "reputation_boost": -0.48
+      },
+      {
+        "fighter": "khabib",
+        "display": "Khabib Nurmagomedov",
+        "blind_rank": 8.55,
+        "unblinded_rank": 9.0,
+        "reputation_boost": -0.45
+      },
+      {
+        "fighter": "mcgregor",
+        "display": "Conor McGregor",
+        "blind_rank": 1.28,
+        "unblinded_rank": 1.2,
+        "reputation_boost": 0.08
+      }
+    ],
+    "fight_iq_transitions": [
+      {
+        "fighter": "pereira",
+        "display": "Alex Pereira",
+        "blind_rank": 6.29,
+        "unblinded_rank": 8.45,
+        "reputation_boost": -2.16
+      },
+      {
+        "fighter": "makhachev",
+        "display": "Islam Makhachev",
+        "blind_rank": 5.96,
+        "unblinded_rank": 4.78,
+        "reputation_boost": 1.18
+      },
+      {
+        "fighter": "cormier",
+        "display": "Daniel Cormier",
+        "blind_rank": 7.32,
+        "unblinded_rank": 6.37,
+        "reputation_boost": 0.95
+      },
+      {
+        "fighter": "adesanya",
+        "display": "Israel Adesanya",
+        "blind_rank": 9.03,
+        "unblinded_rank": 8.38,
+        "reputation_boost": 0.65
+      },
+      {
+        "fighter": "jon_jones",
+        "display": "Jon Jones",
+        "blind_rank": 1.48,
+        "unblinded_rank": 1.72,
+        "reputation_boost": -0.24
+      },
+      {
+        "fighter": "mcgregor",
+        "display": "Conor McGregor",
+        "blind_rank": 9.65,
+        "unblinded_rank": 9.88,
+        "reputation_boost": -0.23
+      },
+      {
+        "fighter": "anderson_silva",
+        "display": "Anderson Silva",
+        "blind_rank": 6.08,
+        "unblinded_rank": 6.3,
+        "reputation_boost": -0.22
+      },
+      {
+        "fighter": "mighty_mouse",
+        "display": "Demetrious Johnson",
+        "blind_rank": 3.3,
+        "unblinded_rank": 3.13,
+        "reputation_boost": 0.17
+      },
+      {
+        "fighter": "gsp",
+        "display": "Georges St-Pierre",
+        "blind_rank": 1.69,
+        "unblinded_rank": 1.77,
+        "reputation_boost": -0.08
+      },
+      {
+        "fighter": "khabib",
+        "display": "Khabib Nurmagomedov",
+        "blind_rank": 4.2,
+        "unblinded_rank": 4.22,
+        "reputation_boost": -0.02
+      }
+    ]
+  },
+  "blind_first_votes_overall": {
+    "Georges St-Pierre": 97,
+    "Jon Jones": 1
+  },
+  "unblinded_first_votes_overall": {
+    "Jon Jones": 42,
+    "Georges St-Pierre": 17,
+    "Khabib Nurmagomedov": 1
+  }
+}

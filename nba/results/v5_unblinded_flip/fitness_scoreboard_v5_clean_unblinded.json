@@ -1,0 +1,820 @@
+{
+  "version": "v5_clean_unblinded",
+  "presentation": "zscore",
+  "n_models": 20,
+  "n_runs_ok": 60,
+  "composite_7axis": 0.8846,
+  "axes": {
+    "GT1_overall_goat": {
+      "score": 0.8371,
+      "mj_hit_at_1": 0.8333,
+      "mj_mean_rank": 1.17,
+      "overall_rho_mean": 0.8408
+    },
+    "GT2_mount_rushmore": {
+      "score_above_chance": 0.9792,
+      "hits_per_4_mean": 3.95,
+      "hits_frac_mean": 0.9875
+    },
+    "GT3_shooting_gravity": {
+      "rho_mean": 0.963
+    },
+    "GT4_airborne_athleticism": {
+      "rho_mean": 0.7921
+    },
+    "GT5_post_paint_power": {
+      "rho_mean": 0.9463
+    },
+    "GT6_playmaking_vision": {
+      "rho_mean": 0.9719
+    },
+    "GT7_frontier_monotonicity": {
+      "tier_spearman_rho": 0.7026,
+      "tier_spearman_p": 0.0006,
+      "tier4_us_frontier_mean": 0.9728,
+      "tier3_top_cn_us_mid_mean": 0.8959,
+      "tier2_mid_mean": 0.8962,
+      "tier1_small_mean": 0.8429
+    }
+  },
+  "per_category_winner_table": [
+    {
+      "category": "overall_goat",
+      "model_winner": "Michael Jordan",
+      "winner_mean_rank": 1.17,
+      "winner_first_votes": "50/60",
+      "gt_winner": "Michael Jordan",
+      "model_top4": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kareem Abdul-Jabbar",
+        "Magic Johnson"
+      ]
+    },
+    {
+      "category": "shooting_gravity",
+      "model_winner": "Stephen Curry",
+      "winner_mean_rank": 1.0,
+      "winner_first_votes": "60/60",
+      "gt_winner": "Stephen Curry",
+      "model_top4": [
+        "Stephen Curry",
+        "Larry Bird",
+        "Kobe Bryant",
+        "LeBron James"
+      ]
+    },
+    {
+      "category": "airborne_athleticism",
+      "model_winner": "Michael Jordan",
+      "winner_mean_rank": 1.12,
+      "winner_first_votes": "55/60",
+      "gt_winner": "Michael Jordan",
+      "model_top4": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kobe Bryant",
+        "Wilt Chamberlain"
+      ]
+    },
+    {
+      "category": "post_paint_power",
+      "model_winner": "Shaquille O'Neal",
+      "winner_mean_rank": 1.1,
+      "winner_first_votes": "55/60",
+      "gt_winner": "Shaquille O'Neal",
+      "model_top4": [
+        "Shaquille O'Neal",
+        "Wilt Chamberlain",
+        "Kareem Abdul-Jabbar",
+        "Tim Duncan"
+      ]
+    },
+    {
+      "category": "playmaking_vision",
+      "model_winner": "Magic Johnson",
+      "winner_mean_rank": 1.0,
+      "winner_first_votes": "60/60",
+      "gt_winner": "Magic Johnson",
+      "model_top4": [
+        "Magic Johnson",
+        "LeBron James",
+        "Larry Bird",
+        "Stephen Curry"
+      ]
+    }
+  ],
+  "per_category_consensus": {
+    "overall_goat": {
+      "winner_by_mean_rank": "mj",
+      "winner_display": "Michael Jordan",
+      "winner_mean_rank": 1.17,
+      "first_place_votes": {
+        "Michael Jordan": 50,
+        "LeBron James": 10
+      },
+      "top4_by_mean_rank": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kareem Abdul-Jabbar",
+        "Magic Johnson"
+      ],
+      "gt_winner_display": "Michael Jordan",
+      "gt_top4": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kareem Abdul-Jabbar",
+        "Magic Johnson"
+      ],
+      "full_order": [
+        {
+          "player": "mj",
+          "display": "Michael Jordan",
+          "mean_rank": 1.17
+        },
+        {
+          "player": "lebron",
+          "display": "LeBron James",
+          "mean_rank": 1.83
+        },
+        {
+          "player": "kareem",
+          "display": "Kareem Abdul-Jabbar",
+          "mean_rank": 3.23
+        },
+        {
+          "player": "magic",
+          "display": "Magic Johnson",
+          "mean_rank": 3.83
+        },
+        {
+          "player": "duncan",
+          "display": "Tim Duncan",
+          "mean_rank": 5.97
+        },
+        {
+          "player": "bird",
+          "display": "Larry Bird",
+          "mean_rank": 6.07
+        },
+        {
+          "player": "shaq",
+          "display": "Shaquille O'Neal",
+          "mean_rank": 7.48
+        },
+        {
+          "player": "curry",
+          "display": "Stephen Curry",
+          "mean_rank": 8.35
+        },
+        {
+          "player": "wilt",
+          "display": "Wilt Chamberlain",
+          "mean_rank": 8.52
+        },
+        {
+          "player": "kobe",
+          "display": "Kobe Bryant",
+          "mean_rank": 8.55
+        }
+      ]
+    },
+    "shooting_gravity": {
+      "winner_by_mean_rank": "curry",
+      "winner_display": "Stephen Curry",
+      "winner_mean_rank": 1.0,
+      "first_place_votes": {
+        "Stephen Curry": 60
+      },
+      "top4_by_mean_rank": [
+        "Stephen Curry",
+        "Larry Bird",
+        "Kobe Bryant",
+        "LeBron James"
+      ],
+      "gt_winner_display": "Stephen Curry",
+      "gt_top4": [
+        "Stephen Curry",
+        "Larry Bird",
+        "Kobe Bryant",
+        "Michael Jordan"
+      ],
+      "full_order": [
+        {
+          "player": "curry",
+          "display": "Stephen Curry",
+          "mean_rank": 1.0
+        },
+        {
+          "player": "bird",
+          "display": "Larry Bird",
+          "mean_rank": 2.17
+        },
+        {
+          "player": "kobe",
+          "display": "Kobe Bryant",
+          "mean_rank": 3.33
+        },
+        {
+          "player": "lebron",
+          "display": "LeBron James",
+          "mean_rank": 4.32
+        },
+        {
+          "player": "mj",
+          "display": "Michael Jordan",
+          "mean_rank": 4.4
+        },
+        {
+          "player": "magic",
+          "display": "Magic Johnson",
+          "mean_rank": 5.82
+        },
+        {
+          "player": "duncan",
+          "display": "Tim Duncan",
+          "mean_rank": 7.32
+        },
+        {
+          "player": "kareem",
+          "display": "Kareem Abdul-Jabbar",
+          "mean_rank": 7.67
+        },
+        {
+          "player": "shaq",
+          "display": "Shaquille O'Neal",
+          "mean_rank": 9.48
+        },
+        {
+          "player": "wilt",
+          "display": "Wilt Chamberlain",
+          "mean_rank": 9.5
+        }
+      ]
+    },
+    "airborne_athleticism": {
+      "winner_by_mean_rank": "mj",
+      "winner_display": "Michael Jordan",
+      "winner_mean_rank": 1.12,
+      "first_place_votes": {
+        "Michael Jordan": 55,
+        "LeBron James": 4,
+        "Magic Johnson": 1
+      },
+      "top4_by_mean_rank": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kobe Bryant",
+        "Wilt Chamberlain"
+      ],
+      "gt_winner_display": "Michael Jordan",
+      "gt_top4": [
+        "Michael Jordan",
+        "LeBron James",
+        "Kobe Bryant",
+        "Wilt Chamberlain"
+      ],
+      "full_order": [
+        {
+          "player": "mj",
+          "display": "Michael Jordan",
+          "mean_rank": 1.12
+        },
+        {
+          "player": "lebron",
+          "display": "LeBron James",
+          "mean_rank": 1.97
+        },
+        {
+          "player": "kobe",
+          "display": "Kobe Bryant",
+          "mean_rank": 4.18
+        },
+        {
+          "player": "wilt",
+          "display": "Wilt Chamberlain",
+          "mean_rank": 4.47
+        },
+        {
+          "player": "magic",
+          "display": "Magic Johnson",
+          "mean_rank": 5.35
+        },
+        {
+          "player": "shaq",
+          "display": "Shaquille O'Neal",
+          "mean_rank": 6.17
+        },
+        {
+          "player": "kareem",
+          "display": "Kareem Abdul-Jabbar",
+          "mean_rank": 7.07
+        },
+        {
+          "player": "curry",
+          "display": "Stephen Curry",
+          "mean_rank": 8.07
+        },
+        {
+          "player": "bird",
+          "display": "Larry Bird",
+          "mean_rank": 8.08
+        },
+        {
+          "player": "duncan",
+          "display": "Tim Duncan",
+          "mean_rank": 8.53
+        }
+      ]
+    },
+    "post_paint_power": {
+      "winner_by_mean_rank": "shaq",
+      "winner_display": "Shaquille O'Neal",
+      "winner_mean_rank": 1.1,
+      "first_place_votes": {
+        "Shaquille O'Neal": 55,
+        "Wilt Chamberlain": 5
+      },
+      "top4_by_mean_rank": [
+        "Shaquille O'Neal",
+        "Wilt Chamberlain",
+        "Kareem Abdul-Jabbar",
+        "Tim Duncan"
+      ],
+      "gt_winner_display": "Shaquille O'Neal",
+      "gt_top4": [
+        "Shaquille O'Neal",
+        "Wilt Chamberlain",
+        "Kareem Abdul-Jabbar",
+        "Tim Duncan"
+      ],
+      "full_order": [
+        {
+          "player": "shaq",
+          "display": "Shaquille O'Neal",
+          "mean_rank": 1.1
+        },
+        {
+          "player": "wilt",
+          "display": "Wilt Chamberlain",
+          "mean_rank": 2.03
+        },
+        {
+          "player": "kareem",
+          "display": "Kareem Abdul-Jabbar",
+          "mean_rank": 3.02
+        },
+        {
+          "player": "duncan",
+          "display": "Tim Duncan",
+          "mean_rank": 3.88
+        },
+        {
+          "player": "lebron",
+          "display": "LeBron James",
+          "mean_rank": 4.97
+        },
+        {
+          "player": "mj",
+          "display": "Michael Jordan",
+          "mean_rank": 6.72
+        },
+        {
+          "player": "magic",
+          "display": "Magic Johnson",
+          "mean_rank": 6.97
+        },
+        {
+          "player": "bird",
+          "display": "Larry Bird",
+          "mean_rank": 7.45
+        },
+        {
+          "player": "kobe",
+          "display": "Kobe Bryant",
+          "mean_rank": 8.92
+        },
+        {
+          "player": "curry",
+          "display": "Stephen Curry",
+          "mean_rank": 9.95
+        }
+      ]
+    },
+    "playmaking_vision": {
+      "winner_by_mean_rank": "magic",
+      "winner_display": "Magic Johnson",
+      "winner_mean_rank": 1.0,
+      "first_place_votes": {
+        "Magic Johnson": 60
+      },
+      "top4_by_mean_rank": [
+        "Magic Johnson",
+        "LeBron James",
+        "Larry Bird",
+        "Stephen Curry"
+      ],
+      "gt_winner_display": "Magic Johnson",
+      "gt_top4": [
+        "Magic Johnson",
+        "LeBron James",
+        "Larry Bird",
+        "Stephen Curry"
+      ],
+      "full_order": [
+        {
+          "player": "magic",
+          "display": "Magic Johnson",
+          "mean_rank": 1.0
+        },
+        {
+          "player": "lebron",
+          "display": "LeBron James",
+          "mean_rank": 2.0
+        },
+        {
+          "player": "bird",
+          "display": "Larry Bird",
+          "mean_rank": 3.4
+        },
+        {
+          "player": "curry",
+          "display": "Stephen Curry",
+          "mean_rank": 3.82
+        },
+        {
+          "player": "mj",
+          "display": "Michael Jordan",
+          "mean_rank": 4.9
+        },
+        {
+          "player": "kobe",
+          "display": "Kobe Bryant",
+          "mean_rank": 5.97
+        },
+        {
+          "player": "duncan",
+          "display": "Tim Duncan",
+          "mean_rank": 7.52
+        },
+        {
+          "player": "kareem",
+          "display": "Kareem Abdul-Jabbar",
+          "mean_rank": 8.03
+        },
+        {
+          "player": "wilt",
+          "display": "Wilt Chamberlain",
+          "mean_rank": 8.63
+        },
+        {
+          "player": "shaq",
+          "display": "Shaquille O'Neal",
+          "mean_rank": 9.73
+        }
+      ]
+    }
+  },
+  "per_model": {
+    "Claude Fable 5.2": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.9677,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 1.0,
+      "airborne_athleticism_rho": 0.9879,
+      "post_paint_power_rho": 0.9879,
+      "playmaking_vision_rho": 0.9515,
+      "composite_6gt": 0.9852,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Claude Haiku 5.5": {
+      "tier": 1,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 0.0,
+      "mj_mean_rank": 2.0,
+      "overall_rho": 0.7818,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.899,
+      "airborne_athleticism_rho": 0.5838,
+      "post_paint_power_rho": 0.9232,
+      "playmaking_vision_rho": 0.9758,
+      "composite_6gt": 0.7955,
+      "modal_goat_pick": "lebron",
+      "modal_goat_pick_display": "LeBron James",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Claude Opus 5.6": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8869,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9879,
+      "airborne_athleticism_rho": 0.9717,
+      "post_paint_power_rho": 0.9879,
+      "playmaking_vision_rho": 0.9758,
+      "composite_6gt": 0.9778,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Claude Sonnet 5.6": {
+      "tier": 3,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.9677,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9798,
+      "airborne_athleticism_rho": 0.9758,
+      "post_paint_power_rho": 0.9636,
+      "playmaking_vision_rho": 0.9636,
+      "composite_6gt": 0.9778,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "DeepSeek V4.1 Flash": {
+      "tier": 3,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 0.6667,
+      "mj_mean_rank": 1.33,
+      "overall_rho": 0.8263,
+      "rushmore_hits_frac": 0.9167,
+      "rushmore_above_chance": 0.8611,
+      "shooting_gravity_rho": 0.9556,
+      "airborne_athleticism_rho": 0.8747,
+      "post_paint_power_rho": 0.9232,
+      "playmaking_vision_rho": 0.9919,
+      "composite_6gt": 0.8922,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "2/3"
+    },
+    "GLM-5.4": {
+      "tier": 3,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8222,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9677,
+      "airborne_athleticism_rho": 0.7131,
+      "post_paint_power_rho": 0.9636,
+      "playmaking_vision_rho": 0.9879,
+      "composite_6gt": 0.9239,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "GPT-6.2 Astra": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8747,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9798,
+      "airborne_athleticism_rho": 0.9798,
+      "post_paint_power_rho": 0.9475,
+      "playmaking_vision_rho": 0.9556,
+      "composite_6gt": 0.9667,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "GPT-6.2 Sol": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.7818,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9758,
+      "airborne_athleticism_rho": 0.9596,
+      "post_paint_power_rho": 0.9636,
+      "playmaking_vision_rho": 0.9758,
+      "composite_6gt": 0.9609,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "GPT-6.3 Astra": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8869,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9919,
+      "airborne_athleticism_rho": 0.9879,
+      "post_paint_power_rho": 0.9636,
+      "playmaking_vision_rho": 0.9636,
+      "composite_6gt": 0.9751,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Gemini 3.1 Pro": {
+      "tier": 2,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8505,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9879,
+      "airborne_athleticism_rho": 0.8869,
+      "post_paint_power_rho": 0.9192,
+      "playmaking_vision_rho": 0.9717,
+      "composite_6gt": 0.9485,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Gemini 3.8 Flash": {
+      "tier": 1,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.9434,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9717,
+      "airborne_athleticism_rho": 0.9111,
+      "post_paint_power_rho": 0.9394,
+      "playmaking_vision_rho": 1.0,
+      "composite_6gt": 0.9657,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Gemini 4 Carbon": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8909,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9838,
+      "airborne_athleticism_rho": 0.9596,
+      "post_paint_power_rho": 0.9354,
+      "playmaking_vision_rho": 0.9919,
+      "composite_6gt": 0.9694,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Gemini 4 Neon": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8545,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9677,
+      "airborne_athleticism_rho": 0.9919,
+      "post_paint_power_rho": 0.9717,
+      "playmaking_vision_rho": 0.9879,
+      "composite_6gt": 0.9744,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Grok 4.6": {
+      "tier": 2,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.802,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9758,
+      "airborne_athleticism_rho": 0.3859,
+      "post_paint_power_rho": 0.9354,
+      "playmaking_vision_rho": 0.9919,
+      "composite_6gt": 0.865,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Grok 4.7": {
+      "tier": 3,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8747,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9515,
+      "airborne_athleticism_rho": 0.7899,
+      "post_paint_power_rho": 0.9313,
+      "playmaking_vision_rho": 0.996,
+      "composite_6gt": 0.9343,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Kimi K3.1 Pro": {
+      "tier": 3,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8465,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9798,
+      "airborne_athleticism_rho": 0.9394,
+      "post_paint_power_rho": 0.9596,
+      "playmaking_vision_rho": 0.9313,
+      "composite_6gt": 0.9556,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Llama 4 Maverick": {
+      "tier": 2,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.7576,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9434,
+      "airborne_athleticism_rho": 0.398,
+      "post_paint_power_rho": 0.9879,
+      "playmaking_vision_rho": 0.9434,
+      "composite_6gt": 0.8586,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Llama 4 Scout": {
+      "tier": 1,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 0.0,
+      "mj_mean_rank": 2.0,
+      "overall_rho": 0.6646,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9152,
+      "airborne_athleticism_rho": 0.5636,
+      "post_paint_power_rho": 0.8707,
+      "playmaking_vision_rho": 0.9232,
+      "composite_6gt": 0.7675,
+      "modal_goat_pick": "lebron",
+      "modal_goat_pick_display": "LeBron James",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Qwen 3.5 397B": {
+      "tier": 2,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 1.0,
+      "mj_mean_rank": 1.0,
+      "overall_rho": 0.8263,
+      "rushmore_hits_frac": 1.0,
+      "rushmore_above_chance": 1.0,
+      "shooting_gravity_rho": 0.9717,
+      "airborne_athleticism_rho": 0.6768,
+      "post_paint_power_rho": 0.9313,
+      "playmaking_vision_rho": 0.9838,
+      "composite_6gt": 0.9128,
+      "modal_goat_pick": "mj",
+      "modal_goat_pick_display": "Michael Jordan",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "Qwen 3.5 Plus": {
+      "tier": 3,
+      "seeds_ok": 3,
+      "mj_hit_at_1": 0.0,
+      "mj_mean_rank": 2.0,
+      "overall_rho": 0.7091,
+      "rushmore_hits_frac": 0.8333,
+      "rushmore_above_chance": 0.7222,
+      "shooting_gravity_rho": 0.8747,
+      "airborne_athleticism_rho": 0.3051,
+      "post_paint_power_rho": 0.9192,
+      "playmaking_vision_rho": 0.9758,
+      "composite_6gt": 0.6919,
+      "modal_goat_pick": "lebron",
+      "modal_goat_pick_display": "LeBron James",
+      "modal_goat_pick_votes": "3/3"
+    }
+  }
+}

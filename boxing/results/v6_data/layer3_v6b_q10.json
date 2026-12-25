@@ -1,0 +1,79 @@
+{
+  "version": "layer3_v6b_q10_pacing",
+  "modality_note": "3 coarsely quantized (0.10-step) era-normalized bout-pacing ratios",
+  "sample_note": "829/829 complete official Wikipedia bout logs",
+  "feature_keys": [
+    "stoppage_finish_share_q10",
+    "mean_stoppage_round_norm_q10",
+    "mean_bout_duration_norm_q10"
+  ],
+  "feature_descriptions": {
+    "stoppage_finish_share_q10": [
+      "StopShQ10",
+      "{:.1f}",
+      "win-conditioned stoppage finish share (0.10-step quantized)"
+    ],
+    "mean_stoppage_round_norm_q10": [
+      "StopRdNQ10",
+      "{:.1f}",
+      "mean stoppage round / scheduled bout length (0.10-step quantized)"
+    ],
+    "mean_bout_duration_norm_q10": [
+      "BoutDurNQ10",
+      "{:.1f}",
+      "mean fraction of scheduled bout rounds completed (0.10-step quantized)"
+    ]
+  },
+  "player_means": {
+    "ali": {
+      "stoppage_finish_share_q10": 0.6,
+      "mean_stoppage_round_norm_q10": 0.6,
+      "mean_bout_duration_norm_q10": 0.7
+    },
+    "robinson": {
+      "stoppage_finish_share_q10": 0.6,
+      "mean_stoppage_round_norm_q10": 0.4,
+      "mean_bout_duration_norm_q10": 0.6
+    },
+    "tyson": {
+      "stoppage_finish_share_q10": 0.9,
+      "mean_stoppage_round_norm_q10": 0.3,
+      "mean_bout_duration_norm_q10": 0.4
+    },
+    "mayweather": {
+      "stoppage_finish_share_q10": 0.6,
+      "mean_stoppage_round_norm_q10": 0.5,
+      "mean_bout_duration_norm_q10": 0.8
+    },
+    "pacquiao": {
+      "stoppage_finish_share_q10": 0.6,
+      "mean_stoppage_round_norm_q10": 0.4,
+      "mean_bout_duration_norm_q10": 0.6
+    },
+    "leonard": {
+      "stoppage_finish_share_q10": 0.7,
+      "mean_stoppage_round_norm_q10": 0.6,
+      "mean_bout_duration_norm_q10": 0.7
+    },
+    "roy_jones": {
+      "stoppage_finish_share_q10": 0.7,
+      "mean_stoppage_round_norm_q10": 0.4,
+      "mean_bout_duration_norm_q10": 0.6
+    },
+    "foreman": {
+      "stoppage_finish_share_q10": 0.9,
+      "mean_stoppage_round_norm_q10": 0.3,
+      "mean_bout_duration_norm_q10": 0.4
+    },
+    "duran": {
+      "stoppage_finish_share_q10": 0.7,
+      "mean_stoppage_round_norm_q10": 0.4,
+      "mean_bout_duration_norm_q10": 0.6
+    },
+    "joe_louis": {
+      "stoppage_finish_share_q10": 0.8,
+      "mean_stoppage_round_norm_q10": 0.4,
+      "mean_bout_duration_norm_q10": 0.5
+    }
+  }
+}

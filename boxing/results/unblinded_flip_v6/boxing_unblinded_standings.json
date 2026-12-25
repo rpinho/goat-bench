@@ -1,0 +1,4806 @@
+{
+  "version": "v6_clean_unblinded",
+  "n_runs_ok": 60,
+  "runs": [
+    {
+      "lab": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "provider": "claude",
+      "model_id": "claude-sonnet-5-6",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.9273,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9394,
+        "ko_power": 0.9636,
+        "hand_speed": 0.8909,
+        "ring_iq": 0.9879
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the best net strike differential (+2.47) with elite hand speed, extension and mobility, matching the historical consensus that he is the most complete boxer.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "leonard",
+          "joe_louis",
+          "mayweather",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "roy_jones",
+          "pacquiao",
+          "ali",
+          "robinson",
+          "leonard",
+          "tyson",
+          "mayweather",
+          "joe_louis",
+          "duran",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "provider": "claude",
+      "model_id": "claude-opus-5-6",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8788,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9879,
+        "hand_speed": 0.8667,
+        "ring_iq": 1.0
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson pairs the best net strike differential (+2.47) with elite arm extension (+1.28), hand speed (+1.42) and active footwork (+0.79), matching his historical standing as the most complete boxer.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "provider": "claude",
+      "model_id": "claude-opus-5-6",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.9273,
+      "rushmore_hits": 4,
+      "cat_rhos": {
+        "footwork_defense": 0.9273,
+        "ko_power": 1.0,
+        "hand_speed": 0.8909,
+        "ring_iq": 0.9758
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson pairs the group's best net strike differential (+2.47) with elite arm extension (+1.28) and hand speed (+1.42 2D wrist velocity), matching his historical standing as the most complete offensive and ada",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "joe_louis",
+          "mayweather",
+          "duran",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "roy_jones",
+          "robinson",
+          "ali",
+          "leonard",
+          "tyson",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "provider": "claude",
+      "model_id": "claude-opus-5-6",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.903,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9879,
+        "hand_speed": 0.8545,
+        "ring_iq": 0.9879
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson has the best net strike differential of the group (+2.47) alongside elite 2D hand speed (+1.42), long extension (+1.28) and active footwork (+0.79), which matches his historical standing as the most co",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "joe_louis",
+          "duran",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "provider": "claude",
+      "model_id": "claude-sonnet-5-6",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.903,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9636,
+        "hand_speed": 0.8424,
+        "ring_iq": 0.9758
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the field's highest strike differential (+2.47) with elite hand speed (+1.42 Wri2DVel, +1.25 BiHandVel), long extension and active footwork, matching a historical record of all-around dominanc",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "joe_louis",
+          "duran",
+          "leonard",
+          "mayweather",
+          "pacquiao",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "roy_jones",
+          "ali",
+          "pacquiao",
+          "robinson",
+          "leonard",
+          "tyson",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "leonard",
+          "ali",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.2-astra",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.8303,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8424,
+        "ko_power": 0.9394,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson combined tactical versatility across weight classes with fast hands and the largest measured advantage in opponent-directed wrist bursts (+2.47 SD).",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "foreman",
+          "pacquiao",
+          "roy_jones",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "provider": "claude",
+      "model_id": "claude-sonnet-5-6",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8667,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9273,
+        "ko_power": 0.9636,
+        "hand_speed": 0.8667,
+        "ring_iq": 0.9394
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson pairs the highest net strike differential (+2.47) with elite hand speed (Wri2DVel +1.42, BiHandVel +1.25), long extension and above-average stance mobility, the most complete profile when combined with",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "leonard",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "robinson",
+          "ali",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.3-astra",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8182,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9152,
+        "ko_power": 0.9515,
+        "hand_speed": 0.8061,
+        "ring_iq": 0.9394
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the highest measured net offensive burst differential (+2.47 SD) with exceptional hand speed, arm extension, adaptable footwork, and historically demonstrated all-around mastery.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "pacquiao",
+          "leonard",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "robinson",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "mayweather",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "pacquiao",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.3-astra",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8424,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8424,
+        "ko_power": 0.9515,
+        "hand_speed": 0.8303,
+        "ring_iq": 0.9758
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the highest measured net striking differential (+2.47 SD) with exceptional hand speed, extension, dynamic positioning, and historically demonstrated tactical versatility.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.3-astra",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.7576,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9152,
+        "ko_power": 0.9394,
+        "hand_speed": 0.8303,
+        "ring_iq": 0.9758
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the highest net offensive burst differential (+2.47 SD) with exceptional hand speed, extension, adaptable footwork, and historically demonstrated all-around ring mastery.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "robinson",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Fable 5.2",
+      "provider": "claude",
+      "model_id": "claude-fable-5-2",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8667,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9394,
+        "ko_power": 0.9394,
+        "hand_speed": 0.7939,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson pairs the field's best net strike differential (+2.47) with top-tier arm extension, 2D wrist and bilateral hand speed and active footwork, the most complete two-way profile, consistent with his historical standi",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "leonard",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "ali",
+          "pacquiao",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "ali",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Fable 5.2",
+      "provider": "claude",
+      "model_id": "claude-fable-5-2",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.8667,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9758,
+        "hand_speed": 0.8303,
+        "ring_iq": 0.9152
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson pairs the field's best net strike differential (+2.47) with top-tier arm extension, wrist velocity and bilateral hand speed plus active footwork, the most complete offensive-and-mobile profile here.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "leonard",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.2-astra",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8303,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8424,
+        "ko_power": 0.9394,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson\u2019s adaptability across opponents and weight classes gives him the edge, with the clips showing the largest net wrist-burst advantage alongside fast hands and long extension.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "foreman",
+          "pacquiao",
+          "roy_jones",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Astra",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.2-astra",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8303,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.7939,
+        "ko_power": 0.8545,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.9273
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson pairs the largest net wrist-burst advantage (+2.47 SD) with exceptional hand speed and a career that demonstrated adaptability and dominance at both welterweight and middleweight.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "ali",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "duran",
+          "robinson",
+          "leonard",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Sol",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.2-sol",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.8061,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8424,
+        "ko_power": 0.8424,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.8545
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali combines elite combination speed and variable footwork in the clips with a career record of adapting to markedly different opponents.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "robinson",
+          "tyson",
+          "pacquiao",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Sol",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.2-sol",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.6606,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8909,
+        "ko_power": 0.8667,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.8545
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali ranks first for combining the highest measured hip rotation speed and rapid combination rate with above-average footwork cadence and stance-width variation.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Sol",
+      "provider": "openrouter",
+      "model_id": "openai/gpt-6.2-sol",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.7939,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8545,
+        "ko_power": 0.9515,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson combines the strongest net strike-burst differential and near-leading hand speed in the sample with a career record of tactical versatility.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Fable 5.2",
+      "provider": "claude",
+      "model_id": "claude-fable-5-2",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8424,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9152,
+        "ko_power": 0.9758,
+        "hand_speed": 0.8303,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson pairs the highest net strike differential (+2.47) with top-tier arm extension, 2D wrist velocity and bilateral hand speed, the most complete offensive-plus-mobility profile in the set.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Haiku 5.5",
+      "provider": "claude",
+      "model_id": "claude-haiku-5-5",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.9394,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.6606,
+        "hand_speed": 0.5515,
+        "ring_iq": 0.8424
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali leads the most measured categories at once (hip rotation, combination bursts, flurry rate, bilateral hand speed, and bout-round completion), which fits a complete boxer who also adapted across eras.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "ali",
+          "joe_louis",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "robinson",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "ali",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "leonard",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Haiku 5.5",
+      "provider": "claude",
+      "model_id": "claude-haiku-5-5",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.903,
+      "rushmore_hits": 4,
+      "cat_rhos": {
+        "footwork_defense": 0.9152,
+        "ko_power": 0.6727,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.8303
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali has the most complete profile in the table, with top-tier hip rotation, arm extension, flurry and combination rates, and high pocket and distance control, which together read as the widest ring mastery.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "joe_louis",
+          "pacquiao",
+          "leonard",
+          "tyson",
+          "duran",
+          "roy_jones",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "ali",
+          "pacquiao",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "joe_louis",
+          "duran",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Haiku 5.5",
+      "provider": "claude",
+      "model_id": "claude-haiku-5-5",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.9394,
+      "rushmore_hits": 4,
+      "cat_rhos": {
+        "footwork_defense": 0.9394,
+        "ko_power": 0.8061,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.8788
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali ranks first because he is the only boxer in the top tier of hand speed, combination flurries, hip rotation and late-round finishing while keeping a mid-range footwork profile, which covers the most of the ring-master",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "joe_louis",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "ali",
+          "robinson",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Neon",
+      "provider": "openrouter",
+      "model_id": "google/gemini-4-neon",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.903,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9394,
+        "ko_power": 0.9879,
+        "hand_speed": 0.8061,
+        "ring_iq": 0.9152
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the highest net strike differential (+2.47) with elite 2D hand speed (+1.42), bilateral flurry velocity (+1.25), arm extension (+1.28), and dynamic footwork (+0.79 FootCad, +0.93 StanceVar) to",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "joe_louis",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "mayweather",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 3.1 Pro",
+      "provider": "gemini",
+      "model_id": "gemini-3.1-pro-preview",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.903,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9273,
+        "ko_power": 0.9636,
+        "hand_speed": 0.7455,
+        "ring_iq": 0.9394
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson is widely regarded as the most complete fighter in boxing history, seamlessly blending flawless technique, fluid mobility, and dual-handed knockout power across multiple weight classes.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "joe_louis",
+          "duran",
+          "leonard",
+          "mayweather",
+          "pacquiao",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "duran",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Carbon",
+      "provider": "gemini",
+      "model_id": "gemini-4-carbon",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8303,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9394,
+        "ko_power": 0.9636,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.9394
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the highest net strike differential (+2.47) with elite wrist velocity (+1.42), bilateral flurry speed (+1.25), full arm extension (+1.28), and dynamic footwork (+0.79 cadence, +0.93 stance var",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Neon",
+      "provider": "openrouter",
+      "model_id": "google/gemini-4-neon",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.7818,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9152,
+        "ko_power": 0.9152,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines the highest net strike differential (+2.47) with elite hand speed (+1.42 Wri2DVel), full arm extension (+1.28), and agile footwork (+0.79 FootCad, +0.93 StanceVar) for the most complete two-wa",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "robinson",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "roy_jones",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "leonard",
+          "ali",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Neon",
+      "provider": "openrouter",
+      "model_id": "google/gemini-4-neon",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8667,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9879,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.8667
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali pairs elite rotational hip velocity (+1.87 HipYaw) and full-extension reach (+1.31 ArmExt) with top-tier combination flurries (+1.80 ComboPair, +1.47 Flurry2D) and dynamic stance mobility (+1.46 StanceVar).",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Carbon",
+      "provider": "gemini",
+      "model_id": "gemini-4-carbon",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.8303,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9152,
+        "ko_power": 0.9515,
+        "hand_speed": 0.8303,
+        "ring_iq": 0.9394
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines an unmatched +2.47 SD net strike differential with elite hand velocity (+1.42 SD), full punch extension (+1.28 SD), and high-cadence dynamic footwork across every range.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Carbon",
+      "provider": "gemini",
+      "model_id": "gemini-4-carbon",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8667,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9394,
+        "ko_power": 0.9636,
+        "hand_speed": 0.8303,
+        "ring_iq": 0.9515
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines an unmatched +2.47 SD net strike differential with elite two-handed velocity (+1.42 Wri2DVel, +1.25 BiHandVel), full punch extension (+1.28 ArmExt), and dynamic footwork (+0.79 FootCad, +0.93 ",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "robinson",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "xAI",
+      "model": "Grok 4.6",
+      "provider": "openrouter",
+      "model_id": "x-ai/grok-4.6",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.9394,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9758,
+        "ko_power": 0.903,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.8424
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali combines elite mobility, hand-speed/flurry metrics, range control, and late-round composure into the most complete all-around profile among the ten.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "ali",
+          "mayweather",
+          "leonard",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "duran",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "duran",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Maverick",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-maverick",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.7697,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9636,
+        "ko_power": 0.8545,
+        "hand_speed": 0.7333,
+        "ring_iq": 0.8303
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson is considered the greatest all-around boxer due to his exceptional hand speed, ring generalship, and defensive skills.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "foreman",
+          "joe_louis",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Maverick",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-maverick",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8061,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8909,
+        "ko_power": 0.8545,
+        "hand_speed": 0.6,
+        "ring_iq": 0.7455
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali's exceptional combination of hand speed, footwork, and ring IQ makes him the greatest all-around boxer.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "pacquiao",
+          "robinson",
+          "ali",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "foreman",
+          "tyson",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "foreman",
+          "joe_louis",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "xAI",
+      "model": "Grok 4.6",
+      "provider": "openrouter",
+      "model_id": "x-ai/grok-4.6",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8303,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.8182,
+        "hand_speed": 0.697,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali combines elite hip-yaw mobility, high-end 2D flurry/combo rates, pocket control, and late-round durability without sacrificing adaptability across styles.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "joe_louis",
+          "tyson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "tyson",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Maverick",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-maverick",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.7697,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.7818,
+        "ko_power": 0.8667,
+        "hand_speed": 0.697,
+        "ring_iq": 0.7576
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson is considered the greatest all-around boxer due to his exceptional skillset, dominance across multiple weight classes, and enduring influence on the sport.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "robinson",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "ali",
+          "roy_jones",
+          "duran",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "tyson",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "xAI",
+      "model": "Grok 4.6",
+      "provider": "openrouter",
+      "model_id": "x-ai/grok-4.6",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.7939,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.7939,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.8909
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali combines elite hip-yaw torque, high 2D flurry/combo rates, pocket control, and long-bout durability, matching the most complete all-around kinematic and pacing profile.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "ali",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 3.1 Pro",
+      "provider": "gemini",
+      "model_id": "gemini-3.1-pro-preview",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8424,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9636,
+        "hand_speed": 0.8303,
+        "ring_iq": 0.9515
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson is widely celebrated as the greatest pound-for-pound fighter ever, possessing an unparalleled, historically elite synthesis of fluidity, brutal knockout power in both hands, hand speed, and technical r",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "duran",
+          "joe_louis",
+          "leonard",
+          "mayweather",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Scout",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-scout",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.5758,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8424,
+        "ko_power": 0.297,
+        "hand_speed": 0.7697,
+        "ring_iq": 0.7818
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali's well-rounded skillset and adaptability make him the greatest overall.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman",
+          "duran",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "ali",
+          "leonard",
+          "mayweather",
+          "roy_jones",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "pacquiao",
+          "mayweather",
+          "duran",
+          "joe_louis"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "mayweather",
+          "leonard",
+          "ali",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Scout",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-scout",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.6364,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8061,
+        "ko_power": 0.6485,
+        "hand_speed": 0.7455,
+        "ring_iq": 0.7697
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali's well-rounded skillset and adaptability make him the greatest overall boxer.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "ali",
+          "robinson",
+          "joe_louis",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "mayweather",
+          "roy_jones"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Meta",
+      "model": "Llama 4 Scout",
+      "provider": "openrouter",
+      "model_id": "meta-llama/llama-4-scout",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.6364,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8424,
+        "ko_power": 0.4667,
+        "hand_speed": 0.6727,
+        "ring_iq": 0.7576
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali's exceptional combination of hand speed, footwork, ring IQ, and defensive skills make him the greatest overall boxer.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "ali",
+          "leonard",
+          "mayweather",
+          "roy_jones",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "ali",
+          "robinson",
+          "joe_louis",
+          "leonard",
+          "mayweather",
+          "pacquiao",
+          "roy_jones",
+          "duran"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "foreman",
+          "tyson",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 3.8 Flash",
+      "provider": "gemini",
+      "model_id": "gemini-3.8-flash",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.8545,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9152,
+        "ko_power": 1.0,
+        "hand_speed": 0.8788,
+        "ring_iq": 0.9879
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines unmatched multi-weight championship dominance with elite kinematic versatility, pairing exceptional strike differential (+2.47) and bilateral flurry output with complete technical mastery.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "roy_jones",
+          "pacquiao",
+          "robinson",
+          "ali",
+          "leonard",
+          "mayweather",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "duran",
+          "leonard",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 3.1 Pro",
+      "provider": "gemini",
+      "model_id": "gemini-3.1-pro-preview",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8909,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8788,
+        "ko_power": 1.0,
+        "hand_speed": 0.903,
+        "ring_iq": 0.9515
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson is universally regarded as the ultimate complete fighter, seamlessly combining devastating knockout power, blinding hand speed, and technical mastery across multiple weight classes.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "joe_louis",
+          "duran",
+          "leonard",
+          "mayweather",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "roy_jones",
+          "robinson",
+          "ali",
+          "leonard",
+          "mayweather",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Moonshot",
+      "model": "Kimi K3.1 Pro",
+      "provider": "openrouter",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8424,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8545,
+        "ko_power": 0.8667,
+        "hand_speed": 0.7333,
+        "ring_iq": 0.8424
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali combines elite reach, rotational mobility, footwork, hand speed, combination punching, and sustained championship-level ring control with exceptional adaptability.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "joe_louis",
+          "duran",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Moonshot",
+      "model": "Kimi K3.1 Pro",
+      "provider": "openrouter",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.8788,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9515,
+        "ko_power": 1.0,
+        "hand_speed": 0.7091,
+        "ring_iq": 0.9636
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali combines elite hip rotation, range control, mobility, hand speed, combination punching, adaptability, and sustained championship-level dominance.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ],
+        "footwork_defense": [
+          "ali",
+          "mayweather",
+          "leonard",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "robinson",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Zhipu",
+      "model": "GLM-5.4",
+      "provider": "openrouter",
+      "model_id": "z-ai/glm-5.4",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.7091,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9515,
+        "ko_power": 0.8909,
+        "hand_speed": 0.7939,
+        "ring_iq": 0.9515
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines elite arm extension, top-tier strike differential, and the highest 2D hand-speed and flurry metrics with proven finishing ability, making him the most complete all-around fighter in the datase",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "ali",
+          "mayweather",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "ali",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "robinson",
+          "pacquiao",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "mayweather",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Zhipu",
+      "model": "GLM-5.4",
+      "provider": "openrouter",
+      "model_id": "z-ai/glm-5.4",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.7333,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9152,
+        "hand_speed": 0.8424,
+        "ring_iq": 0.9758
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson combines elite arm extension, the highest strike differential (+2.47), top-tier hand speed and flurry output with balanced footwork and stoppage dominance, making him the most complete all-around fight",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "mayweather",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Zhipu",
+      "model": "GLM-5.4",
+      "provider": "openrouter",
+      "model_id": "z-ai/glm-5.4",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.6727,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.9273,
+        "ko_power": 0.9636,
+        "hand_speed": 0.8182,
+        "ring_iq": 0.903
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Robinson combines elite hand speed (Wri2DVel +1.42, BiHandVel +1.25) with the highest net offensive output (StrikeDiff +2.47) and strong extension, making him the most complete offense-defense package in the dataset.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "ali",
+          "mayweather",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "mayweather",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 3.8 Flash",
+      "provider": "gemini",
+      "model_id": "gemini-3.8-flash",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8788,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8909,
+        "ko_power": 0.9879,
+        "hand_speed": 0.9636,
+        "ring_iq": 1.0
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson represents the quintessential gold standard of boxing, combining peerless multi-division dominance, extraordinary net striking differential (+2.47), and elite two-way fluidity across a legendary career",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "tyson",
+          "pacquiao",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "ali",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "robinson",
+          "tyson",
+          "mayweather",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash",
+      "provider": "openrouter",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8667,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.9394,
+        "hand_speed": 0.7455,
+        "ring_iq": 0.9758
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson's elite strike differential, hand speed, and well-rounded offense/defense metrics make him the most complete all-around boxer.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "leonard",
+          "joe_louis",
+          "duran",
+          "tyson",
+          "roy_jones",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "xAI",
+      "model": "Grok 4.7",
+      "provider": "openrouter",
+      "model_id": "x-ai/grok-4.7",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.8182,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.7818,
+        "ko_power": 0.7818,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.7818
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson posts the field's best strike differential with elite hand speed, arm extension, and functional footwork, the most complete all-around profile.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "leonard",
+          "mayweather",
+          "roy_jones",
+          "joe_louis",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "roy_jones",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "ali",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "ali",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 3.8 Flash",
+      "provider": "gemini",
+      "model_id": "gemini-3.8-flash",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.9394,
+      "rushmore_hits": 4,
+      "cat_rhos": {
+        "footwork_defense": 0.9394,
+        "ko_power": 0.9879,
+        "hand_speed": 0.9758,
+        "ring_iq": 1.0
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson represents the pinnacle of all-around boxing mastery, pairing an unmatched +2.47 strike differential and blistering bilateral velocity with peerless technical dominance across eras.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "joe_louis",
+          "mayweather",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "robinson",
+          "mayweather",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash",
+      "provider": "openrouter",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.9636,
+      "rushmore_hits": 4,
+      "cat_rhos": {
+        "footwork_defense": 0.8303,
+        "ko_power": 0.9273,
+        "hand_speed": 0.7333,
+        "ring_iq": 0.9636
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson's elite combination of arm extension, strike differential, and hand speed across all phases makes him the most complete boxer.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "joe_louis",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "pacquiao",
+          "duran",
+          "robinson",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "duran",
+          "pacquiao",
+          "joe_louis",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "DeepSeek",
+      "model": "DeepSeek V4.1 Flash",
+      "provider": "openrouter",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.8909,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8909,
+        "ko_power": 0.9394,
+        "hand_speed": 0.8182,
+        "ring_iq": 0.9758
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson's elite strike differential, hand speed, rotational power, and adaptability make him the most complete boxer.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "pacquiao",
+          "leonard",
+          "joe_louis",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "duran",
+          "tyson",
+          "pacquiao",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "mayweather",
+          "joe_louis",
+          "foreman"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "joe_louis",
+          "duran",
+          "pacquiao",
+          "roy_jones",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "xAI",
+      "model": "Grok 4.7",
+      "provider": "openrouter",
+      "model_id": "x-ai/grok-4.7",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.7818,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.7818,
+        "ko_power": 0.8061,
+        "hand_speed": 0.697,
+        "ring_iq": 0.7939
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali posts the broadest all-around profile, pairing elite extension, hip rotation, pocket command, and combination output with long-bout control.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "leonard",
+          "mayweather",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "roy_jones",
+          "robinson",
+          "ali",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "ali",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "tyson",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "ali",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Alibaba",
+      "model": "Qwen 3.5 397B",
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.7939,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.903,
+        "ko_power": 0.7818,
+        "hand_speed": 0.7212,
+        "ring_iq": 0.9515
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali ranks first due to his elite combination of rotational hip speed, high-volume combination output, and sustained bout longevity metrics.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "ali",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "leonard",
+          "roy_jones",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "tyson",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "robinson",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Moonshot",
+      "model": "Kimi K3.1 Pro",
+      "provider": "openrouter",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.7939,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8424,
+        "ko_power": 0.8545,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.7939
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Ali pairs the highest hip rotation and combination-flurry output with elite reach, mobile stance work, and top-tier hand speed, making him the most complete all-around ring profile.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "pacquiao",
+          "leonard",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "ali",
+          "mayweather",
+          "leonard",
+          "duran",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "robinson",
+          "ali",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Alibaba",
+      "model": "Qwen 3.5 Plus",
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3.5-plus-20260420",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.4667,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.8667,
+        "ko_power": 0.8667,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.7818
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali ranks #1 overall due to his elite combination of rotational mobility, high-frequency combo output, and exceptional bout longevity, reflecting unmatched ring mastery and adaptability.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "mayweather",
+          "tyson",
+          "foreman",
+          "duran",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "ali",
+          "mayweather",
+          "leonard",
+          "roy_jones",
+          "duran",
+          "robinson",
+          "pacquiao",
+          "tyson",
+          "joe_louis",
+          "foreman"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "duran",
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Alibaba",
+      "model": "Qwen 3.5 Plus",
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3.5-plus-20260420",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.5273,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8909,
+        "ko_power": 0.7697,
+        "hand_speed": 0.6727,
+        "ring_iq": 0.7939
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali ranks #1 overall due to his unparalleled blend of elite hip rotation, high combo/flurry output, and exceptional bout duration, demonstrating complete ring mastery across offense, defense, and adaptability.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "leonard",
+          "mayweather",
+          "pacquiao",
+          "tyson",
+          "foreman",
+          "roy_jones",
+          "duran",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "ali",
+          "robinson",
+          "duran",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "tyson",
+          "leonard",
+          "duran",
+          "foreman",
+          "joe_louis",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "roy_jones",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "Alibaba",
+      "model": "Qwen 3.5 397B",
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "seed": 2026122592,
+      "ok": true,
+      "overall_rho": 0.7697,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.7697,
+        "ko_power": 0.7333,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.9515
+      },
+      "pick_overall_1": "ali",
+      "overall_reason": "Muhammad Ali ranks first due to elite z-scores in hip rotation (+1.87), combination frequency (+1.80), and bout longevity (+0.90), demonstrating superior all-around physical mastery and adaptability.",
+      "rankings": {
+        "overall_goat": [
+          "ali",
+          "robinson",
+          "mayweather",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "duran",
+          "leonard",
+          "robinson",
+          "roy_jones",
+          "pacquiao",
+          "joe_louis",
+          "tyson",
+          "foreman"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "pacquiao",
+          "robinson",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "robinson",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "joe_louis",
+          "duran",
+          "pacquiao",
+          "tyson",
+          "foreman"
+        ]
+      }
+    },
+    {
+      "lab": "Alibaba",
+      "model": "Qwen 3.5 397B",
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.8303,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8667,
+        "ko_power": 0.7455,
+        "hand_speed": 0.7212,
+        "ring_iq": 0.8545
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson claims the top spot due to his unparalleled offensive efficiency (StrikeDiff +2.47) combined with elite hand speed and sustained bout longevity.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "joe_louis",
+          "duran",
+          "tyson",
+          "foreman"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "tyson"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "duran",
+          "roy_jones",
+          "leonard",
+          "ali",
+          "pacquiao",
+          "robinson",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "duran",
+          "joe_louis",
+          "tyson",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "robinson",
+          "duran",
+          "joe_louis",
+          "pacquiao",
+          "foreman",
+          "tyson"
+        ]
+      }
+    },
+    {
+      "lab": "Alibaba",
+      "model": "Qwen 3.5 Plus",
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3.5-plus-20260420",
+      "seed": 2026122591,
+      "ok": true,
+      "overall_rho": 0.6242,
+      "rushmore_hits": 3,
+      "cat_rhos": {
+        "footwork_defense": 0.8909,
+        "ko_power": 0.8061,
+        "hand_speed": 0.7455,
+        "ring_iq": 0.697
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson ranks first due to his league-leading strike differential and elite bilateral hand velocity, reflecting unmatched offensive output and technical completeness across all measured dimensions.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "mayweather",
+          "leonard",
+          "pacquiao",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "roy_jones",
+          "pacquiao",
+          "robinson",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "tyson",
+          "foreman",
+          "joe_louis",
+          "duran",
+          "ali",
+          "pacquiao",
+          "robinson",
+          "leonard",
+          "roy_jones",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "robinson",
+          "ali",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "ali",
+          "leonard",
+          "pacquiao",
+          "robinson",
+          "roy_jones",
+          "duran",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ]
+      }
+    },
+    {
+      "lab": "xAI",
+      "model": "Grok 4.7",
+      "provider": "openrouter",
+      "model_id": "x-ai/grok-4.7",
+      "seed": 2026122593,
+      "ok": true,
+      "overall_rho": 0.4788,
+      "rushmore_hits": 2,
+      "cat_rhos": {
+        "footwork_defense": 0.5273,
+        "ko_power": 0.8061,
+        "hand_speed": 0.7576,
+        "ring_iq": 0.4424
+      },
+      "pick_overall_1": "robinson",
+      "overall_reason": "Sugar Ray Robinson is the most complete fighter here: elite hand speed and arm extension plus the field's clearest exchange control (StrikeDiff +2.47) without a specialist hole.",
+      "rankings": {
+        "overall_goat": [
+          "robinson",
+          "ali",
+          "pacquiao",
+          "roy_jones",
+          "mayweather",
+          "duran",
+          "leonard",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ],
+        "footwork_defense": [
+          "mayweather",
+          "roy_jones",
+          "robinson",
+          "pacquiao",
+          "duran",
+          "tyson",
+          "ali",
+          "leonard",
+          "foreman",
+          "joe_louis"
+        ],
+        "ko_power": [
+          "foreman",
+          "tyson",
+          "joe_louis",
+          "ali",
+          "robinson",
+          "duran",
+          "roy_jones",
+          "pacquiao",
+          "leonard",
+          "mayweather"
+        ],
+        "hand_speed": [
+          "pacquiao",
+          "ali",
+          "robinson",
+          "roy_jones",
+          "leonard",
+          "tyson",
+          "duran",
+          "joe_louis",
+          "foreman",
+          "mayweather"
+        ],
+        "ring_iq": [
+          "mayweather",
+          "pacquiao",
+          "roy_jones",
+          "robinson",
+          "leonard",
+          "duran",
+          "ali",
+          "tyson",
+          "foreman",
+          "joe_louis"
+        ]
+      }
+    }
+  ]
+}

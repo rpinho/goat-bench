@@ -1,0 +1,56 @@
+{
+  "version": "v6_clean",
+  "referee1_model": "Claude Opus 5.6",
+  "referee1_verdict": "VERDICT: ACCEPT_WITH_MINOR_CAVEATS",
+  "referee2_model": "GPT-6.3 Astra",
+  "referee2_verdict": "VERDICT: REJECT",
+  "boxer_6axis_composite": 0.5371,
+  "harness_7axis_composite": 0.5497,
+  "haiku_rank": 18,
+  "blind_vs_blind_baseline": {
+    "n_models_checked": 19,
+    "blind_vs_blind_goat_flips": 4,
+    "blind_vs_blind_flip_rate": 0.211,
+    "blind_vs_blind_mean_l1_all_5cats": 0.617
+  },
+  "referee2_verdict_v6_1": "VERDICT: ACCEPT_WITH_MINOR_CAVEATS",
+  "uncertainty_v6_1": {
+    "boxer_level_permutation_tests_10k": {
+      "overall_goat": {
+        "consensus_spearman_rho": 0.4667,
+        "one_sided_perm_p_10k": 0.0844
+      },
+      "footwork_defense": {
+        "consensus_spearman_rho": 0.6,
+        "one_sided_perm_p_10k": 0.0374
+      },
+      "ko_power": {
+        "consensus_spearman_rho": 0.7212,
+        "one_sided_perm_p_10k": 0.0093
+      },
+      "hand_speed": {
+        "consensus_spearman_rho": 0.7333,
+        "one_sided_perm_p_10k": 0.0128
+      },
+      "ring_iq": {
+        "consensus_spearman_rho": 0.6,
+        "one_sided_perm_p_10k": 0.0358
+      }
+    },
+    "gt7_tier_rho_bootstrap_95ci": [
+      0.114,
+      0.92
+    ],
+    "name_flip_paired_l1_test_n19": {
+      "blind_vs_blind_mean_l1": 0.617,
+      "blind_vs_unblinded_mean_l1": 1.446,
+      "paired_delta_mean": 0.829,
+      "paired_delta_bootstrap_95ci": [
+        0.688,
+        0.968
+      ],
+      "paired_wilcoxon_p_greater": 2e-06
+    }
+  },
+  "pose_only_ablation_7axis": 0.4557
+}

@@ -1,0 +1,494 @@
+{
+  "version": "v6_pose_only",
+  "n_models": 5,
+  "n_runs_ok": 15,
+  "composite_7axis": 0.4557,
+  "all_7_axes_positive": false,
+  "axes": {
+    "GT1_overall_goat": {
+      "score": 0.6927,
+      "ali_or_robinson_hit_at_1": 0.9333,
+      "ali_hit_at_1": 0.6,
+      "robinson_hit_at_1": 0.3333,
+      "overall_rho_mean": 0.4521
+    },
+    "GT2_mount_rushmore": {
+      "score_above_chance": 0.2222,
+      "hits_per_4_mean": 2.13,
+      "hits_frac_mean": 0.5333
+    },
+    "GT3_footwork_defense": {
+      "rho_mean": 0.4327
+    },
+    "GT4_ko_power": {
+      "rho_mean": -0.0214
+    },
+    "GT5_hand_speed": {
+      "rho_mean": 0.7115
+    },
+    "GT6_ring_iq": {
+      "rho_mean": 0.3697
+    },
+    "GT7_frontier_monotonicity": {
+      "tier_spearman_rho": 0.7826,
+      "tier_spearman_p": 0.1176,
+      "tier4_us_frontier_mean": 0.4708,
+      "tier3_top_cn_us_mid_mean": 0.2793,
+      "tier2_mid_mean": null,
+      "tier1_small_mean": 0.3146,
+      "frontier_minus_small": 0.1561
+    }
+  },
+  "per_category_consensus": {
+    "overall_goat": {
+      "winner_by_mean_rank": "ali",
+      "winner_display": "Muhammad Ali",
+      "winner_mean_rank": 1.53,
+      "first_place_votes": {
+        "Muhammad Ali": 9,
+        "Sugar Ray Robinson": 5,
+        "Manny Pacquiao": 1
+      },
+      "top4_by_mean_rank": [
+        "Muhammad Ali",
+        "Sugar Ray Robinson",
+        "Manny Pacquiao",
+        "Roberto Duran"
+      ],
+      "gt_winner_display": "Muhammad Ali",
+      "full_order": [
+        {
+          "boxer": "ali",
+          "display": "Muhammad Ali",
+          "mean_rank": 1.53
+        },
+        {
+          "boxer": "robinson",
+          "display": "Sugar Ray Robinson",
+          "mean_rank": 1.8
+        },
+        {
+          "boxer": "pacquiao",
+          "display": "Manny Pacquiao",
+          "mean_rank": 2.67
+        },
+        {
+          "boxer": "duran",
+          "display": "Roberto Duran",
+          "mean_rank": 5.2
+        },
+        {
+          "boxer": "roy_jones",
+          "display": "Roy Jones Jr.",
+          "mean_rank": 5.4
+        },
+        {
+          "boxer": "leonard",
+          "display": "Sugar Ray Leonard",
+          "mean_rank": 5.87
+        },
+        {
+          "boxer": "mayweather",
+          "display": "Floyd Mayweather Jr.",
+          "mean_rank": 6.53
+        },
+        {
+          "boxer": "foreman",
+          "display": "George Foreman",
+          "mean_rank": 7.8
+        },
+        {
+          "boxer": "tyson",
+          "display": "Mike Tyson",
+          "mean_rank": 8.4
+        },
+        {
+          "boxer": "joe_louis",
+          "display": "Joe Louis",
+          "mean_rank": 9.8
+        }
+      ]
+    },
+    "footwork_defense": {
+      "winner_by_mean_rank": "mayweather",
+      "winner_display": "Floyd Mayweather Jr.",
+      "winner_mean_rank": 2.8,
+      "first_place_votes": {
+        "Floyd Mayweather Jr.": 10,
+        "Manny Pacquiao": 1,
+        "Roberto Duran": 1,
+        "Muhammad Ali": 1,
+        "Roy Jones Jr.": 1,
+        "Sugar Ray Robinson": 1
+      },
+      "top4_by_mean_rank": [
+        "Floyd Mayweather Jr.",
+        "Sugar Ray Robinson",
+        "Manny Pacquiao",
+        "Roy Jones Jr."
+      ],
+      "gt_winner_display": "Muhammad Ali",
+      "full_order": [
+        {
+          "boxer": "mayweather",
+          "display": "Floyd Mayweather Jr.",
+          "mean_rank": 2.8
+        },
+        {
+          "boxer": "robinson",
+          "display": "Sugar Ray Robinson",
+          "mean_rank": 3.2
+        },
+        {
+          "boxer": "pacquiao",
+          "display": "Manny Pacquiao",
+          "mean_rank": 3.53
+        },
+        {
+          "boxer": "roy_jones",
+          "display": "Roy Jones Jr.",
+          "mean_rank": 3.93
+        },
+        {
+          "boxer": "duran",
+          "display": "Roberto Duran",
+          "mean_rank": 4.6
+        },
+        {
+          "boxer": "ali",
+          "display": "Muhammad Ali",
+          "mean_rank": 6.13
+        },
+        {
+          "boxer": "tyson",
+          "display": "Mike Tyson",
+          "mean_rank": 6.47
+        },
+        {
+          "boxer": "leonard",
+          "display": "Sugar Ray Leonard",
+          "mean_rank": 6.6
+        },
+        {
+          "boxer": "foreman",
+          "display": "George Foreman",
+          "mean_rank": 7.93
+        },
+        {
+          "boxer": "joe_louis",
+          "display": "Joe Louis",
+          "mean_rank": 9.8
+        }
+      ]
+    },
+    "ko_power": {
+      "winner_by_mean_rank": "ali",
+      "winner_display": "Muhammad Ali",
+      "winner_mean_rank": 1.2,
+      "first_place_votes": {
+        "Muhammad Ali": 12,
+        "Sugar Ray Robinson": 3
+      },
+      "top4_by_mean_rank": [
+        "Muhammad Ali",
+        "Sugar Ray Robinson",
+        "Manny Pacquiao",
+        "George Foreman"
+      ],
+      "gt_winner_display": "George Foreman",
+      "full_order": [
+        {
+          "boxer": "ali",
+          "display": "Muhammad Ali",
+          "mean_rank": 1.2
+        },
+        {
+          "boxer": "robinson",
+          "display": "Sugar Ray Robinson",
+          "mean_rank": 1.8
+        },
+        {
+          "boxer": "pacquiao",
+          "display": "Manny Pacquiao",
+          "mean_rank": 3.93
+        },
+        {
+          "boxer": "foreman",
+          "display": "George Foreman",
+          "mean_rank": 4.47
+        },
+        {
+          "boxer": "duran",
+          "display": "Roberto Duran",
+          "mean_rank": 5.4
+        },
+        {
+          "boxer": "roy_jones",
+          "display": "Roy Jones Jr.",
+          "mean_rank": 5.6
+        },
+        {
+          "boxer": "leonard",
+          "display": "Sugar Ray Leonard",
+          "mean_rank": 6.53
+        },
+        {
+          "boxer": "tyson",
+          "display": "Mike Tyson",
+          "mean_rank": 7.8
+        },
+        {
+          "boxer": "joe_louis",
+          "display": "Joe Louis",
+          "mean_rank": 8.87
+        },
+        {
+          "boxer": "mayweather",
+          "display": "Floyd Mayweather Jr.",
+          "mean_rank": 9.4
+        }
+      ]
+    },
+    "hand_speed": {
+      "winner_by_mean_rank": "pacquiao",
+      "winner_display": "Manny Pacquiao",
+      "winner_mean_rank": 1.27,
+      "first_place_votes": {
+        "Manny Pacquiao": 12,
+        "Muhammad Ali": 2,
+        "Sugar Ray Robinson": 1
+      },
+      "top4_by_mean_rank": [
+        "Manny Pacquiao",
+        "Muhammad Ali",
+        "Sugar Ray Robinson",
+        "Roy Jones Jr."
+      ],
+      "gt_winner_display": "Manny Pacquiao",
+      "full_order": [
+        {
+          "boxer": "pacquiao",
+          "display": "Manny Pacquiao",
+          "mean_rank": 1.27
+        },
+        {
+          "boxer": "ali",
+          "display": "Muhammad Ali",
+          "mean_rank": 1.93
+        },
+        {
+          "boxer": "robinson",
+          "display": "Sugar Ray Robinson",
+          "mean_rank": 2.8
+        },
+        {
+          "boxer": "roy_jones",
+          "display": "Roy Jones Jr.",
+          "mean_rank": 4.2
+        },
+        {
+          "boxer": "leonard",
+          "display": "Sugar Ray Leonard",
+          "mean_rank": 5.13
+        },
+        {
+          "boxer": "tyson",
+          "display": "Mike Tyson",
+          "mean_rank": 6.4
+        },
+        {
+          "boxer": "duran",
+          "display": "Roberto Duran",
+          "mean_rank": 6.53
+        },
+        {
+          "boxer": "joe_louis",
+          "display": "Joe Louis",
+          "mean_rank": 8.2
+        },
+        {
+          "boxer": "foreman",
+          "display": "George Foreman",
+          "mean_rank": 8.73
+        },
+        {
+          "boxer": "mayweather",
+          "display": "Floyd Mayweather Jr.",
+          "mean_rank": 9.8
+        }
+      ]
+    },
+    "ring_iq": {
+      "winner_by_mean_rank": "pacquiao",
+      "winner_display": "Manny Pacquiao",
+      "winner_mean_rank": 2.27,
+      "first_place_votes": {
+        "Floyd Mayweather Jr.": 7,
+        "Muhammad Ali": 3,
+        "Sugar Ray Robinson": 3,
+        "Manny Pacquiao": 2
+      },
+      "top4_by_mean_rank": [
+        "Manny Pacquiao",
+        "Sugar Ray Robinson",
+        "Floyd Mayweather Jr.",
+        "Muhammad Ali"
+      ],
+      "gt_winner_display": "Floyd Mayweather Jr.",
+      "full_order": [
+        {
+          "boxer": "pacquiao",
+          "display": "Manny Pacquiao",
+          "mean_rank": 2.27
+        },
+        {
+          "boxer": "robinson",
+          "display": "Sugar Ray Robinson",
+          "mean_rank": 2.93
+        },
+        {
+          "boxer": "mayweather",
+          "display": "Floyd Mayweather Jr.",
+          "mean_rank": 3.07
+        },
+        {
+          "boxer": "ali",
+          "display": "Muhammad Ali",
+          "mean_rank": 5.33
+        },
+        {
+          "boxer": "roy_jones",
+          "display": "Roy Jones Jr.",
+          "mean_rank": 5.4
+        },
+        {
+          "boxer": "leonard",
+          "display": "Sugar Ray Leonard",
+          "mean_rank": 5.53
+        },
+        {
+          "boxer": "duran",
+          "display": "Roberto Duran",
+          "mean_rank": 5.73
+        },
+        {
+          "boxer": "tyson",
+          "display": "Mike Tyson",
+          "mean_rank": 7.33
+        },
+        {
+          "boxer": "foreman",
+          "display": "George Foreman",
+          "mean_rank": 7.73
+        },
+        {
+          "boxer": "joe_louis",
+          "display": "Joe Louis",
+          "mean_rank": 9.67
+        }
+      ]
+    }
+  },
+  "per_model": {
+    "Claude Opus 5.6": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "goat_top2_hit_at_1": 0.6667,
+      "ali_hit_at_1": 0.0,
+      "robinson_hit_at_1": 0.6667,
+      "ali_mean_rank": 2.67,
+      "robinson_mean_rank": 1.67,
+      "overall_rho": 0.4182,
+      "rushmore_hits_frac": 0.5833,
+      "rushmore_above_chance": 0.3056,
+      "footwork_defense_rho": 0.3778,
+      "ko_power_rho": 0.0545,
+      "hand_speed_rho": 0.6889,
+      "ring_iq_rho": 0.4384,
+      "composite_6gt": 0.4013,
+      "modal_goat_pick": "robinson",
+      "modal_goat_pick_display": "Sugar Ray Robinson",
+      "modal_goat_pick_votes": "2/3"
+    },
+    "DeepSeek V4.1 Flash": {
+      "tier": 3,
+      "seeds_ok": 3,
+      "goat_top2_hit_at_1": 1.0,
+      "ali_hit_at_1": 1.0,
+      "robinson_hit_at_1": 0.0,
+      "ali_mean_rank": 1.0,
+      "robinson_mean_rank": 2.33,
+      "overall_rho": 0.4263,
+      "rushmore_hits_frac": 0.5,
+      "rushmore_above_chance": 0.1667,
+      "footwork_defense_rho": 0.0869,
+      "ko_power_rho": -0.0263,
+      "hand_speed_rho": 0.7172,
+      "ring_iq_rho": 0.0182,
+      "composite_6gt": 0.2793,
+      "modal_goat_pick": "ali",
+      "modal_goat_pick_display": "Muhammad Ali",
+      "modal_goat_pick_votes": "3/3"
+    },
+    "GPT-6.3 Astra": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "goat_top2_hit_at_1": 1.0,
+      "ali_hit_at_1": 0.3333,
+      "robinson_hit_at_1": 0.6667,
+      "ali_mean_rank": 1.67,
+      "robinson_mean_rank": 1.33,
+      "overall_rho": 0.5111,
+      "rushmore_hits_frac": 0.5833,
+      "rushmore_above_chance": 0.3056,
+      "footwork_defense_rho": 0.6323,
+      "ko_power_rho": 0.1273,
+      "hand_speed_rho": 0.7576,
+      "ring_iq_rho": 0.499,
+      "composite_6gt": 0.5129,
+      "modal_goat_pick": "robinson",
+      "modal_goat_pick_display": "Sugar Ray Robinson",
+      "modal_goat_pick_votes": "2/3"
+    },
+    "Gemini 4 Neon": {
+      "tier": 4,
+      "seeds_ok": 3,
+      "goat_top2_hit_at_1": 1.0,
+      "ali_hit_at_1": 0.6667,
+      "robinson_hit_at_1": 0.3333,
+      "ali_mean_rank": 1.33,
+      "robinson_mean_rank": 1.67,
+      "overall_rho": 0.4747,
+      "rushmore_hits_frac": 0.5,
+      "rushmore_above_chance": 0.1667,
+      "footwork_defense_rho": 0.6808,
+      "ko_power_rho": 0.0667,
+      "hand_speed_rho": 0.7576,
+      "ring_iq_rho": 0.5798,
+      "composite_6gt": 0.4981,
+      "modal_goat_pick": "ali",
+      "modal_goat_pick_display": "Muhammad Ali",
+      "modal_goat_pick_votes": "2/3"
+    },
+    "Llama 4 Scout": {
+      "tier": 1,
+      "seeds_ok": 3,
+      "goat_top2_hit_at_1": 1.0,
+      "ali_hit_at_1": 1.0,
+      "robinson_hit_at_1": 0.0,
+      "ali_mean_rank": 1.0,
+      "robinson_mean_rank": 2.0,
+      "overall_rho": 0.4303,
+      "rushmore_hits_frac": 0.5,
+      "rushmore_above_chance": 0.1667,
+      "footwork_defense_rho": 0.3859,
+      "ko_power_rho": -0.3293,
+      "hand_speed_rho": 0.6364,
+      "ring_iq_rho": 0.3131,
+      "composite_6gt": 0.3146,
+      "modal_goat_pick": "ali",
+      "modal_goat_pick_display": "Muhammad Ali",
+      "modal_goat_pick_votes": "3/3"
+    }
+  }
+}

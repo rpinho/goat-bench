@@ -1,0 +1,127 @@
+{
+  "version": "v6_equalized_2d_flurry",
+  "modality_note": "zero-Z-jitter 2D image-plane hand-speed, combination flurry & ring-mobility kinematics",
+  "sample_note": "exact 94 equalized visually verified fight clips",
+  "feature_keys": [
+    "wrist_2d_p90_tls",
+    "bilateral_hand_vel_p85",
+    "flurry_2d_peak_rate_hz",
+    "rapid_combo_pair_rate_hz",
+    "head_2d_slip_p85_tls",
+    "ring_2d_mobility_p85_tls"
+  ],
+  "feature_descriptions": {
+    "wrist_2d_p90_tls": [
+      "Wri2DVel",
+      "{:.2f}",
+      "90th-pct 2D camera-plane wrist speed relative to shoulder (TL/s, zero depth jitter)"
+    ],
+    "bilateral_hand_vel_p85": [
+      "BiHandVel",
+      "{:.2f}",
+      "85th-pct combined left+right 2D hand speed (bilateral flurry activity, TL/s)"
+    ],
+    "flurry_2d_peak_rate_hz": [
+      "Flurry2D",
+      "{:.2f}",
+      "rate of distinct 2D punch velocity peaks per second (Hz)"
+    ],
+    "rapid_combo_pair_rate_hz": [
+      "ComboPair",
+      "{:.2f}",
+      "rate of rapid back-to-back punch bursts within 0.40s (Hz)"
+    ],
+    "head_2d_slip_p85_tls": [
+      "Head2DSlip",
+      "{:.2f}",
+      "85th-pct 2D head-to-hip evasive slip speed (TL/s)"
+    ],
+    "ring_2d_mobility_p85_tls": [
+      "Ring2DMob",
+      "{:.2f}",
+      "85th-pct 2D horizontal ring-translation velocity (TL/s)"
+    ]
+  },
+  "player_means": {
+    "ali": {
+      "wrist_2d_p90_tls": 5.3958,
+      "bilateral_hand_vel_p85": 6.8698,
+      "flurry_2d_peak_rate_hz": 3.0,
+      "rapid_combo_pair_rate_hz": 2.3,
+      "head_2d_slip_p85_tls": 1.8092,
+      "ring_2d_mobility_p85_tls": 2.0375
+    },
+    "duran": {
+      "wrist_2d_p90_tls": 4.4746,
+      "bilateral_hand_vel_p85": 5.565,
+      "flurry_2d_peak_rate_hz": 2.2,
+      "rapid_combo_pair_rate_hz": 1.5,
+      "head_2d_slip_p85_tls": 1.9937,
+      "ring_2d_mobility_p85_tls": 2.4366
+    },
+    "foreman": {
+      "wrist_2d_p90_tls": 3.8782,
+      "bilateral_hand_vel_p85": 5.3868,
+      "flurry_2d_peak_rate_hz": 1.95,
+      "rapid_combo_pair_rate_hz": 1.35,
+      "head_2d_slip_p85_tls": 1.7544,
+      "ring_2d_mobility_p85_tls": 1.8616
+    },
+    "joe_louis": {
+      "wrist_2d_p90_tls": 4.3793,
+      "bilateral_hand_vel_p85": 5.3653,
+      "flurry_2d_peak_rate_hz": 2.3,
+      "rapid_combo_pair_rate_hz": 1.6,
+      "head_2d_slip_p85_tls": 1.5857,
+      "ring_2d_mobility_p85_tls": 1.6387
+    },
+    "leonard": {
+      "wrist_2d_p90_tls": 4.0253,
+      "bilateral_hand_vel_p85": 5.3998,
+      "flurry_2d_peak_rate_hz": 2.3,
+      "rapid_combo_pair_rate_hz": 1.55,
+      "head_2d_slip_p85_tls": 1.8313,
+      "ring_2d_mobility_p85_tls": 2.0777
+    },
+    "mayweather": {
+      "wrist_2d_p90_tls": 3.4314,
+      "bilateral_hand_vel_p85": 4.0336,
+      "flurry_2d_peak_rate_hz": 1.5,
+      "rapid_combo_pair_rate_hz": 0.8889,
+      "head_2d_slip_p85_tls": 1.2672,
+      "ring_2d_mobility_p85_tls": 1.4879
+    },
+    "pacquiao": {
+      "wrist_2d_p90_tls": 5.5197,
+      "bilateral_hand_vel_p85": 7.1976,
+      "flurry_2d_peak_rate_hz": 2.75,
+      "rapid_combo_pair_rate_hz": 1.9,
+      "head_2d_slip_p85_tls": 1.9756,
+      "ring_2d_mobility_p85_tls": 2.3959
+    },
+    "robinson": {
+      "wrist_2d_p90_tls": 4.9355,
+      "bilateral_hand_vel_p85": 6.3487,
+      "flurry_2d_peak_rate_hz": 2.3,
+      "rapid_combo_pair_rate_hz": 1.35,
+      "head_2d_slip_p85_tls": 1.6919,
+      "ring_2d_mobility_p85_tls": 2.2855
+    },
+    "roy_jones": {
+      "wrist_2d_p90_tls": 4.5716,
+      "bilateral_hand_vel_p85": 5.6588,
+      "flurry_2d_peak_rate_hz": 2.4444,
+      "rapid_combo_pair_rate_hz": 1.6667,
+      "head_2d_slip_p85_tls": 1.7832,
+      "ring_2d_mobility_p85_tls": 2.3778
+    },
+    "tyson": {
+      "wrist_2d_p90_tls": 3.8045,
+      "bilateral_hand_vel_p85": 5.2867,
+      "flurry_2d_peak_rate_hz": 2.4167,
+      "rapid_combo_pair_rate_hz": 1.6667,
+      "head_2d_slip_p85_tls": 1.3768,
+      "ring_2d_mobility_p85_tls": 1.9202
+    }
+  }
+}
