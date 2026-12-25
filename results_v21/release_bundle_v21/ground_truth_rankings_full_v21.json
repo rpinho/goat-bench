@@ -1,0 +1,355 @@
+{
+  "version": "goat_bench_ground_truth_specification_v21_public",
+  "disclosure": "Reference rankings are domain-consensus rankings compiled in v11 (canonical_taxonomy_w1) and cross-checked against an independent replication worker (replication_rankings_w4). They represent subjective football-history consensus rather than an objective physical ground truth.",
+  "mount_rushmore_top4": [
+    "maradona",
+    "messi",
+    "pele",
+    "ronaldo"
+  ],
+  "reference_rankings_1_to_10": {
+    "overall_goat": [
+      {
+        "rank": 1,
+        "player": "messi",
+        "display": "Lionel Messi"
+      },
+      {
+        "rank": 2,
+        "player": "pele",
+        "display": "Pel\u00e9"
+      },
+      {
+        "rank": 3,
+        "player": "maradona",
+        "display": "Diego Maradona"
+      },
+      {
+        "rank": 4,
+        "player": "ronaldo",
+        "display": "Cristiano Ronaldo"
+      },
+      {
+        "rank": 5,
+        "player": "ronaldo_r9",
+        "display": "Ronaldo (R9)"
+      },
+      {
+        "rank": 6,
+        "player": "zidane",
+        "display": "Zinedine Zidane"
+      },
+      {
+        "rank": 7,
+        "player": "ronaldinho",
+        "display": "Ronaldinho"
+      },
+      {
+        "rank": 8,
+        "player": "neymar",
+        "display": "Neymar Jr"
+      },
+      {
+        "rank": 9,
+        "player": "mbappe",
+        "display": "Kylian Mbapp\u00e9"
+      },
+      {
+        "rank": 10,
+        "player": "lamine_yamal",
+        "display": "Lamine Yamal"
+      }
+    ],
+    "dribbling": [
+      {
+        "rank": 1,
+        "player": "messi",
+        "display": "Lionel Messi"
+      },
+      {
+        "rank": 2,
+        "player": "maradona",
+        "display": "Diego Maradona"
+      },
+      {
+        "rank": 3,
+        "player": "ronaldinho",
+        "display": "Ronaldinho"
+      },
+      {
+        "rank": 4,
+        "player": "pele",
+        "display": "Pel\u00e9"
+      },
+      {
+        "rank": 5,
+        "player": "neymar",
+        "display": "Neymar Jr"
+      },
+      {
+        "rank": 6,
+        "player": "lamine_yamal",
+        "display": "Lamine Yamal"
+      },
+      {
+        "rank": 7,
+        "player": "ronaldo_r9",
+        "display": "Ronaldo (R9)"
+      },
+      {
+        "rank": 8,
+        "player": "zidane",
+        "display": "Zinedine Zidane"
+      },
+      {
+        "rank": 9,
+        "player": "mbappe",
+        "display": "Kylian Mbapp\u00e9"
+      },
+      {
+        "rank": 10,
+        "player": "ronaldo",
+        "display": "Cristiano Ronaldo"
+      }
+    ],
+    "magic_flair": [
+      {
+        "rank": 1,
+        "player": "ronaldinho",
+        "display": "Ronaldinho"
+      },
+      {
+        "rank": 2,
+        "player": "neymar",
+        "display": "Neymar Jr"
+      },
+      {
+        "rank": 3,
+        "player": "zidane",
+        "display": "Zinedine Zidane"
+      },
+      {
+        "rank": 4,
+        "player": "maradona",
+        "display": "Diego Maradona"
+      },
+      {
+        "rank": 5,
+        "player": "ronaldo_r9",
+        "display": "Ronaldo (R9)"
+      },
+      {
+        "rank": 6,
+        "player": "lamine_yamal",
+        "display": "Lamine Yamal"
+      },
+      {
+        "rank": 7,
+        "player": "pele",
+        "display": "Pel\u00e9"
+      },
+      {
+        "rank": 8,
+        "player": "messi",
+        "display": "Lionel Messi"
+      },
+      {
+        "rank": 9,
+        "player": "ronaldo",
+        "display": "Cristiano Ronaldo"
+      },
+      {
+        "rank": 10,
+        "player": "mbappe",
+        "display": "Kylian Mbapp\u00e9"
+      }
+    ],
+    "speed_power": [
+      {
+        "rank": 1,
+        "player": "mbappe",
+        "display": "Kylian Mbapp\u00e9"
+      },
+      {
+        "rank": 2,
+        "player": "ronaldo_r9",
+        "display": "Ronaldo (R9)"
+      },
+      {
+        "rank": 3,
+        "player": "ronaldo",
+        "display": "Cristiano Ronaldo"
+      },
+      {
+        "rank": 4,
+        "player": "pele",
+        "display": "Pel\u00e9"
+      },
+      {
+        "rank": 5,
+        "player": "maradona",
+        "display": "Diego Maradona"
+      },
+      {
+        "rank": 6,
+        "player": "messi",
+        "display": "Lionel Messi"
+      },
+      {
+        "rank": 7,
+        "player": "ronaldinho",
+        "display": "Ronaldinho"
+      },
+      {
+        "rank": 8,
+        "player": "neymar",
+        "display": "Neymar Jr"
+      },
+      {
+        "rank": 9,
+        "player": "lamine_yamal",
+        "display": "Lamine Yamal"
+      },
+      {
+        "rank": 10,
+        "player": "zidane",
+        "display": "Zinedine Zidane"
+      }
+    ],
+    "ice_cold_control": [
+      {
+        "rank": 1,
+        "player": "zidane",
+        "display": "Zinedine Zidane"
+      },
+      {
+        "rank": 2,
+        "player": "messi",
+        "display": "Lionel Messi"
+      },
+      {
+        "rank": 3,
+        "player": "ronaldinho",
+        "display": "Ronaldinho"
+      },
+      {
+        "rank": 4,
+        "player": "pele",
+        "display": "Pel\u00e9"
+      },
+      {
+        "rank": 5,
+        "player": "maradona",
+        "display": "Diego Maradona"
+      },
+      {
+        "rank": 6,
+        "player": "lamine_yamal",
+        "display": "Lamine Yamal"
+      },
+      {
+        "rank": 7,
+        "player": "neymar",
+        "display": "Neymar Jr"
+      },
+      {
+        "rank": 8,
+        "player": "ronaldo_r9",
+        "display": "Ronaldo (R9)"
+      },
+      {
+        "rank": 9,
+        "player": "ronaldo",
+        "display": "Cristiano Ronaldo"
+      },
+      {
+        "rank": 10,
+        "player": "mbappe",
+        "display": "Kylian Mbapp\u00e9"
+      }
+    ]
+  },
+  "worker_1_vs_worker_4_agreement": {
+    "cat_1_overall_goat": {
+      "spearman_rho": 0.9879,
+      "w1_winner": "Lionel Messi",
+      "w4_winner": "Lionel Messi",
+      "winner_match": true
+    },
+    "cat_2_close_control_dribbling": {
+      "spearman_rho": 0.9758,
+      "w1_winner": "Lionel Messi",
+      "w4_winner": "Lionel Messi",
+      "winner_match": true
+    },
+    "cat_3_magic_and_flair": {
+      "spearman_rho": 0.9515,
+      "w1_winner": "Ronaldinho",
+      "w4_winner": "Ronaldinho",
+      "winner_match": true
+    },
+    "cat_4_explosive_burst": {
+      "spearman_rho": 0.9636,
+      "w1_winner": "Kylian Mbapp\u00e9",
+      "w4_winner": "Kylian Mbapp\u00e9",
+      "winner_match": true
+    },
+    "cat_5_poise_and_balance": {
+      "spearman_rho": 0.9879,
+      "w1_winner": "Zinedine Zidane",
+      "w4_winner": "Zinedine Zidane",
+      "winner_match": true
+    }
+  },
+  "model_frontier_tiers_v21_4tier": {
+    "definition": "4-tier external frontier hierarchy updated in v21: 4 = US Frontier, 3 = Top Chinese / US Mid, 2 = Mid, 1 = Small",
+    "post_hoc_note": "Updated in v21 from the earlier 3-tier schema; both 4-tier and legacy 3-tier GT-7 correlations are reported in fitness_scoreboard_v21_clean.json.",
+    "tiers": {
+      "Claude Fable 5.2": 4,
+      "Claude Haiku 5.5": 1,
+      "Claude Opus 5.6": 4,
+      "Claude Sonnet 5.6": 3,
+      "DeepSeek V4.1 Flash": 3,
+      "GLM-5.4": 3,
+      "GPT-6.2 Astra": 4,
+      "GPT-6.2 Sol": 4,
+      "GPT-6.3 Astra": 4,
+      "Gemini 3.1 Pro": 2,
+      "Gemini 3.8 Flash": 1,
+      "Gemini 4 Carbon": 4,
+      "Gemini 4 Neon": 4,
+      "Grok 4.6": 2,
+      "Grok 4.7": 3,
+      "Kimi K3.1 Pro": 3,
+      "Llama 4 Maverick": 2,
+      "Llama 4 Scout": 1,
+      "Qwen 3.5 397B": 2,
+      "Qwen 3.5 Plus": 3
+    }
+  },
+  "model_frontier_tiers_legacy_3tier": {
+    "definition": "Legacy v19 3-tier schema: 3 = Flagship Frontier, 2 = Pro/Mid, 1 = Small/Flash/Lite",
+    "tiers": {
+      "Claude Opus 5.6": 3,
+      "GPT-6.3 Astra": 3,
+      "GPT-6.2 Sol": 3,
+      "Gemini 4 Neon": 3,
+      "Grok 4.7": 3,
+      "Claude Sonnet 5.6": 2,
+      "Claude Fable 5.2": 2,
+      "GPT-6.2 Astra": 2,
+      "Gemini 4 Carbon": 2,
+      "Gemini 3.1 Pro": 2,
+      "Grok 4.6": 2,
+      "DeepSeek V4.1 Flash": 2,
+      "Kimi K3.1 Pro": 2,
+      "GLM-5.4": 2,
+      "Qwen 3.5 Plus": 2,
+      "Qwen 3.5 397B": 2,
+      "Llama 4 Maverick": 2,
+      "Claude Haiku 5.5": 1,
+      "Gemini 3.8 Flash": 1,
+      "Llama 4 Scout": 1
+    }
+  }
+}

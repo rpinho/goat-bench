@@ -1,0 +1,1321 @@
+{
+  "version": "v21_canonical_clip_video_manifest",
+  "total_clips": 116,
+  "total_canonical_source_videos": 81,
+  "per_player_clip_counts": {
+    "messi": 11,
+    "pele": 6,
+    "maradona": 8,
+    "ronaldo": 15,
+    "zidane": 11,
+    "ronaldo_r9": 15,
+    "ronaldinho": 14,
+    "neymar": 14,
+    "mbappe": 12,
+    "lamine_yamal": 10
+  },
+  "per_player_canonical_video_counts": {
+    "messi": 10,
+    "pele": 3,
+    "maradona": 8,
+    "ronaldo": 11,
+    "zidane": 6,
+    "ronaldo_r9": 8,
+    "ronaldinho": 10,
+    "neymar": 10,
+    "mbappe": 8,
+    "lamine_yamal": 7
+  },
+  "purged_clips_from_v16": {
+    "messi_messi_v14_05_s16": "100% visual audit purge: Julian Alvarez (ARG #9, WC 2022 ARG vs CRO), not Messi",
+    "messi_messi_v14_05_s15": "100% visual audit purge: Julian Alvarez (ARG #9, WC 2022 ARG vs CRO), not Messi",
+    "messi_messi_v13_01_s27": "100% visual audit purge: Andres Iniesta (FCB #8, Sky Sports HD2), not Messi",
+    "messi_messi_v13_01_s12": "100% visual audit purge: Pedro Rodriguez (FCB #17, Sky Sports HD2), not Messi",
+    "pele_pele_t3_m3_s00_t0": "100% visual audit purge: exact duplicate clip of pele_pele_v12_10_s02 (FIFA TV Brazil vs Uruguay)",
+    "maradona_maradona_v13_09_m3_s06_t1": "100% visual audit purge: Lautaro Martinez (Inter Milan orange kit vs Napoli 2023/24), not Maradona",
+    "maradona_maradona_v13_29_m3_s24_t1": "100% visual audit purge: unverified red-kit player (non-Maradona build), purged conservatively",
+    "maradona_maradona_v14_07_u60_s39": "100% visual audit purge: West Germany opponent (white shirt, black shorts, WC 1990 Final), not Maradona",
+    "ronaldo_ronaldo_v13_07_s20": "100% visual audit purge: Karim Benzema (RMA #9 vs Sevilla), not Cristiano Ronaldo",
+    "zidane_zidane_v13_07_s24": "100% visual audit purge: Ronaldinho (FCB #10, RMA vs FCB 2004/05), not Zidane",
+    "zidane_zidane_v12_4_s08": "100% visual audit purge: Ronaldo Nazario (Inter Milan 1997/98 vs Juventus), not Zidane",
+    "zidane_zidane_v13_10_m3_s16_t1": "100% visual audit purge: Ajax opponent (white shirt with red center stripe, ABN AMRO), not Zidane",
+    "zidane_zidane_v13_09_u60_s20": "100% visual audit purge: Robinho (RMA #10; Zidane #5 is running off to the left), not Zidane",
+    "zidane_zidane_v13_03_s09": "100% visual audit purge: Florent Malouda (France #7 vs Portugal), not Zidane",
+    "ronaldinho_ronaldinho_v14_08_s11": "100% visual audit purge: Osasuna #8 opponent (red shirt, black shorts, Pamplona), not Ronaldinho",
+    "ronaldinho_ronaldinho_v12_3_s08": "100% visual audit purge: 3x3 tiled split-screen video edit artifact",
+    "neymar_neymar_v12_3_s04": "100% visual audit purge: Betis opponent sliding into orange goalkeeper (Neymar off-center edge)",
+    "mbappe_mbappe_v13_02_s05": "100% visual audit purge: Angel Di Maria (Argentina, WC 2022 Final ARG vs FRA), not Mbappe",
+    "mbappe_mbappe_v13_02_s14": "100% visual audit purge: Alexis Mac Allister (Argentina, WC 2022 Final ARG vs FRA), not Mbappe",
+    "mbappe_mbappe_v12_3_s13": "100% visual audit purge: Deportivo La Coruna opponent (blue/white stripes, DEP vs RMA), not Mbappe",
+    "mbappe_mbappe_1_s05": "100% visual audit purge: Lionel Messi (PSG #30, bearded), not Mbappe",
+    "mbappe_mbappe_1_s07": "100% visual audit purge: Lionel Messi (PSG #30, bearded), not Mbappe",
+    "mbappe_mbappe_v12_2_s12": "100% visual audit purge: Lionel Messi (PSG white kit, bearded), not Mbappe",
+    "mbappe_mbappe_v14_05_s16": "100% visual audit purge: Lionel Messi (PSG vs Monaco, bearded), not Mbappe",
+    "mbappe_mbappe_3_s21": "100% visual audit purge: Vinicius Jr (Real Madrid vs Atletico), not Mbappe",
+    "mbappe_mbappe_v14_05_s11": "100% visual audit purge: PSG teammate (not Mbappe), purged conservatively",
+    "lamine_yamal_lamine_yamal_v13_06_s12": "100% visual + VLM audit purge: Marc Casado (FCB #17, visible_shirt_name=CASADO), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v13_03_s29": "100% visual + VLM audit purge: Dani Olmo (Spain #10, visible_shirt_name=OLMO), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v13_07_s12": "100% visual + VLM audit purge: Lautaro Martinez (Inter #10, visible_shirt_name=LAUTARO), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v13_07_s35": "100% visual audit purge: Lautaro Martinez (Inter #10, VAR review), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v13_05_s23": "100% visual audit purge: Josko Gvardiol (Croatia white/red checks, ESP vs CRO), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v12_4_s18": "100% visual audit purge: Real Madrid opponent in all-white kit (chased by Yamal), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v13_06_s05": "100% visual audit purge: Kylian Mbappe (RMA #9, all-white kit), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v14_02_s13": "100% visual audit purge: Nico Williams (Spain #17 vs France), not Lamine Yamal",
+    "lamine_yamal_lamine_yamal_v13_05_s24": "100% visual audit purge: Nico Williams (Spain #17 vs Croatia), not Lamine Yamal"
+  },
+  "anova_summary_canonical_source_video": {
+    "n_features": 18,
+    "total_clips": 116,
+    "total_canonical_source_videos": 81,
+    "clip_p_lt_005": 10,
+    "clip_fdr_q_lt_005": 6,
+    "vid_avg_canonical_p_lt_005": 8,
+    "vid_avg_canonical_fdr_q_lt_005": 7
+  },
+  "anova_table_canonical_source_video": {
+    "wrist_elev_med": {
+      "F_clip": 4.9047,
+      "p_clip": 1.7e-05,
+      "eta2_clip": 0.294,
+      "kruskal_H": 35.0772,
+      "kruskal_p": 5.8e-05,
+      "F_vid_avg_canonical": 3.4731,
+      "p_vid_avg_canonical": 0.001334,
+      "fdr_q_clip": 0.000304,
+      "fdr_q_vid_avg_canonical": 0.024008
+    },
+    "elbow_elev_med": {
+      "F_clip": 3.5101,
+      "p_clip": 0.000776,
+      "eta2_clip": 0.2296,
+      "kruskal_H": 30.7419,
+      "kruskal_p": 0.000328,
+      "F_vid_avg_canonical": 2.4821,
+      "p_vid_avg_canonical": 0.015893,
+      "fdr_q_clip": 0.005392,
+      "fdr_q_vid_avg_canonical": 0.040867
+    },
+    "arm_span_p90": {
+      "F_clip": 1.9733,
+      "p_clip": 0.049496,
+      "eta2_clip": 0.1435,
+      "kruskal_H": 17.3058,
+      "kruskal_p": 0.044138,
+      "F_vid_avg_canonical": 1.4188,
+      "p_vid_avg_canonical": 0.19659,
+      "fdr_q_clip": 0.088643,
+      "fdr_q_vid_avg_canonical": 0.294886
+    },
+    "head_up_med": {
+      "F_clip": 3.1337,
+      "p_clip": 0.002194,
+      "eta2_clip": 0.2102,
+      "kruskal_H": 19.3341,
+      "kruskal_p": 0.022497,
+      "F_vid_avg_canonical": 2.1008,
+      "p_vid_avg_canonical": 0.040593,
+      "fdr_q_clip": 0.0079,
+      "fdr_q_vid_avg_canonical": 0.091333
+    },
+    "gait_free_sh_roll_deg": {
+      "F_clip": 2.7726,
+      "p_clip": 0.005912,
+      "eta2_clip": 0.1906,
+      "kruskal_H": 25.4757,
+      "kruskal_p": 0.002488,
+      "F_vid_avg_canonical": 2.7805,
+      "p_vid_avg_canonical": 0.007548,
+      "fdr_q_clip": 0.017737,
+      "fdr_q_vid_avg_canonical": 0.029441
+    },
+    "gait_free_twist_deg": {
+      "F_clip": 0.8112,
+      "p_clip": 0.606911,
+      "eta2_clip": 0.0644,
+      "kruskal_H": 16.9064,
+      "kruskal_p": 0.050202,
+      "F_vid_avg_canonical": 1.0483,
+      "p_vid_avg_canonical": 0.41135,
+      "fdr_q_clip": 0.639839,
+      "fdr_q_vid_avg_canonical": 0.435547
+    },
+    "curv_adj_trunk_stab_deg": {
+      "F_clip": 1.1204,
+      "p_clip": 0.354948,
+      "eta2_clip": 0.0869,
+      "kruskal_H": 18.9567,
+      "kruskal_p": 0.025564,
+      "F_vid_avg_canonical": 1.3074,
+      "p_vid_avg_canonical": 0.248592,
+      "fdr_q_clip": 0.425938,
+      "fdr_q_vid_avg_canonical": 0.344204
+    },
+    "feint_envelope": {
+      "F_clip": 1.6427,
+      "p_clip": 0.112427,
+      "eta2_clip": 0.1224,
+      "kruskal_H": 18.9596,
+      "kruskal_p": 0.025539,
+      "F_vid_avg_canonical": 1.6985,
+      "p_vid_avg_canonical": 0.105372,
+      "fdr_q_clip": 0.168641,
+      "fdr_q_vid_avg_canonical": 0.18967
+    },
+    "arm_leg_vel_ratio": {
+      "F_clip": 1.1526,
+      "p_clip": 0.333092,
+      "eta2_clip": 0.0891,
+      "kruskal_H": 6.0652,
+      "kruskal_p": 0.73338,
+      "F_vid_avg_canonical": 1.2056,
+      "p_vid_avg_canonical": 0.305408,
+      "fdr_q_clip": 0.425938,
+      "fdr_q_vid_avg_canonical": 0.345531
+    },
+    "speed_surge": {
+      "F_clip": 2.1401,
+      "p_clip": 0.032178,
+      "eta2_clip": 0.1538,
+      "kruskal_H": 15.3536,
+      "kruskal_p": 0.081669,
+      "F_vid_avg_canonical": 2.5578,
+      "p_vid_avg_canonical": 0.013163,
+      "fdr_q_clip": 0.0724,
+      "fdr_q_vid_avg_canonical": 0.039488
+    },
+    "peak_hip_snap": {
+      "F_clip": 0.9028,
+      "p_clip": 0.525747,
+      "eta2_clip": 0.0712,
+      "kruskal_H": 4.8647,
+      "kruskal_p": 0.84594,
+      "F_vid_avg_canonical": 0.962,
+      "p_vid_avg_canonical": 0.478519,
+      "fdr_q_clip": 0.591465,
+      "fdr_q_vid_avg_canonical": 0.478519
+    },
+    "peak_foot_burst": {
+      "F_clip": 2.2484,
+      "p_clip": 0.024218,
+      "eta2_clip": 0.1603,
+      "kruskal_H": 17.481,
+      "kruskal_p": 0.041695,
+      "F_vid_avg_canonical": 2.7484,
+      "p_vid_avg_canonical": 0.008178,
+      "fdr_q_clip": 0.062275,
+      "fdr_q_vid_avg_canonical": 0.029441
+    },
+    "knee_ext_dps": {
+      "F_clip": 3.353,
+      "p_clip": 0.001198,
+      "eta2_clip": 0.2216,
+      "kruskal_H": 24.5259,
+      "kruskal_p": 0.003543,
+      "F_vid_avg_canonical": 3.1435,
+      "p_vid_avg_canonical": 0.00304,
+      "fdr_q_clip": 0.005392,
+      "fdr_q_vid_avg_canonical": 0.027359
+    },
+    "cadence_hz": {
+      "F_clip": 0.7749,
+      "p_clip": 0.639839,
+      "eta2_clip": 0.0617,
+      "kruskal_H": 6.3849,
+      "kruskal_p": 0.700862,
+      "F_vid_avg_canonical": 1.2027,
+      "p_vid_avg_canonical": 0.307138,
+      "fdr_q_clip": 0.639839,
+      "fdr_q_vid_avg_canonical": 0.345531
+    },
+    "step_amp": {
+      "F_clip": 1.9379,
+      "p_clip": 0.054171,
+      "eta2_clip": 0.1413,
+      "kruskal_H": 13.4819,
+      "kruskal_p": 0.141986,
+      "F_vid_avg_canonical": 1.4736,
+      "p_vid_avg_canonical": 0.174586,
+      "fdr_q_clip": 0.088643,
+      "fdr_q_vid_avg_canonical": 0.285685
+    },
+    "foot_bias_abs": {
+      "F_clip": 1.2478,
+      "p_clip": 0.274296,
+      "eta2_clip": 0.0958,
+      "kruskal_H": 12.1938,
+      "kruskal_p": 0.202601,
+      "F_vid_avg_canonical": 1.2374,
+      "p_vid_avg_canonical": 0.286678,
+      "fdr_q_clip": 0.379795,
+      "fdr_q_vid_avg_canonical": 0.345531
+    },
+    "ball_foot_proximity": {
+      "F_clip": 2.0036,
+      "p_clip": 0.045811,
+      "eta2_clip": 0.1454,
+      "kruskal_H": 10.8674,
+      "kruskal_p": 0.284906,
+      "F_vid_avg_canonical": 1.7103,
+      "p_vid_avg_canonical": 0.10255,
+      "fdr_q_clip": 0.088643,
+      "fdr_q_vid_avg_canonical": 0.18967
+    },
+    "def_close_frac": {
+      "F_clip": 3.3875,
+      "p_clip": 0.001089,
+      "eta2_clip": 0.2234,
+      "kruskal_H": 25.9571,
+      "kruskal_p": 0.002076,
+      "F_vid_avg_canonical": 2.7999,
+      "p_vid_avg_canonical": 0.007188,
+      "fdr_q_clip": 0.005392,
+      "fdr_q_vid_avg_canonical": 0.029441
+    }
+  },
+  "clips": [
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v14_03_s09",
+      "source_video": "messi_v14_03.mp4",
+      "video_md5": "db4ca1288ab2",
+      "med_tl": 113.4,
+      "t0_sec": 45.233,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v13_04_s26",
+      "source_video": "messi_v13_04.mp4",
+      "video_md5": "9074ccc70b75",
+      "med_tl": 94.1,
+      "t0_sec": 143.52,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v12_1_s22",
+      "source_video": "messi_v12_1.mp4",
+      "video_md5": "5eb57a6688cb",
+      "med_tl": 124.0,
+      "t0_sec": 109.96,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v12_11_s11",
+      "source_video": "messi_v12_11.mp4",
+      "video_md5": "e6d50150ce21",
+      "med_tl": 178.2,
+      "t0_sec": 52.06,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v12_14_s18",
+      "source_video": "messi_v12_14.mp4",
+      "video_md5": "c5efc5d5ba86",
+      "med_tl": 91.9,
+      "t0_sec": 86.54,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v12_10_s03",
+      "source_video": "messi_v12_10.mp4",
+      "video_md5": "f8851160ba93",
+      "med_tl": 136.8,
+      "t0_sec": 15.08,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v12_4_s00",
+      "source_video": "messi_v12_4.mp4",
+      "video_md5": "25cfe020cec9",
+      "med_tl": 136.0,
+      "t0_sec": 3.44,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v12_4_s04",
+      "source_video": "messi_v12_4.mp4",
+      "video_md5": "25cfe020cec9",
+      "med_tl": 143.5,
+      "t0_sec": 22.84,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v13_06_s05",
+      "source_video": "messi_v13_06.mp4",
+      "video_md5": "1ffa1db925f9",
+      "med_tl": 186.8,
+      "t0_sec": 32.766,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v12_3_s14",
+      "source_video": "messi_v12_3.mp4",
+      "video_md5": "097610bd5f18",
+      "med_tl": 201.8,
+      "t0_sec": 70.42,
+      "n_frames": 50
+    },
+    {
+      "player": "messi",
+      "clip_id": "messi_messi_v13_01_s26",
+      "source_video": "messi_v13_01.mp4",
+      "video_md5": "a16c4f5cd3c9",
+      "med_tl": 175.3,
+      "t0_sec": 134.92,
+      "n_frames": 50
+    },
+    {
+      "player": "pele",
+      "clip_id": "pele_pele_v12_10_s02",
+      "source_video": "pele_v12_10.mp4",
+      "video_md5": "0cbbff1fbbdc",
+      "med_tl": 77.5,
+      "t0_sec": 10.56,
+      "n_frames": 50
+    },
+    {
+      "player": "pele",
+      "clip_id": "pele_pele_v12_11_s22",
+      "source_video": "pele_v12_11.mp4",
+      "video_md5": "2161b06eaa6a",
+      "med_tl": 88.7,
+      "t0_sec": 99.68,
+      "n_frames": 50
+    },
+    {
+      "player": "pele",
+      "clip_id": "pele_pele_v12_11_s29",
+      "source_video": "pele_v12_11.mp4",
+      "video_md5": "2161b06eaa6a",
+      "med_tl": 88.1,
+      "t0_sec": 128.4,
+      "n_frames": 50
+    },
+    {
+      "player": "pele",
+      "clip_id": "pele_pele_v13_44_s20",
+      "source_video": "pele_v13_44.mp4",
+      "video_md5": "946ef5bc01dd",
+      "med_tl": 99.9,
+      "t0_sec": 98.2,
+      "n_frames": 50
+    },
+    {
+      "player": "pele",
+      "clip_id": "pele_pele_v13_44_s17",
+      "source_video": "pele_v13_44.mp4",
+      "video_md5": "946ef5bc01dd",
+      "med_tl": 106.9,
+      "t0_sec": 90.0,
+      "n_frames": 50
+    },
+    {
+      "player": "pele",
+      "clip_id": "pele_pele_v13_44_s21",
+      "source_video": "pele_v13_44.mp4",
+      "video_md5": "946ef5bc01dd",
+      "med_tl": 98.9,
+      "t0_sec": 102.16,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v12_11_s26",
+      "source_video": "maradona_v12_11.mp4",
+      "video_md5": "b3a59fc4d936",
+      "med_tl": 157.6,
+      "t0_sec": 132.766,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v13_21_s25",
+      "source_video": "maradona_v13_21.mp4",
+      "video_md5": "6a4d66f6d78c",
+      "med_tl": 119.2,
+      "t0_sec": 128.1,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v12_1_s08",
+      "source_video": "maradona_v12_1.mp4",
+      "video_md5": "3775e2400d19",
+      "med_tl": 129.2,
+      "t0_sec": 38.605,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v13_01_s15",
+      "source_video": "maradona_v13_01.mp4",
+      "video_md5": "e726933ccf86",
+      "med_tl": 94.5,
+      "t0_sec": 93.594,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v11a_m3_s13_t0",
+      "source_video": "maradona_v11a.mp4",
+      "video_md5": "e2b707f741f9",
+      "med_tl": 97.6,
+      "t0_sec": 72.833,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v13_04_s12",
+      "source_video": "maradona_v13_04.mp4",
+      "video_md5": "da15700f95fe",
+      "med_tl": 199.7,
+      "t0_sec": 58.767,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v14_07_u60_s22",
+      "source_video": "maradona_v14_07.mp4",
+      "video_md5": "9c859f70c752",
+      "med_tl": 89.7,
+      "t0_sec": 104.32,
+      "n_frames": 50
+    },
+    {
+      "player": "maradona",
+      "clip_id": "maradona_maradona_v13_07_m3_s30_t0",
+      "source_video": "maradona_v13_07.mp4",
+      "video_md5": "c95b6447fbe1",
+      "med_tl": 78.6,
+      "t0_sec": 151.44,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v12_1_s11",
+      "source_video": "ronaldo_v12_1.mp4",
+      "video_md5": "684644d26b4c",
+      "med_tl": 132.4,
+      "t0_sec": 58.36,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v12_3_s00",
+      "source_video": "ronaldo_v12_3.mp4",
+      "video_md5": "f253ed51ba35",
+      "med_tl": 157.4,
+      "t0_sec": 0.5,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_d3_s01",
+      "source_video": "ronaldo_d3.mp4",
+      "video_md5": "0caac381ca7c",
+      "med_tl": 169.8,
+      "t0_sec": 3.2,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_m1_s01",
+      "source_video": "ronaldo_m1.mp4",
+      "video_md5": "9d25628e41b4",
+      "med_tl": 197.6,
+      "t0_sec": 3.867,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_m2_s09",
+      "source_video": "ronaldo_m2.mp4",
+      "video_md5": "b0f2b24fd3f8",
+      "med_tl": 147.5,
+      "t0_sec": 31.767,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_m2_s11",
+      "source_video": "ronaldo_m2.mp4",
+      "video_md5": "b0f2b24fd3f8",
+      "med_tl": 151.2,
+      "t0_sec": 40.2,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_t1_s09",
+      "source_video": "ronaldo_t1.mp4",
+      "video_md5": "622bbaf4f7e5",
+      "med_tl": 124.3,
+      "t0_sec": 49.55,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_t2_s07",
+      "source_video": "ronaldo_t2.mp4",
+      "video_md5": "6fa26313450e",
+      "med_tl": 164.8,
+      "t0_sec": 40.967,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_2_s01",
+      "source_video": "ronaldo_2.mp4",
+      "video_md5": "8b1fbf998c66",
+      "med_tl": 139.6,
+      "t0_sec": 5.4,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v12_1_s10",
+      "source_video": "ronaldo_v12_1.mp4",
+      "video_md5": "684644d26b4c",
+      "med_tl": 132.2,
+      "t0_sec": 59.88,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v12_4_s04",
+      "source_video": "ronaldo_v12_4.mp4",
+      "video_md5": "f143a306e0cb",
+      "med_tl": 185.1,
+      "t0_sec": 22.8,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v13_08_s31",
+      "source_video": "ronaldo_v13_08.mp4",
+      "video_md5": "9f1803d7649a",
+      "med_tl": 114.5,
+      "t0_sec": 145.58,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v13_04_u60_s09",
+      "source_video": "ronaldo_v13_04.mp4",
+      "video_md5": "2c5badc111a0",
+      "med_tl": 70.1,
+      "t0_sec": 46.513,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v13_08_s24",
+      "source_video": "ronaldo_v13_08.mp4",
+      "video_md5": "9f1803d7649a",
+      "med_tl": 169.5,
+      "t0_sec": 111.18,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo",
+      "clip_id": "ronaldo_ronaldo_v12_3_s10",
+      "source_video": "ronaldo_v12_3.mp4",
+      "video_md5": "f253ed51ba35",
+      "med_tl": 150.7,
+      "t0_sec": 52.54,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v13_04_s00",
+      "source_video": "zidane_v13_04.mp4",
+      "video_md5": "76d187b06d2b",
+      "med_tl": 160.1,
+      "t0_sec": 0.9,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v13_04_s22",
+      "source_video": "zidane_v13_04.mp4",
+      "video_md5": "76d187b06d2b",
+      "med_tl": 154.1,
+      "t0_sec": 101.9,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_d3_s01",
+      "source_video": "zidane_d3.mp4",
+      "video_md5": "7f0b7d887915",
+      "med_tl": 198.4,
+      "t0_sec": 9.943,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v12_1_s12",
+      "source_video": "zidane_v12_1.mp4",
+      "video_md5": "a501ce012715",
+      "med_tl": 209.6,
+      "t0_sec": 55.72,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v14_02_s06",
+      "source_video": "zidane_v14_02.mp4",
+      "video_md5": "40cec7872cea",
+      "med_tl": 146.6,
+      "t0_sec": 33.634,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v13_01_s23",
+      "source_video": "zidane_v13_01.mp4",
+      "video_md5": "8b2ecdf33ee1",
+      "med_tl": 114.5,
+      "t0_sec": 104.571,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v13_07_s13",
+      "source_video": "zidane_v13_07.mp4",
+      "video_md5": "8655bd24b74b",
+      "med_tl": 152.3,
+      "t0_sec": 61.1,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v13_04_s18",
+      "source_video": "zidane_v13_04.mp4",
+      "video_md5": "76d187b06d2b",
+      "med_tl": 168.8,
+      "t0_sec": 85.583,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v13_07_s16",
+      "source_video": "zidane_v13_07.mp4",
+      "video_md5": "8655bd24b74b",
+      "med_tl": 129.0,
+      "t0_sec": 80.367,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v14_02_m3_s28_t0",
+      "source_video": "zidane_v14_02.mp4",
+      "video_md5": "40cec7872cea",
+      "med_tl": 110.5,
+      "t0_sec": 140.474,
+      "n_frames": 50
+    },
+    {
+      "player": "zidane",
+      "clip_id": "zidane_zidane_v14_02_m3_s29_t0",
+      "source_video": "zidane_v14_02.mp4",
+      "video_md5": "40cec7872cea",
+      "med_tl": 91.7,
+      "t0_sec": 148.181,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_04_s38",
+      "source_video": "ronaldo_r9_v13_04.mp4",
+      "video_md5": "0ee2be3917e1",
+      "med_tl": 95.1,
+      "t0_sec": 173.36,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v12_4_s13",
+      "source_video": "ronaldo_r9_v12_4.mp4",
+      "video_md5": "03a9a46aa512",
+      "med_tl": 152.9,
+      "t0_sec": 66.48,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_m1_s08",
+      "source_video": "ronaldo_r9_m1.mp4",
+      "video_md5": "17f239b76c0e",
+      "med_tl": 193.2,
+      "t0_sec": 33.567,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_m1_s11",
+      "source_video": "ronaldo_r9_m1.mp4",
+      "video_md5": "17f239b76c0e",
+      "med_tl": 195.0,
+      "t0_sec": 48.433,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_t2_s11",
+      "source_video": "ronaldo_r9_t2.mp4",
+      "video_md5": "9131019b7b8b",
+      "med_tl": 133.5,
+      "t0_sec": 62.64,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_match_s01",
+      "source_video": "ronaldo_r9_match.mp4",
+      "video_md5": "fa7a6a612b6c",
+      "med_tl": 176.9,
+      "t0_sec": 6.6,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v14_06_s31",
+      "source_video": "ronaldo_r9_v14_06.mp4",
+      "video_md5": "6710701b6c0e",
+      "med_tl": 178.2,
+      "t0_sec": 156.18,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_01_s17",
+      "source_video": "ronaldo_r9_v13_01.mp4",
+      "video_md5": "670d575a8f87",
+      "med_tl": 135.7,
+      "t0_sec": 84.95,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_01_s23",
+      "source_video": "ronaldo_r9_v13_01.mp4",
+      "video_md5": "670d575a8f87",
+      "med_tl": 161.3,
+      "t0_sec": 112.583,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_01_s32",
+      "source_video": "ronaldo_r9_v13_01.mp4",
+      "video_md5": "670d575a8f87",
+      "med_tl": 130.5,
+      "t0_sec": 161.467,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_09_s05",
+      "source_video": "ronaldo_r9_v13_09.mp4",
+      "video_md5": "a598f07310d7",
+      "med_tl": 113.9,
+      "t0_sec": 30.56,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_09_s08",
+      "source_video": "ronaldo_r9_v13_09.mp4",
+      "video_md5": "a598f07310d7",
+      "med_tl": 142.0,
+      "t0_sec": 46.56,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_09_s11",
+      "source_video": "ronaldo_r9_v13_09.mp4",
+      "video_md5": "a598f07310d7",
+      "med_tl": 142.5,
+      "t0_sec": 61.08,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_09_s12",
+      "source_video": "ronaldo_r9_v13_09.mp4",
+      "video_md5": "a598f07310d7",
+      "med_tl": 162.9,
+      "t0_sec": 63.52,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldo_r9",
+      "clip_id": "ronaldo_r9_ronaldo_r9_v13_09_s14",
+      "source_video": "ronaldo_r9_v13_09.mp4",
+      "video_md5": "a598f07310d7",
+      "med_tl": 84.2,
+      "t0_sec": 74.24,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v13_01_s30",
+      "source_video": "ronaldinho_v13_01.mp4",
+      "video_md5": "b7f1114211ed",
+      "med_tl": 155.2,
+      "t0_sec": 156.873,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v12_3_s04",
+      "source_video": "ronaldinho_v12_3.mp4",
+      "video_md5": "104c4132747a",
+      "med_tl": 199.2,
+      "t0_sec": 18.6,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_d1_s00",
+      "source_video": "ronaldinho_d1.mp4",
+      "video_md5": "b8cc67a4dc98",
+      "med_tl": 192.2,
+      "t0_sec": 2.96,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_3_s11",
+      "source_video": "ronaldinho_3.mp4",
+      "video_md5": "3f8a4fa3d8b2",
+      "med_tl": 151.9,
+      "t0_sec": 42.567,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_3_s20",
+      "source_video": "ronaldinho_3.mp4",
+      "video_md5": "3f8a4fa3d8b2",
+      "med_tl": 138.1,
+      "t0_sec": 75.433,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v12_3_s07",
+      "source_video": "ronaldinho_v12_3.mp4",
+      "video_md5": "104c4132747a",
+      "med_tl": 197.1,
+      "t0_sec": 30.88,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_2_s01",
+      "source_video": "ronaldinho_2.mp4",
+      "video_md5": "8e8e5b42b0ed",
+      "med_tl": 94.9,
+      "t0_sec": 5.72,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v14_01_s19",
+      "source_video": "ronaldinho_v14_01.mp4",
+      "video_md5": "16b7ee1f9f2c",
+      "med_tl": 175.7,
+      "t0_sec": 83.884,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v14_01_s26",
+      "source_video": "ronaldinho_v14_01.mp4",
+      "video_md5": "16b7ee1f9f2c",
+      "med_tl": 158.0,
+      "t0_sec": 121.355,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v14_09_s43",
+      "source_video": "ronaldinho_v14_09.mp4",
+      "video_md5": "4c8f05057a9e",
+      "med_tl": 222.1,
+      "t0_sec": 226.8,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_d2_u60_s04",
+      "source_video": "ronaldinho_d2.mp4",
+      "video_md5": "3f1c49cb57c8",
+      "med_tl": 164.1,
+      "t0_sec": 21.1,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v11b_s11",
+      "source_video": "ronaldinho_v11b.mp4",
+      "video_md5": "04ea7cf9d7d1",
+      "med_tl": 197.3,
+      "t0_sec": 61.02,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_v12_1_s06",
+      "source_video": "ronaldinho_v12_1.mp4",
+      "video_md5": "5e6661261e8a",
+      "med_tl": 121.2,
+      "t0_sec": 30.2,
+      "n_frames": 50
+    },
+    {
+      "player": "ronaldinho",
+      "clip_id": "ronaldinho_ronaldinho_3_s10",
+      "source_video": "ronaldinho_3.mp4",
+      "video_md5": "3f8a4fa3d8b2",
+      "med_tl": 175.5,
+      "t0_sec": 39.433,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_v14_04_s06",
+      "source_video": "neymar_v14_04.mp4",
+      "video_md5": "642e265119fe",
+      "med_tl": 187.3,
+      "t0_sec": 32.36,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_v14_06_s03",
+      "source_video": "neymar_v14_06.mp4",
+      "video_md5": "44dcf651dc8a",
+      "med_tl": 169.7,
+      "t0_sec": 11.75,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_v13_03_s31",
+      "source_video": "neymar_v13_03.mp4",
+      "video_md5": "364f7525e7b3",
+      "med_tl": 160.5,
+      "t0_sec": 165.7,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_d1_s12",
+      "source_video": "neymar_d1.mp4",
+      "video_md5": "d3deabc59c56",
+      "med_tl": 158.5,
+      "t0_sec": 61.6,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_d3_s02",
+      "source_video": "neymar_d3.mp4",
+      "video_md5": "4b9a02d165b7",
+      "med_tl": 168.5,
+      "t0_sec": 16.183,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_d3_s03",
+      "source_video": "neymar_d3.mp4",
+      "video_md5": "4b9a02d165b7",
+      "med_tl": 145.6,
+      "t0_sec": 20.95,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_d3_s07",
+      "source_video": "neymar_d3.mp4",
+      "video_md5": "4b9a02d165b7",
+      "med_tl": 164.6,
+      "t0_sec": 40.35,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_t1_s13",
+      "source_video": "neymar_t1.mp4",
+      "video_md5": "886ec570c7ff",
+      "med_tl": 143.6,
+      "t0_sec": 70.42,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_t2_s08",
+      "source_video": "neymar_t2.mp4",
+      "video_md5": "e9593be6c78e",
+      "med_tl": 122.4,
+      "t0_sec": 34.9,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_t2_s11",
+      "source_video": "neymar_t2.mp4",
+      "video_md5": "e9593be6c78e",
+      "med_tl": 152.6,
+      "t0_sec": 47.633,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_v11a_s05",
+      "source_video": "neymar_v11a.mp4",
+      "video_md5": "78fc6e110b8d",
+      "med_tl": 268.5,
+      "t0_sec": 25.425,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_v13_06_s32",
+      "source_video": "neymar_v13_06.mp4",
+      "video_md5": "7020fd7786d9",
+      "med_tl": 88.9,
+      "t0_sec": 138.021,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_v13_09_s14",
+      "source_video": "neymar_v13_09.mp4",
+      "video_md5": "bf3d9b167990",
+      "med_tl": 216.9,
+      "t0_sec": 80.68,
+      "n_frames": 50
+    },
+    {
+      "player": "neymar",
+      "clip_id": "neymar_neymar_v13_09_s30",
+      "source_video": "neymar_v13_09.mp4",
+      "video_md5": "bf3d9b167990",
+      "med_tl": 220.0,
+      "t0_sec": 156.56,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_02.f609_s05",
+      "source_video": "mbappe_v14_02.f609.mp4",
+      "video_md5": "67785364e120",
+      "med_tl": 181.8,
+      "t0_sec": 27.7,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_03_s04",
+      "source_video": "mbappe_v14_03.mp4",
+      "video_md5": "6a9c39a4f372",
+      "med_tl": 222.1,
+      "t0_sec": 26.927,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_03_s10",
+      "source_video": "mbappe_v14_03.mp4",
+      "video_md5": "6a9c39a4f372",
+      "med_tl": 218.3,
+      "t0_sec": 48.048,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_04_s18",
+      "source_video": "mbappe_v14_04.mp4",
+      "video_md5": "fc7241af4fea",
+      "med_tl": 142.7,
+      "t0_sec": 89.867,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_05_s18",
+      "source_video": "mbappe_v14_05.mp4",
+      "video_md5": "ab8465963bfd",
+      "med_tl": 130.6,
+      "t0_sec": 105.667,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_05_s19",
+      "source_video": "mbappe_v14_05.mp4",
+      "video_md5": "ab8465963bfd",
+      "med_tl": 78.2,
+      "t0_sec": 111.267,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_07_s06",
+      "source_video": "mbappe_v14_07.mp4",
+      "video_md5": "3142e15ba143",
+      "med_tl": 219.7,
+      "t0_sec": 30.75,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v14_07_s16",
+      "source_video": "mbappe_v14_07.mp4",
+      "video_md5": "3142e15ba143",
+      "med_tl": 147.4,
+      "t0_sec": 79.183,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v13_01_s26",
+      "source_video": "mbappe_v13_01.mp4",
+      "video_md5": "d58d28769df5",
+      "med_tl": 193.0,
+      "t0_sec": 138.84,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v12_3_s04",
+      "source_video": "mbappe_v12_3.mp4",
+      "video_md5": "bb67644d8fb1",
+      "med_tl": 137.8,
+      "t0_sec": 23.991,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v12_4_s22",
+      "source_video": "mbappe_v12_4.mp4",
+      "video_md5": "5d2dcf7cde38",
+      "med_tl": 111.4,
+      "t0_sec": 95.64,
+      "n_frames": 50
+    },
+    {
+      "player": "mbappe",
+      "clip_id": "mbappe_mbappe_v12_4_s23",
+      "source_video": "mbappe_v12_4.mp4",
+      "video_md5": "5d2dcf7cde38",
+      "med_tl": 148.6,
+      "t0_sec": 102.16,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v13_01_s00",
+      "source_video": "lamine_yamal_v13_01.mp4",
+      "video_md5": "75d52636c33c",
+      "med_tl": 165.0,
+      "t0_sec": 3.667,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v12_1_s03",
+      "source_video": "lamine_yamal_v12_1.mp4",
+      "video_md5": "d870267c3c4d",
+      "med_tl": 153.0,
+      "t0_sec": 18.101,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v12_11_s18",
+      "source_video": "lamine_yamal_v12_11.mp4",
+      "video_md5": "ebd0ce95f040",
+      "med_tl": 134.7,
+      "t0_sec": 91.325,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v12_2_s16",
+      "source_video": "lamine_yamal_v12_2.mp4",
+      "video_md5": "3cbd90c08757",
+      "med_tl": 109.0,
+      "t0_sec": 77.711,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v12_4_s14",
+      "source_video": "lamine_yamal_v12_4.mp4",
+      "video_md5": "b67a9b7d5276",
+      "med_tl": 118.3,
+      "t0_sec": 70.15,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_d2_s07",
+      "source_video": "lamine_yamal_d2.mp4",
+      "video_md5": "61a78c8ac7fb",
+      "med_tl": 197.0,
+      "t0_sec": 42.643,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v13_09_s01",
+      "source_video": "lamine_yamal_v13_09.mp4",
+      "video_md5": "96287bdf2c2a",
+      "med_tl": 145.5,
+      "t0_sec": 8.0,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v13_01_s03",
+      "source_video": "lamine_yamal_v13_01.mp4",
+      "video_md5": "75d52636c33c",
+      "med_tl": 156.0,
+      "t0_sec": 18.55,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v13_01_s04",
+      "source_video": "lamine_yamal_v13_01.mp4",
+      "video_md5": "75d52636c33c",
+      "med_tl": 139.2,
+      "t0_sec": 24.75,
+      "n_frames": 50
+    },
+    {
+      "player": "lamine_yamal",
+      "clip_id": "lamine_yamal_lamine_yamal_v12_4_s15",
+      "source_video": "lamine_yamal_v12_4.mp4",
+      "video_md5": "b67a9b7d5276",
+      "med_tl": 114.2,
+      "t0_sec": 80.383,
+      "n_frames": 50
+    }
+  ]
+}

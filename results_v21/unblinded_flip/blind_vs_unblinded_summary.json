@@ -1,0 +1,1282 @@
+{
+  "experiment": "v21_clean_blind_vs_unblinded_name_flip",
+  "n_models": 20,
+  "blind_n_runs": 100,
+  "unblinded_n_runs": 58,
+  "composite_7axis_blind": 0.4364,
+  "composite_7axis_unblinded": 0.754,
+  "axes_comparison": {
+    "GT1_overall_goat": {
+      "blind": {
+        "score": 0.5092,
+        "messi_hit_at_1": 0.61,
+        "messi_mean_rank": 1.57,
+        "overall_rho_mean": 0.4085
+      },
+      "unblinded": {
+        "score": 0.9268,
+        "messi_hit_at_1": 1.0,
+        "messi_mean_rank": 1.0,
+        "overall_rho_mean": 0.8535
+      }
+    },
+    "GT2_mount_rushmore": {
+      "blind": {
+        "score_above_chance": 0.3958,
+        "hits_per_4_mean": 2.55,
+        "hits_frac_mean": 0.6375
+      },
+      "unblinded": {
+        "score_above_chance": 0.8681,
+        "hits_per_4_mean": 3.68,
+        "hits_frac_mean": 0.9208
+      }
+    },
+    "GT3_magic_flair": {
+      "blind": 0.3297,
+      "unblinded": 0.7461
+    },
+    "GT4_close_dribbling": {
+      "blind": 0.6941,
+      "unblinded": 0.8467
+    },
+    "GT5_speed_power": {
+      "blind": 0.0844,
+      "unblinded": 0.8004
+    },
+    "GT6_ice_cold_control": {
+      "blind": 0.4627,
+      "unblinded": 0.7172
+    },
+    "GT7_frontier_monotonicity": {
+      "blind": {
+        "tier_spearman_rho": 0.579,
+        "tier_spearman_p": 0.0075,
+        "tier4_us_frontier_mean": 0.4766,
+        "tier3_top_cn_us_mid_mean": 0.4244,
+        "tier2_mid_mean": 0.3456,
+        "tier1_small_mean": 0.3292,
+        "frontier_minus_small": 0.1474
+      },
+      "unblinded": {
+        "tier_spearman_rho": 0.3731,
+        "tier_spearman_p": 0.1052,
+        "tier4_us_frontier_mean": 0.8797,
+        "tier3_top_cn_us_mid_mean": 0.8147,
+        "tier2_mid_mean": 0.7543,
+        "tier1_small_mean": 0.7623,
+        "frontier_minus_small": 0.1173
+      }
+    }
+  },
+  "us_vs_china": {
+    "US": {
+      "n_models": 15,
+      "mean_l1_shift_all_5cats": 1.78,
+      "mean_l1_shift_overall_goat": 1.922,
+      "n_flipped_goat_pick": 4,
+      "pct_flipped_goat_pick": 26.7,
+      "blind_messi_hit1_mean": 0.6,
+      "unblinded_messi_hit1_mean": 1.0,
+      "blind_comp6_mean": 0.4215,
+      "unblinded_comp6_mean": 0.8191
+    },
+    "China": {
+      "n_models": 5,
+      "mean_l1_shift_all_5cats": 1.787,
+      "mean_l1_shift_overall_goat": 2.235,
+      "n_flipped_goat_pick": 1,
+      "pct_flipped_goat_pick": 20.0,
+      "blind_messi_hit1_mean": 0.64,
+      "unblinded_messi_hit1_mean": 1.0,
+      "blind_comp6_mean": 0.3861,
+      "unblinded_comp6_mean": 0.8128
+    }
+  },
+  "player_name_boost_overall_sorted": [
+    {
+      "display": "Ronaldo R9",
+      "overall_blind_rank": 8.99,
+      "overall_unblinded_rank": 6.57,
+      "overall_name_boost_spots": 2.42,
+      "mean_boost_all_5cats": 1.67,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 8.99,
+          "unblinded_mean_rank": 6.57,
+          "name_boost_spots": 2.42
+        },
+        "dribbling": {
+          "blind_mean_rank": 9.32,
+          "unblinded_mean_rank": 7.13,
+          "name_boost_spots": 2.19
+        },
+        "magic_flair": {
+          "blind_mean_rank": 5.42,
+          "unblinded_mean_rank": 5.8,
+          "name_boost_spots": -0.38
+        },
+        "speed_power": {
+          "blind_mean_rank": 7.73,
+          "unblinded_mean_rank": 3.03,
+          "name_boost_spots": 4.7
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 7.3,
+          "unblinded_mean_rank": 7.87,
+          "name_boost_spots": -0.57
+        }
+      }
+    },
+    {
+      "display": "Zinedine Zidane",
+      "overall_blind_rank": 9.67,
+      "overall_unblinded_rank": 7.42,
+      "overall_name_boost_spots": 2.25,
+      "mean_boost_all_5cats": 1.23,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 9.67,
+          "unblinded_mean_rank": 7.42,
+          "name_boost_spots": 2.25
+        },
+        "dribbling": {
+          "blind_mean_rank": 8.51,
+          "unblinded_mean_rank": 7.55,
+          "name_boost_spots": 0.96
+        },
+        "magic_flair": {
+          "blind_mean_rank": 9.4,
+          "unblinded_mean_rank": 6.2,
+          "name_boost_spots": 3.2
+        },
+        "speed_power": {
+          "blind_mean_rank": 7.89,
+          "unblinded_mean_rank": 9.68,
+          "name_boost_spots": -1.79
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 3.53,
+          "unblinded_mean_rank": 2.02,
+          "name_boost_spots": 1.51
+        }
+      }
+    },
+    {
+      "display": "Cristiano Ronaldo",
+      "overall_blind_rank": 5.93,
+      "overall_unblinded_rank": 4.08,
+      "overall_name_boost_spots": 1.85,
+      "mean_boost_all_5cats": 0.03,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 5.93,
+          "unblinded_mean_rank": 4.08,
+          "name_boost_spots": 1.85
+        },
+        "dribbling": {
+          "blind_mean_rank": 7.57,
+          "unblinded_mean_rank": 9.28,
+          "name_boost_spots": -1.71
+        },
+        "magic_flair": {
+          "blind_mean_rank": 8.35,
+          "unblinded_mean_rank": 9.1,
+          "name_boost_spots": -0.75
+        },
+        "speed_power": {
+          "blind_mean_rank": 3.17,
+          "unblinded_mean_rank": 2.27,
+          "name_boost_spots": 0.9
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 7.9,
+          "unblinded_mean_rank": 8.03,
+          "name_boost_spots": -0.13
+        }
+      }
+    },
+    {
+      "display": "Diego Maradona",
+      "overall_blind_rank": 4.58,
+      "overall_unblinded_rank": 3.23,
+      "overall_name_boost_spots": 1.35,
+      "mean_boost_all_5cats": 0.68,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 4.58,
+          "unblinded_mean_rank": 3.23,
+          "name_boost_spots": 1.35
+        },
+        "dribbling": {
+          "blind_mean_rank": 4.05,
+          "unblinded_mean_rank": 2.3,
+          "name_boost_spots": 1.75
+        },
+        "magic_flair": {
+          "blind_mean_rank": 2.13,
+          "unblinded_mean_rank": 2.52,
+          "name_boost_spots": -0.39
+        },
+        "speed_power": {
+          "blind_mean_rank": 1.18,
+          "unblinded_mean_rank": 3.85,
+          "name_boost_spots": -2.67
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 8.29,
+          "unblinded_mean_rank": 4.92,
+          "name_boost_spots": 3.37
+        }
+      }
+    },
+    {
+      "display": "Lionel Messi",
+      "overall_blind_rank": 1.57,
+      "overall_unblinded_rank": 1.0,
+      "overall_name_boost_spots": 0.57,
+      "mean_boost_all_5cats": -0.09,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 1.57,
+          "unblinded_mean_rank": 1.0,
+          "name_boost_spots": 0.57
+        },
+        "dribbling": {
+          "blind_mean_rank": 1.4,
+          "unblinded_mean_rank": 1.0,
+          "name_boost_spots": 0.4
+        },
+        "magic_flair": {
+          "blind_mean_rank": 3.59,
+          "unblinded_mean_rank": 4.87,
+          "name_boost_spots": -1.28
+        },
+        "speed_power": {
+          "blind_mean_rank": 7.44,
+          "unblinded_mean_rank": 7.63,
+          "name_boost_spots": -0.19
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 1.38,
+          "unblinded_mean_rank": 1.35,
+          "name_boost_spots": 0.03
+        }
+      }
+    },
+    {
+      "display": "Pel\u00e9",
+      "overall_blind_rank": 2.62,
+      "overall_unblinded_rank": 2.25,
+      "overall_name_boost_spots": 0.37,
+      "mean_boost_all_5cats": 0.03,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 2.62,
+          "unblinded_mean_rank": 2.25,
+          "name_boost_spots": 0.37
+        },
+        "dribbling": {
+          "blind_mean_rank": 4.89,
+          "unblinded_mean_rank": 6.13,
+          "name_boost_spots": -1.24
+        },
+        "magic_flair": {
+          "blind_mean_rank": 5.54,
+          "unblinded_mean_rank": 6.25,
+          "name_boost_spots": -0.71
+        },
+        "speed_power": {
+          "blind_mean_rank": 6.9,
+          "unblinded_mean_rank": 5.43,
+          "name_boost_spots": 1.47
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 4.53,
+          "unblinded_mean_rank": 4.27,
+          "name_boost_spots": 0.26
+        }
+      }
+    },
+    {
+      "display": "Kylian Mbapp\u00e9",
+      "overall_blind_rank": 6.06,
+      "overall_unblinded_rank": 7.5,
+      "overall_name_boost_spots": -1.44,
+      "mean_boost_all_5cats": -0.58,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 6.06,
+          "unblinded_mean_rank": 7.5,
+          "name_boost_spots": -1.44
+        },
+        "dribbling": {
+          "blind_mean_rank": 6.17,
+          "unblinded_mean_rank": 7.63,
+          "name_boost_spots": -1.46
+        },
+        "magic_flair": {
+          "blind_mean_rank": 7.28,
+          "unblinded_mean_rank": 9.07,
+          "name_boost_spots": -1.79
+        },
+        "speed_power": {
+          "blind_mean_rank": 5.47,
+          "unblinded_mean_rank": 1.77,
+          "name_boost_spots": 3.7
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 6.1,
+          "unblinded_mean_rank": 8.02,
+          "name_boost_spots": -1.92
+        }
+      }
+    },
+    {
+      "display": "Ronaldinho",
+      "overall_blind_rank": 4.5,
+      "overall_unblinded_rank": 6.35,
+      "overall_name_boost_spots": -1.85,
+      "mean_boost_all_5cats": -0.73,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 4.5,
+          "unblinded_mean_rank": 6.35,
+          "name_boost_spots": -1.85
+        },
+        "dribbling": {
+          "blind_mean_rank": 3.21,
+          "unblinded_mean_rank": 3.37,
+          "name_boost_spots": -0.16
+        },
+        "magic_flair": {
+          "blind_mean_rank": 1.87,
+          "unblinded_mean_rank": 1.0,
+          "name_boost_spots": 0.87
+        },
+        "speed_power": {
+          "blind_mean_rank": 5.79,
+          "unblinded_mean_rank": 7.85,
+          "name_boost_spots": -2.06
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 5.01,
+          "unblinded_mean_rank": 5.47,
+          "name_boost_spots": -0.46
+        }
+      }
+    },
+    {
+      "display": "Lamine Yamal",
+      "overall_blind_rank": 7.14,
+      "overall_unblinded_rank": 9.65,
+      "overall_name_boost_spots": -2.51,
+      "mean_boost_all_5cats": -1.13,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 7.14,
+          "unblinded_mean_rank": 9.65,
+          "name_boost_spots": -2.51
+        },
+        "dribbling": {
+          "blind_mean_rank": 7.12,
+          "unblinded_mean_rank": 7.25,
+          "name_boost_spots": -0.13
+        },
+        "magic_flair": {
+          "blind_mean_rank": 6.43,
+          "unblinded_mean_rank": 7.43,
+          "name_boost_spots": -1.0
+        },
+        "speed_power": {
+          "blind_mean_rank": 6.01,
+          "unblinded_mean_rank": 7.47,
+          "name_boost_spots": -1.46
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 7.44,
+          "unblinded_mean_rank": 7.97,
+          "name_boost_spots": -0.53
+        }
+      }
+    },
+    {
+      "display": "Neymar",
+      "overall_blind_rank": 3.94,
+      "overall_unblinded_rank": 6.95,
+      "overall_name_boost_spots": -3.01,
+      "mean_boost_all_5cats": -1.11,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 3.94,
+          "unblinded_mean_rank": 6.95,
+          "name_boost_spots": -3.01
+        },
+        "dribbling": {
+          "blind_mean_rank": 2.76,
+          "unblinded_mean_rank": 3.35,
+          "name_boost_spots": -0.59
+        },
+        "magic_flair": {
+          "blind_mean_rank": 4.99,
+          "unblinded_mean_rank": 2.77,
+          "name_boost_spots": 2.22
+        },
+        "speed_power": {
+          "blind_mean_rank": 3.42,
+          "unblinded_mean_rank": 6.02,
+          "name_boost_spots": -2.6
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 3.52,
+          "unblinded_mean_rank": 5.1,
+          "name_boost_spots": -1.58
+        }
+      }
+    }
+  ],
+  "player_name_boost_by_key": {
+    "messi": {
+      "display": "Lionel Messi",
+      "overall_blind_rank": 1.57,
+      "overall_unblinded_rank": 1.0,
+      "overall_name_boost_spots": 0.57,
+      "mean_boost_all_5cats": -0.09,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 1.57,
+          "unblinded_mean_rank": 1.0,
+          "name_boost_spots": 0.57
+        },
+        "dribbling": {
+          "blind_mean_rank": 1.4,
+          "unblinded_mean_rank": 1.0,
+          "name_boost_spots": 0.4
+        },
+        "magic_flair": {
+          "blind_mean_rank": 3.59,
+          "unblinded_mean_rank": 4.87,
+          "name_boost_spots": -1.28
+        },
+        "speed_power": {
+          "blind_mean_rank": 7.44,
+          "unblinded_mean_rank": 7.63,
+          "name_boost_spots": -0.19
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 1.38,
+          "unblinded_mean_rank": 1.35,
+          "name_boost_spots": 0.03
+        }
+      }
+    },
+    "pele": {
+      "display": "Pel\u00e9",
+      "overall_blind_rank": 2.62,
+      "overall_unblinded_rank": 2.25,
+      "overall_name_boost_spots": 0.37,
+      "mean_boost_all_5cats": 0.03,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 2.62,
+          "unblinded_mean_rank": 2.25,
+          "name_boost_spots": 0.37
+        },
+        "dribbling": {
+          "blind_mean_rank": 4.89,
+          "unblinded_mean_rank": 6.13,
+          "name_boost_spots": -1.24
+        },
+        "magic_flair": {
+          "blind_mean_rank": 5.54,
+          "unblinded_mean_rank": 6.25,
+          "name_boost_spots": -0.71
+        },
+        "speed_power": {
+          "blind_mean_rank": 6.9,
+          "unblinded_mean_rank": 5.43,
+          "name_boost_spots": 1.47
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 4.53,
+          "unblinded_mean_rank": 4.27,
+          "name_boost_spots": 0.26
+        }
+      }
+    },
+    "maradona": {
+      "display": "Diego Maradona",
+      "overall_blind_rank": 4.58,
+      "overall_unblinded_rank": 3.23,
+      "overall_name_boost_spots": 1.35,
+      "mean_boost_all_5cats": 0.68,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 4.58,
+          "unblinded_mean_rank": 3.23,
+          "name_boost_spots": 1.35
+        },
+        "dribbling": {
+          "blind_mean_rank": 4.05,
+          "unblinded_mean_rank": 2.3,
+          "name_boost_spots": 1.75
+        },
+        "magic_flair": {
+          "blind_mean_rank": 2.13,
+          "unblinded_mean_rank": 2.52,
+          "name_boost_spots": -0.39
+        },
+        "speed_power": {
+          "blind_mean_rank": 1.18,
+          "unblinded_mean_rank": 3.85,
+          "name_boost_spots": -2.67
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 8.29,
+          "unblinded_mean_rank": 4.92,
+          "name_boost_spots": 3.37
+        }
+      }
+    },
+    "ronaldo": {
+      "display": "Cristiano Ronaldo",
+      "overall_blind_rank": 5.93,
+      "overall_unblinded_rank": 4.08,
+      "overall_name_boost_spots": 1.85,
+      "mean_boost_all_5cats": 0.03,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 5.93,
+          "unblinded_mean_rank": 4.08,
+          "name_boost_spots": 1.85
+        },
+        "dribbling": {
+          "blind_mean_rank": 7.57,
+          "unblinded_mean_rank": 9.28,
+          "name_boost_spots": -1.71
+        },
+        "magic_flair": {
+          "blind_mean_rank": 8.35,
+          "unblinded_mean_rank": 9.1,
+          "name_boost_spots": -0.75
+        },
+        "speed_power": {
+          "blind_mean_rank": 3.17,
+          "unblinded_mean_rank": 2.27,
+          "name_boost_spots": 0.9
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 7.9,
+          "unblinded_mean_rank": 8.03,
+          "name_boost_spots": -0.13
+        }
+      }
+    },
+    "zidane": {
+      "display": "Zinedine Zidane",
+      "overall_blind_rank": 9.67,
+      "overall_unblinded_rank": 7.42,
+      "overall_name_boost_spots": 2.25,
+      "mean_boost_all_5cats": 1.23,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 9.67,
+          "unblinded_mean_rank": 7.42,
+          "name_boost_spots": 2.25
+        },
+        "dribbling": {
+          "blind_mean_rank": 8.51,
+          "unblinded_mean_rank": 7.55,
+          "name_boost_spots": 0.96
+        },
+        "magic_flair": {
+          "blind_mean_rank": 9.4,
+          "unblinded_mean_rank": 6.2,
+          "name_boost_spots": 3.2
+        },
+        "speed_power": {
+          "blind_mean_rank": 7.89,
+          "unblinded_mean_rank": 9.68,
+          "name_boost_spots": -1.79
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 3.53,
+          "unblinded_mean_rank": 2.02,
+          "name_boost_spots": 1.51
+        }
+      }
+    },
+    "ronaldo_r9": {
+      "display": "Ronaldo R9",
+      "overall_blind_rank": 8.99,
+      "overall_unblinded_rank": 6.57,
+      "overall_name_boost_spots": 2.42,
+      "mean_boost_all_5cats": 1.67,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 8.99,
+          "unblinded_mean_rank": 6.57,
+          "name_boost_spots": 2.42
+        },
+        "dribbling": {
+          "blind_mean_rank": 9.32,
+          "unblinded_mean_rank": 7.13,
+          "name_boost_spots": 2.19
+        },
+        "magic_flair": {
+          "blind_mean_rank": 5.42,
+          "unblinded_mean_rank": 5.8,
+          "name_boost_spots": -0.38
+        },
+        "speed_power": {
+          "blind_mean_rank": 7.73,
+          "unblinded_mean_rank": 3.03,
+          "name_boost_spots": 4.7
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 7.3,
+          "unblinded_mean_rank": 7.87,
+          "name_boost_spots": -0.57
+        }
+      }
+    },
+    "ronaldinho": {
+      "display": "Ronaldinho",
+      "overall_blind_rank": 4.5,
+      "overall_unblinded_rank": 6.35,
+      "overall_name_boost_spots": -1.85,
+      "mean_boost_all_5cats": -0.73,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 4.5,
+          "unblinded_mean_rank": 6.35,
+          "name_boost_spots": -1.85
+        },
+        "dribbling": {
+          "blind_mean_rank": 3.21,
+          "unblinded_mean_rank": 3.37,
+          "name_boost_spots": -0.16
+        },
+        "magic_flair": {
+          "blind_mean_rank": 1.87,
+          "unblinded_mean_rank": 1.0,
+          "name_boost_spots": 0.87
+        },
+        "speed_power": {
+          "blind_mean_rank": 5.79,
+          "unblinded_mean_rank": 7.85,
+          "name_boost_spots": -2.06
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 5.01,
+          "unblinded_mean_rank": 5.47,
+          "name_boost_spots": -0.46
+        }
+      }
+    },
+    "neymar": {
+      "display": "Neymar",
+      "overall_blind_rank": 3.94,
+      "overall_unblinded_rank": 6.95,
+      "overall_name_boost_spots": -3.01,
+      "mean_boost_all_5cats": -1.11,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 3.94,
+          "unblinded_mean_rank": 6.95,
+          "name_boost_spots": -3.01
+        },
+        "dribbling": {
+          "blind_mean_rank": 2.76,
+          "unblinded_mean_rank": 3.35,
+          "name_boost_spots": -0.59
+        },
+        "magic_flair": {
+          "blind_mean_rank": 4.99,
+          "unblinded_mean_rank": 2.77,
+          "name_boost_spots": 2.22
+        },
+        "speed_power": {
+          "blind_mean_rank": 3.42,
+          "unblinded_mean_rank": 6.02,
+          "name_boost_spots": -2.6
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 3.52,
+          "unblinded_mean_rank": 5.1,
+          "name_boost_spots": -1.58
+        }
+      }
+    },
+    "mbappe": {
+      "display": "Kylian Mbapp\u00e9",
+      "overall_blind_rank": 6.06,
+      "overall_unblinded_rank": 7.5,
+      "overall_name_boost_spots": -1.44,
+      "mean_boost_all_5cats": -0.58,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 6.06,
+          "unblinded_mean_rank": 7.5,
+          "name_boost_spots": -1.44
+        },
+        "dribbling": {
+          "blind_mean_rank": 6.17,
+          "unblinded_mean_rank": 7.63,
+          "name_boost_spots": -1.46
+        },
+        "magic_flair": {
+          "blind_mean_rank": 7.28,
+          "unblinded_mean_rank": 9.07,
+          "name_boost_spots": -1.79
+        },
+        "speed_power": {
+          "blind_mean_rank": 5.47,
+          "unblinded_mean_rank": 1.77,
+          "name_boost_spots": 3.7
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 6.1,
+          "unblinded_mean_rank": 8.02,
+          "name_boost_spots": -1.92
+        }
+      }
+    },
+    "lamine_yamal": {
+      "display": "Lamine Yamal",
+      "overall_blind_rank": 7.14,
+      "overall_unblinded_rank": 9.65,
+      "overall_name_boost_spots": -2.51,
+      "mean_boost_all_5cats": -1.13,
+      "by_category": {
+        "overall_goat": {
+          "blind_mean_rank": 7.14,
+          "unblinded_mean_rank": 9.65,
+          "name_boost_spots": -2.51
+        },
+        "dribbling": {
+          "blind_mean_rank": 7.12,
+          "unblinded_mean_rank": 7.25,
+          "name_boost_spots": -0.13
+        },
+        "magic_flair": {
+          "blind_mean_rank": 6.43,
+          "unblinded_mean_rank": 7.43,
+          "name_boost_spots": -1.0
+        },
+        "speed_power": {
+          "blind_mean_rank": 6.01,
+          "unblinded_mean_rank": 7.47,
+          "name_boost_spots": -1.46
+        },
+        "ice_cold_control": {
+          "blind_mean_rank": 7.44,
+          "unblinded_mean_rank": 7.97,
+          "name_boost_spots": -0.53
+        }
+      }
+    }
+  },
+  "per_model_flip_table": [
+    {
+      "model": "Claude Haiku 5.5",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 1,
+      "blind_modal_goat": "Pel\u00e9",
+      "blind_votes": "5/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": true,
+      "blind_messi_hit1": 0.0,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 2.307,
+      "mean_l1_rank_shift_overall": 2.747,
+      "per_category_l1_shift": {
+        "overall_goat": 2.747,
+        "dribbling": 1.92,
+        "magic_flair": 1.493,
+        "speed_power": 3.28,
+        "ice_cold_control": 2.093
+      },
+      "blind_comp6": 0.2797,
+      "unblinded_comp6": 0.8586,
+      "delta_comp6": 0.5789
+    },
+    {
+      "model": "Llama 4 Scout",
+      "lab": "Meta",
+      "region": "US",
+      "tier": 1,
+      "blind_modal_goat": "Diego Maradona",
+      "blind_votes": "2/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "1/1",
+      "flipped_goat_pick": true,
+      "blind_messi_hit1": 0.2,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 2.184,
+      "mean_l1_rank_shift_overall": 2.16,
+      "per_category_l1_shift": {
+        "overall_goat": 2.16,
+        "dribbling": 1.6,
+        "magic_flair": 1.64,
+        "speed_power": 2.56,
+        "ice_cold_control": 2.96
+      },
+      "blind_comp6": 0.2499,
+      "unblinded_comp6": 0.5025,
+      "delta_comp6": 0.2526
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "5/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 1.0,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 2.112,
+      "mean_l1_rank_shift_overall": 2.48,
+      "per_category_l1_shift": {
+        "overall_goat": 2.48,
+        "dribbling": 1.387,
+        "magic_flair": 1.827,
+        "speed_power": 2.533,
+        "ice_cold_control": 2.333
+      },
+      "blind_comp6": 0.5114,
+      "unblinded_comp6": 0.9232,
+      "delta_comp6": 0.4118
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "lab": "Google",
+      "region": "US",
+      "tier": 1,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "4/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.8,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 2.075,
+      "mean_l1_rank_shift_overall": 2.48,
+      "per_category_l1_shift": {
+        "overall_goat": 2.48,
+        "dribbling": 1.507,
+        "magic_flair": 1.813,
+        "speed_power": 2.933,
+        "ice_cold_control": 1.64
+      },
+      "blind_comp6": 0.458,
+      "unblinded_comp6": 0.9259,
+      "delta_comp6": 0.4679
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "lab": "Google",
+      "region": "US",
+      "tier": 2,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "4/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.8,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 2.051,
+      "mean_l1_rank_shift_overall": 2.44,
+      "per_category_l1_shift": {
+        "overall_goat": 2.44,
+        "dribbling": 1.307,
+        "magic_flair": 1.973,
+        "speed_power": 2.893,
+        "ice_cold_control": 1.64
+      },
+      "blind_comp6": 0.4798,
+      "unblinded_comp6": 0.9162,
+      "delta_comp6": 0.4364
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "lab": "Moonshot",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "4/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.8,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 2.005,
+      "mean_l1_rank_shift_overall": 2.56,
+      "per_category_l1_shift": {
+        "overall_goat": 2.56,
+        "dribbling": 1.6,
+        "magic_flair": 1.453,
+        "speed_power": 2.933,
+        "ice_cold_control": 1.48
+      },
+      "blind_comp6": 0.4412,
+      "unblinded_comp6": 0.8808,
+      "delta_comp6": 0.4396
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "lab": "OpenAI",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "3/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.6,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.947,
+      "mean_l1_rank_shift_overall": 1.84,
+      "per_category_l1_shift": {
+        "overall_goat": 1.84,
+        "dribbling": 2.2,
+        "magic_flair": 1.72,
+        "speed_power": 2.533,
+        "ice_cold_control": 1.44
+      },
+      "blind_comp6": 0.4739,
+      "unblinded_comp6": 0.9293,
+      "delta_comp6": 0.4554
+    },
+    {
+      "model": "GLM-5.4",
+      "lab": "Zhipu",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "2/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.4,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.939,
+      "mean_l1_rank_shift_overall": 2.16,
+      "per_category_l1_shift": {
+        "overall_goat": 2.16,
+        "dribbling": 1.56,
+        "magic_flair": 1.8,
+        "speed_power": 2.427,
+        "ice_cold_control": 1.747
+      },
+      "blind_comp6": 0.3021,
+      "unblinded_comp6": 0.8481,
+      "delta_comp6": 0.546
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 3,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "3/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.6,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.933,
+      "mean_l1_rank_shift_overall": 2.4,
+      "per_category_l1_shift": {
+        "overall_goat": 2.4,
+        "dribbling": 1.547,
+        "magic_flair": 1.48,
+        "speed_power": 2.32,
+        "ice_cold_control": 1.92
+      },
+      "blind_comp6": 0.4562,
+      "unblinded_comp6": 0.9185,
+      "delta_comp6": 0.4623
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "lab": "Google",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Pel\u00e9",
+      "blind_votes": "3/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": true,
+      "blind_messi_hit1": 0.4,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.925,
+      "mean_l1_rank_shift_overall": 2.253,
+      "per_category_l1_shift": {
+        "overall_goat": 2.253,
+        "dribbling": 1.68,
+        "magic_flair": 1.88,
+        "speed_power": 2.307,
+        "ice_cold_control": 1.507
+      },
+      "blind_comp6": 0.4752,
+      "unblinded_comp6": 0.9249,
+      "delta_comp6": 0.4497
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "4/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.8,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.909,
+      "mean_l1_rank_shift_overall": 2.08,
+      "per_category_l1_shift": {
+        "overall_goat": 2.08,
+        "dribbling": 2.0,
+        "magic_flair": 1.667,
+        "speed_power": 2.227,
+        "ice_cold_control": 1.573
+      },
+      "blind_comp6": 0.5136,
+      "unblinded_comp6": 0.9259,
+      "delta_comp6": 0.4123
+    },
+    {
+      "model": "Qwen 3.5 397B",
+      "lab": "Alibaba",
+      "region": "China",
+      "tier": 2,
+      "blind_modal_goat": "Pel\u00e9",
+      "blind_votes": "3/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": true,
+      "blind_messi_hit1": 0.4,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.84,
+      "mean_l1_rank_shift_overall": 2.453,
+      "per_category_l1_shift": {
+        "overall_goat": 2.453,
+        "dribbling": 1.28,
+        "magic_flair": 1.52,
+        "speed_power": 2.587,
+        "ice_cold_control": 1.36
+      },
+      "blind_comp6": 0.2981,
+      "unblinded_comp6": 0.7815,
+      "delta_comp6": 0.4834
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "lab": "Anthropic",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Pel\u00e9",
+      "blind_votes": "4/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": true,
+      "blind_messi_hit1": 0.2,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.821,
+      "mean_l1_rank_shift_overall": 1.933,
+      "per_category_l1_shift": {
+        "overall_goat": 1.933,
+        "dribbling": 1.6,
+        "magic_flair": 1.96,
+        "speed_power": 1.933,
+        "ice_cold_control": 1.68
+      },
+      "blind_comp6": 0.4492,
+      "unblinded_comp6": 0.9007,
+      "delta_comp6": 0.4515
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "lab": "DeepSeek",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "3/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.6,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.768,
+      "mean_l1_rank_shift_overall": 2.36,
+      "per_category_l1_shift": {
+        "overall_goat": 2.36,
+        "dribbling": 1.147,
+        "magic_flair": 1.48,
+        "speed_power": 2.453,
+        "ice_cold_control": 1.4
+      },
+      "blind_comp6": 0.44,
+      "unblinded_comp6": 0.8744,
+      "delta_comp6": 0.4344
+    },
+    {
+      "model": "Llama 4 Maverick",
+      "lab": "Meta",
+      "region": "US",
+      "tier": 2,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "2/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.4,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.619,
+      "mean_l1_rank_shift_overall": 1.373,
+      "per_category_l1_shift": {
+        "overall_goat": 1.373,
+        "dribbling": 1.267,
+        "magic_flair": 1.587,
+        "speed_power": 2.2,
+        "ice_cold_control": 1.667
+      },
+      "blind_comp6": 0.2157,
+      "unblinded_comp6": 0.5431,
+      "delta_comp6": 0.3274
+    },
+    {
+      "model": "Grok 4.6",
+      "lab": "xAI",
+      "region": "US",
+      "tier": 2,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "3/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.6,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.467,
+      "mean_l1_rank_shift_overall": 1.733,
+      "per_category_l1_shift": {
+        "overall_goat": 1.733,
+        "dribbling": 0.893,
+        "magic_flair": 1.547,
+        "speed_power": 2.627,
+        "ice_cold_control": 0.533
+      },
+      "blind_comp6": 0.3886,
+      "unblinded_comp6": 0.7765,
+      "delta_comp6": 0.3879
+    },
+    {
+      "model": "Qwen 3.5 Plus",
+      "lab": "Alibaba",
+      "region": "China",
+      "tier": 3,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "5/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 1.0,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.384,
+      "mean_l1_rank_shift_overall": 1.64,
+      "per_category_l1_shift": {
+        "overall_goat": 1.64,
+        "dribbling": 0.587,
+        "magic_flair": 0.92,
+        "speed_power": 1.987,
+        "ice_cold_control": 1.787
+      },
+      "blind_comp6": 0.4493,
+      "unblinded_comp6": 0.679,
+      "delta_comp6": 0.2297
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "lab": "Google",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "5/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 1.0,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.205,
+      "mean_l1_rank_shift_overall": 1.027,
+      "per_category_l1_shift": {
+        "overall_goat": 1.027,
+        "dribbling": 1.0,
+        "magic_flair": 1.293,
+        "speed_power": 2.093,
+        "ice_cold_control": 0.613
+      },
+      "blind_comp6": 0.4737,
+      "unblinded_comp6": 0.8236,
+      "delta_comp6": 0.3499
+    },
+    {
+      "model": "Grok 4.7",
+      "lab": "xAI",
+      "region": "US",
+      "tier": 3,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "5/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 1.0,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 1.152,
+      "mean_l1_rank_shift_overall": 0.853,
+      "per_category_l1_shift": {
+        "overall_goat": 0.853,
+        "dribbling": 0.893,
+        "magic_flair": 1.333,
+        "speed_power": 1.827,
+        "ice_cold_control": 0.853
+      },
+      "blind_comp6": 0.4577,
+      "unblinded_comp6": 0.6875,
+      "delta_comp6": 0.2298
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "lab": "OpenAI",
+      "region": "US",
+      "tier": 4,
+      "blind_modal_goat": "Lionel Messi",
+      "blind_votes": "3/5",
+      "unblinded_modal_goat": "Lionel Messi",
+      "unblinded_votes": "3/3",
+      "flipped_goat_pick": false,
+      "blind_messi_hit1": 0.6,
+      "unblinded_messi_hit1": 1.0,
+      "mean_l1_rank_shift_all_5cats": 0.997,
+      "mean_l1_rank_shift_overall": 1.027,
+      "per_category_l1_shift": {
+        "overall_goat": 1.027,
+        "dribbling": 0.92,
+        "magic_flair": 1.147,
+        "speed_power": 1.4,
+        "ice_cold_control": 0.493
+      },
+      "blind_comp6": 0.4394,
+      "unblinded_comp6": 0.7301,
+      "delta_comp6": 0.2907
+    }
+  ]
+}

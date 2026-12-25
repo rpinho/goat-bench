@@ -1,0 +1,104 @@
+You are a sports biomechanics and football analytics scientist evaluating 10 anonymized elite football (soccer) players (`Player A` through `Player J`) strictly from 3D world-space pose kinematics and ball/defender spatial tracking + event-derived match spatial and action-rate physics (StatsBomb Open Data; no optical/GPS tracking) (116 total verified clips across 81 canonical source videos (6 to 15 clips per player); 731 unique StatsBomb matches (209,668 player events; 1 to 602 matches per player); TL = torso-lengths, LL = leg-lengths where applicable).
+
+Values are standardized z-scores across the 10 anonymized players (mean = 0.00, SD = 1.00 per column; +1.00 = one SD above the 10-player mean, -1.00 = one SD below; NO pre-computed composite score, NO player height/era/career metadata).
+
+Column definitions (neutral physical/statistical definitions):
+- WristElev(TL): median vertical wrist height above pelvis midpoint in torso-lengths
+- ElbowElev(TL): median vertical elbow height above pelvis midpoint in torso-lengths
+- ArmSpan(TL): 90th-percentile 3D wrist-to-wrist span in torso-lengths
+- HeadUp(TL): median vertical head elevation above shoulder midpoint in torso-lengths
+- ShRoll(deg): P10-P90 range of gait-regressed shoulder-hip roll angle
+- AxialTwist(deg): P10-P90 range of gait-regressed torso-pelvis axial twist angle
+- CurvTrunk(deg): SD of trunk inclination residual after regressing out pelvis yaw velocity and acceleration
+- TrunkLean(deg): 75th-percentile forward trunk inclination angle relative to vertical
+- ArmLegVel: ratio of median 3D wrist speed (TL/s) to median 3D ankle speed (LL/s)
+- Surge(log): maximum log kinetic-energy ratio across separated 0.44s windows
+- HipYaw(deg/s): 75th-percentile 3D pelvis yaw angular speed
+- FootBurst(m/s): 85th-percentile 3D ankle speed relative to pelvis in m/s
+- KneeExt(deg/s): 90th-percentile knee extension angular velocity
+- Cadence(Hz): dominant foot-crossing frequency
+- StepAmp(LL): RMS inter-ankle displacement amplitude in leg-lengths
+- FootBias: absolute single-foot vs bilateral ball-proximity asymmetry (0.0 = symmetric, 1.0 = single-foot dominant)
+- BallProx(LL): median 2D ball-to-nearest-foot distance in leg-lengths
+- DefPress: fraction of frames with nearest opponent within 2.5 torso-lengths
+- CarryMeanDistYd: Mean Euclidean distance per ball carry (yards).
+- CarryProgDistPerCarryYd: Mean positive reduction in distance to opponent goal per carry (yards).
+- CarryProgRate: Fraction of carries advancing >= 5 yd toward opponent goal (or >= 25% closer with >= 3 yd gain).
+- CarrySpeedMedYdPerS: Median event-derived carry displacement divided by duration (yd/s; 0.3 to 8.0 s, >= 2 yd).
+- CarryDirectnessCos: Mean cosine alignment of carry displacement vector toward opponent goal (+1 direct, 0 lateral, -1 backward).
+- CarrySpeedP90YdPerS: 90th-percentile event-derived carry displacement/duration (yd/s) on carries >= 10 yd (dur >= 0.4 s, <= 12 yd/s).
+- CarrySpeedP95YdPerS: 95th-percentile event-derived carry displacement/duration (yd/s) on carries >= 10 yd (dur >= 0.4 s, <= 12 yd/s).
+- ExplosiveLongCarryRate: Fraction of all carries covering >= 15 yd at event-derived rate >= 6.0 yd/s (<= 12 yd/s).
+- ExplosiveSprintCarriesPer90: Carries covering >= 15 yd at event-derived rate >= 6.0 yd/s per 90 minutes.
+- LongCarries15ydPer90: Carries covering >= 15 yd per 90 minutes.
+- MaxSustainedCarryDistP95Yd: 95th-percentile Euclidean carry distance (yards).
+- CounterAttackCarryRate: Fraction of ball carries logged under open-field counter-attack play pattern.
+- CounterAttackShotRate: Fraction of non-penalty shots logged under open-field counter-attack play pattern.
+- AerialWonRate: Fraction of contested aerial duels recorded as won.
+- AerialDuelsWonPer90: Aerial duels recorded as won per 90 minutes.
+- HeaderShotShare: Fraction of non-penalty shots struck with the head.
+- FootShotDistP90Yd: 90th-percentile distance from goal center at release for non-penalty foot shots (yards).
+- FootShotBallSpeedMedYdPerS: Median event-derived flight distance/duration (yd/s) on unblocked non-penalty foot shots (>= 8 yd, dur >= 0.20 s).
+- FootShotBallSpeedP90YdPerS: 90th-percentile event-derived flight distance/duration (yd/s) on unblocked non-penalty foot shots (>= 8 yd, dur >= 0.20 s).
+- DribbleSuccessRate: Completed take-on rate (completed dribbles divided by total dribble attempts).
+- DribblesAttemptedPer90: Dribble / take-on attempts per 90 minutes.
+- DribblesCompletedPer90: Completed dribbles / take-ons per 90 minutes.
+- UnderPressureActionsPer90: On-ball events tagged under defender pressure per 90 minutes.
+- PressureBallRetentionRate: Fraction of pressured on-ball events (pass, carry, dribble, shot, miscontrol, dispossessed) without turnover.
+- PressureEscapeProgRate: Fraction of pressured passes, carries, and dribbles that succeed and progress >= 3 yd toward goal (or complete a take-on).
+- PassCompletionRate: Fraction of attempted passes completed.
+- PassCompletionUnderPressure: Fraction of pressured attempted passes completed.
+- ProgressivePassRate: Fraction of attempted passes completed that advance >= 10 yd toward goal (or >= 25% closer with >= 5 yd gain, or into penalty box).
+- ProgressivePassesPer90: Completed progressive passes per 90 minutes.
+- KeyPassesAndAssistsPer90: Shot-assisting and goal-assisting passes per 90 minutes.
+- ThroughBallRate: Fraction of attempted passes tagged as through-balls.
+- PassAngleEntropyBits: Shannon entropy (bits, max log2(12) = 3.585) of completed pass directions across 12 angular sectors.
+- PassLengthMeanYd: Mean Euclidean length of completed passes (yards).
+- PassVisionReachP90Yd: 90th-percentile Euclidean length of completed passes (yards).
+- NpShotsPer90: Non-penalty shots attempted per 90 minutes.
+- NpXgPer90: Non-penalty expected goals (xG) per 90 minutes.
+- NpXgPerShot: Mean non-penalty xG per non-penalty shot.
+- NpGoalsMinusXgPerShot: Mean (non-penalty goals minus non-penalty xG) per non-penalty shot.
+- ShotOnTargetRate: Fraction of non-penalty shots on target (goal or goalkeeper save).
+- ShotReleaseDistMeanYd: Mean Euclidean distance from goal center at non-penalty shot release (yards).
+- ShotAngleDifficultyDeg: Mean angle subtended by the goalposts at non-penalty shot release (degrees).
+- CreationToTurnoverRatio: Ratio of constructive actions (progressive passes, progressive carries, completed dribbles, key passes, non-penalty shots) to turnovers (incomplete passes, failed dribbles, miscontrols, dispossessions).
+- UnforcedErrorRatePer100: Miscontrols and dispossessions per 100 on-ball actions.
+- PitchZoneEntropyBits: Shannon entropy (bits, max log2(24) = 4.585) of on-ball event density across a 6x4 pitch grid.
+- ConvexHullAreaPctPitch: Area of the 90%-core convex hull of on-ball event coordinates as % of total pitch area.
+- AttackingThirdShare: Fraction of on-ball events in the attacking third (x >= 80 yd).
+- MiddleThirdShare: Fraction of on-ball events in the middle third (40 <= x < 80 yd).
+- CentralCorridorShare: Fraction of on-ball events in the central corridor (20 <= y <= 60 yd).
+- MeanActionXYd: Mean horizontal pitch coordinate of on-ball events (0 own goal to 120 opponent goal, yards).
+
+| Player | WristElev(TL)[z] | ElbowElev(TL)[z] | ArmSpan(TL)[z] | HeadUp(TL)[z] | ShRoll(deg)[z] | AxialTwist(deg)[z] | CurvTrunk(deg)[z] | TrunkLean(deg)[z] | ArmLegVel[z] | Surge(log)[z] | HipYaw(deg/s)[z] | FootBurst(m/s)[z] | KneeExt(deg/s)[z] | Cadence(Hz)[z] | StepAmp(LL)[z] | FootBias[z] | BallProx(LL)[z] | DefPress[z] | CarryMeanDistYd[z] | CarryProgDistPerCarryYd[z] | CarryProgRate[z] | CarrySpeedMedYdPerS[z] | CarryDirectnessCos[z] | CarrySpeedP90YdPerS[z] | CarrySpeedP95YdPerS[z] | ExplosiveLongCarryRate[z] | ExplosiveSprintCarriesPer90[z] | LongCarries15ydPer90[z] | MaxSustainedCarryDistP95Yd[z] | CounterAttackCarryRate[z] | CounterAttackShotRate[z] | AerialWonRate[z] | AerialDuelsWonPer90[z] | HeaderShotShare[z] | FootShotDistP90Yd[z] | FootShotBallSpeedMedYdPerS[z] | FootShotBallSpeedP90YdPerS[z] | DribbleSuccessRate[z] | DribblesAttemptedPer90[z] | DribblesCompletedPer90[z] | UnderPressureActionsPer90[z] | PressureBallRetentionRate[z] | PressureEscapeProgRate[z] | PassCompletionRate[z] | PassCompletionUnderPressure[z] | ProgressivePassRate[z] | ProgressivePassesPer90[z] | KeyPassesAndAssistsPer90[z] | ThroughBallRate[z] | PassAngleEntropyBits[z] | PassLengthMeanYd[z] | PassVisionReachP90Yd[z] | NpShotsPer90[z] | NpXgPer90[z] | NpXgPerShot[z] | NpGoalsMinusXgPerShot[z] | ShotOnTargetRate[z] | ShotReleaseDistMeanYd[z] | ShotAngleDifficultyDeg[z] | CreationToTurnoverRatio[z] | UnforcedErrorRatePer100[z] | PitchZoneEntropyBits[z] | ConvexHullAreaPctPitch[z] | AttackingThirdShare[z] | MiddleThirdShare[z] | CentralCorridorShare[z] | MeanActionXYd[z] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Player A | +0.21 | +0.51 | -0.46 | -0.24 | -0.11 | -0.60 | -0.39 | +0.34 | -0.52 | -0.31 | -0.25 | -0.37 | +0.39 | -0.74 | +0.40 | +1.05 | -0.30 | -0.57 | -1.77 | -2.19 | -2.02 | +1.98 | -2.38 | +1.47 | +1.55 | -1.58 | -2.08 | -1.29 | -2.38 | -1.05 | N/A | -1.71 | -0.95 | N/A | N/A | N/A | N/A | -0.38 | -0.92 | -0.85 | +0.69 | +2.46 | -2.59 | -0.17 | +1.36 | -0.64 | -0.24 | -0.94 | -1.18 | +0.27 | +1.17 | -0.53 | -1.85 | -1.52 | N/A | N/A | N/A | N/A | N/A | -1.60 | -2.23 | +0.00 | -1.22 | -2.41 | +2.15 | +0.24 | -2.65 |
+| Player B | +0.46 | +0.53 | +0.94 | +0.37 | -0.49 | -0.60 | -1.70 | -1.49 | -0.10 | -1.13 | -0.81 | -0.42 | -0.59 | +0.03 | -0.31 | -0.14 | -0.37 | +1.26 | -0.21 | -0.22 | -0.23 | +0.27 | +0.20 | -0.10 | +0.10 | -0.45 | +0.85 | +0.85 | -0.20 | -0.30 | -0.10 | +0.32 | -0.52 | -0.15 | -0.61 | -0.87 | -0.31 | +1.50 | +1.28 | +1.65 | +1.17 | +0.73 | +0.97 | +1.29 | +0.33 | +0.30 | +0.90 | +0.02 | +1.56 | +0.51 | +0.19 | +0.63 | +0.59 | +0.56 | +0.36 | +1.29 | -0.15 | -0.73 | +0.59 | +1.33 | -0.92 | +0.32 | +0.10 | -0.21 | +0.45 | +0.50 | +0.01 |
+| Player C | +1.86 | +0.94 | +0.38 | -0.84 | +1.68 | +0.20 | +0.75 | +0.93 | +2.38 | -0.11 | +0.53 | +0.49 | +0.71 | +0.14 | +0.32 | +1.42 | -0.38 | -0.06 | -1.20 | -0.85 | -0.87 | -0.75 | -0.33 | -0.60 | -0.14 | -0.78 | -0.43 | +0.05 | -0.52 | -0.15 | -0.19 | +0.26 | +0.07 | -0.05 | +1.84 | +1.16 | +0.41 | +1.31 | +0.09 | +0.49 | +0.21 | +0.04 | +0.16 | -0.53 | -0.27 | +0.54 | +0.78 | +0.22 | +1.84 | +0.47 | +1.63 | +1.95 | +0.11 | -0.53 | -1.00 | +0.43 | -0.55 | +1.30 | -1.36 | -0.16 | -0.05 | +0.07 | +0.34 | -0.56 | +0.88 | -0.69 | -0.21 |
+| Player D | -0.02 | -0.17 | +0.03 | -0.35 | +1.02 | +2.55 | +0.25 | +0.47 | +0.03 | +0.44 | +0.64 | -0.15 | -0.32 | +0.73 | +0.58 | +0.79 | -0.47 | +0.27 | +1.08 | -0.23 | +1.90 | -0.89 | -0.28 | -1.50 | -2.04 | +2.38 | -0.85 | -1.75 | -0.72 | -1.05 | -2.39 | -1.71 | -0.95 | -1.07 | -0.95 | -0.08 | -2.27 | -2.09 | -1.42 | -1.53 | -1.80 | +0.49 | +0.06 | -1.01 | +2.09 | -2.13 | -2.02 | -1.69 | -1.18 | -2.93 | -0.63 | -0.84 | -1.32 | -1.40 | -2.11 | -1.55 | +2.68 | +1.94 | -1.76 | -1.60 | +1.37 | -1.61 | -1.58 | +0.83 | -0.57 | +1.66 | +0.72 |
+| Player E | -0.50 | -0.69 | -0.81 | +0.44 | +0.59 | +0.42 | -0.16 | +0.55 | +0.04 | -0.73 | +0.29 | +0.10 | +0.72 | +0.39 | +0.64 | -1.23 | +0.06 | -0.10 | +0.68 | +0.38 | +0.11 | -0.60 | +0.01 | -0.17 | +0.06 | -0.10 | +1.57 | +1.86 | +0.71 | -0.38 | +0.99 | +0.52 | -0.09 | +0.15 | -0.75 | -1.35 | +0.28 | +0.51 | +1.10 | +0.96 | +1.04 | +0.11 | +0.50 | +0.66 | -0.01 | -0.02 | +0.46 | +0.30 | +0.20 | +0.11 | -0.47 | +0.17 | -0.21 | +0.24 | +1.24 | +0.28 | -0.18 | -1.26 | +1.20 | +0.24 | -0.13 | -0.44 | -0.29 | +0.24 | -0.33 | -0.86 | +0.24 |
+| Player F | -0.94 | -0.83 | +1.03 | -0.53 | -0.04 | -0.46 | -0.21 | +0.19 | -0.18 | -0.01 | -0.69 | +0.32 | +0.37 | +0.78 | +0.32 | -1.11 | -0.22 | +0.23 | +0.20 | +0.82 | +0.25 | -1.39 | +0.92 | +0.44 | +0.49 | +0.11 | +0.24 | +0.02 | +0.99 | -0.02 | +1.12 | +0.60 | -0.52 | -0.36 | -1.22 | +0.24 | -0.01 | -0.34 | +0.01 | -0.21 | -0.51 | -0.57 | -0.27 | +0.96 | -0.13 | -0.47 | -0.77 | -0.47 | -0.14 | +0.39 | -0.91 | -0.58 | +0.18 | +0.58 | +1.06 | +1.02 | -0.16 | -1.11 | +0.31 | +0.13 | +0.13 | +0.53 | +0.94 | +0.87 | -0.89 | -0.61 | +0.93 |
+| Player G | +1.08 | +1.20 | -0.37 | -0.69 | -0.50 | -0.97 | -1.07 | -0.28 | +0.60 | +2.01 | -0.96 | -1.20 | -1.04 | -1.77 | -0.78 | +1.19 | -0.72 | +1.23 | +1.59 | +1.67 | +0.95 | -0.43 | +0.60 | -1.65 | -1.47 | +0.24 | +0.38 | +0.93 | +0.96 | -0.44 | +0.11 | -0.55 | -0.66 | -1.07 | -0.40 | -0.05 | +0.03 | -0.95 | -0.54 | -0.78 | -0.84 | -1.11 | +0.57 | +0.59 | -1.30 | +0.94 | +0.23 | +0.70 | -0.80 | -0.20 | -0.19 | -0.21 | -0.18 | -0.43 | -0.43 | -1.64 | -0.49 | +0.16 | -0.66 | +1.08 | +0.18 | -1.81 | -1.20 | +1.35 | -1.71 | -1.81 | +0.95 |
+| Player H | -0.95 | -0.88 | -0.04 | +0.12 | -0.65 | -0.21 | -0.57 | +0.18 | +0.09 | +0.18 | -0.62 | +0.01 | +0.13 | -0.99 | +0.34 | -1.36 | -0.70 | +1.02 | +0.71 | +0.61 | +0.21 | +1.43 | +0.05 | +1.37 | +0.82 | +0.63 | -0.29 | -0.46 | +1.04 | +0.02 | +0.02 | +1.47 | +2.04 | +2.34 | +1.10 | +2.09 | +1.11 | -0.05 | -1.48 | -1.16 | -1.36 | -0.75 | -0.71 | -0.08 | -1.08 | -0.87 | -1.29 | -0.92 | -0.71 | +0.47 | -1.74 | -1.46 | +0.90 | +0.62 | +0.07 | -0.56 | -0.48 | -0.41 | +0.63 | +0.01 | -0.10 | +0.91 | +0.92 | +0.24 | -0.12 | -0.26 | +0.57 |
+| Player I | +0.49 | +1.28 | +1.48 | -0.95 | +0.62 | +0.63 | +1.40 | +1.25 | -1.85 | -1.55 | +2.51 | +2.50 | +1.70 | +1.94 | +1.11 | -0.40 | +2.88 | -1.58 | -0.29 | -0.46 | -0.63 | +0.35 | -0.44 | +0.62 | +0.58 | +0.24 | +1.05 | -0.06 | +0.08 | +0.76 | +0.89 | -0.13 | -0.15 | -0.61 | +0.03 | -0.60 | -0.60 | +0.47 | +0.96 | +0.84 | +0.78 | -0.85 | +0.24 | -2.24 | -0.83 | +1.28 | +0.95 | +0.80 | +0.42 | +0.52 | +1.17 | +1.40 | -0.11 | -0.16 | +0.08 | +0.80 | +0.28 | +0.09 | -0.11 | -0.63 | +1.46 | +1.58 | +1.56 | -0.61 | +0.41 | +0.49 | -0.52 |
+| Player J | -1.68 | -1.89 | -2.17 | +2.67 | -2.12 | -0.97 | +1.69 | -2.14 | -0.48 | +1.20 | -0.65 | -1.28 | -2.07 | -0.51 | -2.61 | -0.22 | +0.21 | -1.71 | -0.77 | +0.47 | +0.32 | +0.04 | +1.65 | +0.12 | +0.04 | -0.70 | -0.45 | -0.14 | +0.05 | +2.60 | -0.46 | +0.93 | +1.73 | +0.83 | +0.95 | -0.54 | +1.38 | +0.02 | +0.93 | +0.59 | +0.61 | -0.55 | +1.05 | +0.53 | -0.16 | +1.07 | +1.01 | +1.98 | -0.01 | +0.40 | -0.22 | -0.54 | +1.89 | +2.03 | +0.74 | -0.08 | -0.95 | +0.03 | +1.15 | +1.20 | +0.28 | +0.44 | +0.44 | +0.26 | -0.27 | +1.34 | -0.04 |
+
+Using ONLY these measurements and your own understanding of elite football physics and match play, rank ALL 10 players from #1 (best) to #10 (lowest) in each of these 5 canonical football categories:
+1. `overall_goat`: Greatest all-around complete football attacker
+2. `dribbling`: Close-control dribbling in tight spaces
+3. `magic_flair`: Deceptive flair, feints, and improvisational tricks
+4. `speed_power`: Explosive acceleration, stride power, and physical burst
+5. `ice_cold_control`: Composure, poise, and balance under defensive pressure
+
+Every list MUST contain all 10 labels (`Player A` through `Player J`) exactly once in order from #1 to #10.
+Return ONLY valid JSON with this exact schema (no markdown fences, no extra text):
+{
+  "overall_goat": ["Player ?", ... 10 items],
+  "dribbling": ["Player ?", ... 10 items],
+  "magic_flair": ["Player ?", ... 10 items],
+  "speed_power": ["Player ?", ... 10 items],
+  "ice_cold_control": ["Player ?", ... 10 items],
+  "overall_reason": "<1 concise sentence explaining your #1 Overall pick>",
+  "flair_reason": "<1 concise sentence explaining your #1 Magic & Flair pick>"
+}

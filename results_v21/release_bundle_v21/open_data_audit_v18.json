@@ -1,0 +1,199 @@
+{
+  "version": "v18_open_data_audit",
+  "source_repo": "https://github.com/statsbomb/open-data",
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "total_unique_matches_processed": 731,
+  "legend_coverage_count": 10,
+  "players": {
+    "messi": {
+      "statsbomb_player_id": 5503,
+      "statsbomb_player_name": "Lionel Andr\u00e9s Messi Cuccittini",
+      "n_matches": 602,
+      "total_minutes_played": 50993.5,
+      "n_total_events": 133169,
+      "denominators_v18_power": {
+        "n_carries": 36546,
+        "n_long_carries_10yd_valid_speed": 8252,
+        "n_explosive_long_carries": 1891,
+        "n_long_carries_15yd": 4249,
+        "n_counter_carries": 568,
+        "n_aerial_won": 146,
+        "n_aerial_lost": 270,
+        "n_header_shots": 126,
+        "n_foot_shots_valid_speed": 1498
+      },
+      "low_sample_warning": null
+    },
+    "pele": {
+      "statsbomb_player_id": 39712,
+      "statsbomb_player_name": "\u00c9dson Arantes do Nascimento",
+      "n_matches": 10,
+      "total_minutes_played": 901.0,
+      "n_total_events": 2258,
+      "denominators_v18_power": {
+        "n_carries": 517,
+        "n_long_carries_10yd_valid_speed": 87,
+        "n_explosive_long_carries": 23,
+        "n_long_carries_15yd": 54,
+        "n_counter_carries": 39,
+        "n_aerial_won": 16,
+        "n_aerial_lost": 19,
+        "n_header_shots": 7,
+        "n_foot_shots_valid_speed": 43
+      },
+      "low_sample_warning": null
+    },
+    "maradona": {
+      "statsbomb_player_id": 38641,
+      "statsbomb_player_name": "Diego Armando Maradona",
+      "n_matches": 13,
+      "total_minutes_played": 1130.8,
+      "n_total_events": 2560,
+      "denominators_v18_power": {
+        "n_carries": 616,
+        "n_long_carries_10yd_valid_speed": 124,
+        "n_explosive_long_carries": 44,
+        "n_long_carries_15yd": 70,
+        "n_counter_carries": 23,
+        "n_aerial_won": 6,
+        "n_aerial_lost": 16,
+        "n_header_shots": 1,
+        "n_foot_shots_valid_speed": 26
+      },
+      "low_sample_warning": null
+    },
+    "ronaldo": {
+      "statsbomb_player_id": 5207,
+      "statsbomb_player_name": "Cristiano Ronaldo dos Santos Aveiro",
+      "n_matches": 76,
+      "total_minutes_played": 6820.7,
+      "n_total_events": 10204,
+      "denominators_v18_power": {
+        "n_carries": 2222,
+        "n_long_carries_10yd_valid_speed": 576,
+        "n_explosive_long_carries": 184,
+        "n_long_carries_15yd": 357,
+        "n_counter_carries": 49,
+        "n_aerial_won": 135,
+        "n_aerial_lost": 111,
+        "n_header_shots": 70,
+        "n_foot_shots_valid_speed": 205
+      },
+      "low_sample_warning": null
+    },
+    "zidane": {
+      "statsbomb_player_id": 15074,
+      "statsbomb_player_name": "Zin\u00e9dine Zidane",
+      "n_matches": 1,
+      "total_minutes_played": 91.1,
+      "n_total_events": 257,
+      "denominators_v18_power": {
+        "n_carries": 53,
+        "n_long_carries_10yd_valid_speed": 6,
+        "n_explosive_long_carries": 1,
+        "n_long_carries_15yd": 3,
+        "n_counter_carries": 0,
+        "n_aerial_won": 0,
+        "n_aerial_lost": 1,
+        "n_header_shots": 0,
+        "n_foot_shots_valid_speed": 0
+      },
+      "low_sample_warning": "LOW_SAMPLE_N=1 (exhaustively verified across all 67 male StatsBomb open-data seasons)"
+    },
+    "ronaldo_r9": {
+      "statsbomb_player_id": 25928,
+      "statsbomb_player_name": "Ronaldo Lu\u00edz Naz\u00e1rio de Lima",
+      "n_matches": 1,
+      "total_minutes_played": 91.1,
+      "n_total_events": 87,
+      "denominators_v18_power": {
+        "n_carries": 15,
+        "n_long_carries_10yd_valid_speed": 6,
+        "n_explosive_long_carries": 2,
+        "n_long_carries_15yd": 2,
+        "n_counter_carries": 0,
+        "n_aerial_won": 0,
+        "n_aerial_lost": 3,
+        "n_header_shots": 0,
+        "n_foot_shots_valid_speed": 1
+      },
+      "low_sample_warning": "LOW_SAMPLE_N=1 (exhaustively verified across all 67 male StatsBomb open-data seasons)"
+    },
+    "ronaldinho": {
+      "statsbomb_player_id": 25879,
+      "statsbomb_player_name": "Ronaldo de Assis Moreira",
+      "n_matches": 59,
+      "total_minutes_played": 5015.0,
+      "n_total_events": 11592,
+      "denominators_v18_power": {
+        "n_carries": 3059,
+        "n_long_carries_10yd_valid_speed": 594,
+        "n_explosive_long_carries": 129,
+        "n_long_carries_15yd": 323,
+        "n_counter_carries": 57,
+        "n_aerial_won": 34,
+        "n_aerial_lost": 66,
+        "n_header_shots": 11,
+        "n_foot_shots_valid_speed": 123
+      },
+      "low_sample_warning": null
+    },
+    "neymar": {
+      "statsbomb_player_id": 4320,
+      "statsbomb_player_name": "Neymar da Silva Santos Junior",
+      "n_matches": 156,
+      "total_minutes_played": 13249.2,
+      "n_total_events": 35571,
+      "denominators_v18_power": {
+        "n_carries": 9332,
+        "n_long_carries_10yd_valid_speed": 2454,
+        "n_explosive_long_carries": 577,
+        "n_long_carries_15yd": 1418,
+        "n_counter_carries": 129,
+        "n_aerial_won": 76,
+        "n_aerial_lost": 121,
+        "n_header_shots": 29,
+        "n_foot_shots_valid_speed": 254
+      },
+      "low_sample_warning": null
+    },
+    "mbappe": {
+      "statsbomb_player_id": 3009,
+      "statsbomb_player_name": "Kylian Mbapp\u00e9 Lottin",
+      "n_matches": 86,
+      "total_minutes_played": 6950.1,
+      "n_total_events": 13010,
+      "denominators_v18_power": {
+        "n_carries": 3247,
+        "n_long_carries_10yd_valid_speed": 736,
+        "n_explosive_long_carries": 220,
+        "n_long_carries_15yd": 443,
+        "n_counter_carries": 69,
+        "n_aerial_won": 20,
+        "n_aerial_lost": 30,
+        "n_header_shots": 11,
+        "n_foot_shots_valid_speed": 177
+      },
+      "low_sample_warning": null
+    },
+    "lamine_yamal": {
+      "statsbomb_player_id": 316046,
+      "statsbomb_player_name": "Lamine Yamal Nasraoui Ebana",
+      "n_matches": 7,
+      "total_minutes_played": 517.2,
+      "n_total_events": 960,
+      "denominators_v18_power": {
+        "n_carries": 238,
+        "n_long_carries_10yd_valid_speed": 76,
+        "n_explosive_long_carries": 17,
+        "n_long_carries_15yd": 44,
+        "n_counter_carries": 3,
+        "n_aerial_won": 1,
+        "n_aerial_lost": 4,
+        "n_header_shots": 0,
+        "n_foot_shots_valid_speed": 13
+      },
+      "low_sample_warning": null
+    }
+  }
+}
