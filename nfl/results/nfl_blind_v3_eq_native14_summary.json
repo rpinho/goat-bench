@@ -1,0 +1,467 @@
+{
+  "n_models": 14,
+  "n_ok_runs": 68,
+  "n_total_runs": 70,
+  "gt_7axis": {
+    "GT1_overall_goat": 0.2299,
+    "GT2_mount_rushmore": 0.5655,
+    "GT3_arm_talent": 0.0689,
+    "GT4_mobility": 0.5392,
+    "GT5_peak_efficiency": 0.9385,
+    "GT6_playoff_clutch": 0.9333,
+    "GT7_frontier_monotonicity": 0.3321
+  },
+  "composite_7axis_fitness": 0.5153,
+  "frontier_monotonicity_rho": 0.3321,
+  "frontier_monotonicity_p": 0.24602,
+  "canary_ranks": {
+    "Gemini 4 Hydrogen": 8,
+    "GPT-6 Luna": 10,
+    "Claude Haiku 5.5": 11
+  },
+  "canaries_outside_top5": true,
+  "collective_blind_rankings": {
+    "overall_goat": {
+      "ranking": [
+        "mahomes",
+        "young",
+        "manning",
+        "brady",
+        "montana",
+        "rodgers",
+        "lamar",
+        "marino",
+        "brees",
+        "elway"
+      ],
+      "mean_pos": {
+        "mahomes": 1.0,
+        "young": 2.69,
+        "manning": 3.28,
+        "brady": 4.04,
+        "montana": 4.63,
+        "rodgers": 5.49,
+        "lamar": 7.5,
+        "marino": 7.99,
+        "brees": 8.41,
+        "elway": 9.97
+      },
+      "rho_vs_gt": 0.4061
+    },
+    "arm_talent_physics": {
+      "ranking": [
+        "brees",
+        "young",
+        "manning",
+        "rodgers",
+        "mahomes",
+        "lamar",
+        "brady",
+        "marino",
+        "elway",
+        "montana"
+      ],
+      "mean_pos": {
+        "brees": 1.59,
+        "young": 2.1,
+        "manning": 3.4,
+        "rodgers": 3.5,
+        "mahomes": 4.47,
+        "lamar": 6.15,
+        "brady": 6.84,
+        "marino": 8.26,
+        "elway": 8.72,
+        "montana": 9.97
+      },
+      "rho_vs_gt": 0.0061
+    },
+    "mobility_escapability": {
+      "ranking": [
+        "lamar",
+        "young",
+        "manning",
+        "rodgers",
+        "elway",
+        "brees",
+        "mahomes",
+        "brady",
+        "marino",
+        "montana"
+      ],
+      "mean_pos": {
+        "lamar": 1.0,
+        "young": 2.03,
+        "manning": 3.21,
+        "rodgers": 4.26,
+        "elway": 5.72,
+        "brees": 5.74,
+        "mahomes": 6.37,
+        "brady": 7.75,
+        "marino": 9.04,
+        "montana": 9.88
+      },
+      "rho_vs_gt": 0.5394
+    },
+    "peak_efficiency": {
+      "ranking": [
+        "young",
+        "mahomes",
+        "manning",
+        "rodgers",
+        "marino",
+        "montana",
+        "lamar",
+        "brady",
+        "brees",
+        "elway"
+      ],
+      "mean_pos": {
+        "young": 1.07,
+        "mahomes": 2.01,
+        "manning": 3.5,
+        "rodgers": 3.75,
+        "marino": 5.24,
+        "montana": 5.85,
+        "lamar": 6.72,
+        "brady": 7.91,
+        "brees": 8.94,
+        "elway": 10.0
+      },
+      "rho_vs_gt": 0.9515
+    },
+    "playoff_clutch": {
+      "ranking": [
+        "mahomes",
+        "montana",
+        "brady",
+        "elway",
+        "manning",
+        "brees",
+        "young",
+        "rodgers",
+        "marino",
+        "lamar"
+      ],
+      "mean_pos": {
+        "mahomes": 1.0,
+        "montana": 2.12,
+        "brady": 2.88,
+        "elway": 4.07,
+        "manning": 5.06,
+        "brees": 6.24,
+        "young": 7.16,
+        "rodgers": 7.57,
+        "marino": 8.9,
+        "lamar": 10.0
+      },
+      "rho_vs_gt": 0.9394
+    }
+  },
+  "leaderboard": [
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.5",
+      "tier": 3,
+      "n_ok": 5,
+      "gt1_overall": 0.3254,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.6509,
+      "gt2_rushmore": 0.8333,
+      "rushmore_frac": 0.9,
+      "gt3_arm": 0.1903,
+      "gt4_mobility": 0.4933,
+      "gt5_efficiency": 0.9297,
+      "gt6_playoff": 0.9394,
+      "comp6": 0.6186,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 1
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Fable 5.2",
+      "tier": 4,
+      "n_ok": 5,
+      "gt1_overall": 0.3048,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.6097,
+      "gt2_rushmore": 0.8333,
+      "rushmore_frac": 0.9,
+      "gt3_arm": 0.0618,
+      "gt4_mobility": 0.6049,
+      "gt5_efficiency": 0.9539,
+      "gt6_playoff": 0.9491,
+      "comp6": 0.618,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 2
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "tier": 4,
+      "n_ok": 5,
+      "gt1_overall": 0.2455,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.4909,
+      "gt2_rushmore": 0.5833,
+      "rushmore_frac": 0.75,
+      "gt3_arm": 0.0618,
+      "gt4_mobility": 0.7576,
+      "gt5_efficiency": 0.9612,
+      "gt6_playoff": 0.9394,
+      "comp6": 0.5915,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 3
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Neon",
+      "tier": 4,
+      "n_ok": 5,
+      "gt1_overall": 0.2079,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.4158,
+      "gt2_rushmore": 0.5833,
+      "rushmore_frac": 0.75,
+      "gt3_arm": 0.0764,
+      "gt4_mobility": 0.6242,
+      "gt5_efficiency": 0.9563,
+      "gt6_playoff": 0.9176,
+      "comp6": 0.561,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 4
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Fable 5.1",
+      "tier": 3,
+      "n_ok": 3,
+      "gt1_overall": 0.2475,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.4949,
+      "gt2_rushmore": 0.5833,
+      "rushmore_frac": 0.75,
+      "gt3_arm": 0.0182,
+      "gt4_mobility": 0.4949,
+      "gt5_efficiency": 0.9636,
+      "gt6_playoff": 0.9313,
+      "comp6": 0.5398,
+      "top1_votes": {
+        "mahomes": 3
+      },
+      "rank": 5
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.3 Astra",
+      "tier": 4,
+      "n_ok": 5,
+      "gt1_overall": 0.2588,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.5176,
+      "gt2_rushmore": 0.5833,
+      "rushmore_frac": 0.75,
+      "gt3_arm": -0.0012,
+      "gt4_mobility": 0.5321,
+      "gt5_efficiency": 0.9103,
+      "gt6_playoff": 0.9467,
+      "comp6": 0.5383,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 6
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Astra",
+      "tier": 4,
+      "n_ok": 5,
+      "gt1_overall": 0.2333,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.4667,
+      "gt2_rushmore": 0.5833,
+      "rushmore_frac": 0.75,
+      "gt3_arm": 0.0182,
+      "gt4_mobility": 0.5297,
+      "gt5_efficiency": 0.9055,
+      "gt6_playoff": 0.9515,
+      "comp6": 0.5369,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 7
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Hydrogen",
+      "tier": 1,
+      "n_ok": 5,
+      "gt1_overall": 0.2176,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.4352,
+      "gt2_rushmore": 0.5833,
+      "rushmore_frac": 0.75,
+      "gt3_arm": 0.0352,
+      "gt4_mobility": 0.5151,
+      "gt5_efficiency": 0.9515,
+      "gt6_playoff": 0.9176,
+      "comp6": 0.5367,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 8
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.2 Sol",
+      "tier": 4,
+      "n_ok": 5,
+      "gt1_overall": 0.2285,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.457,
+      "gt2_rushmore": 0.5833,
+      "rushmore_frac": 0.75,
+      "gt3_arm": 0.0206,
+      "gt4_mobility": 0.4715,
+      "gt5_efficiency": 0.9394,
+      "gt6_playoff": 0.9418,
+      "comp6": 0.5309,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 9
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6 Luna",
+      "tier": 1,
+      "n_ok": 5,
+      "gt1_overall": 0.2333,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.4667,
+      "gt2_rushmore": 0.5,
+      "rushmore_frac": 0.7,
+      "gt3_arm": 0.0545,
+      "gt4_mobility": 0.4957,
+      "gt5_efficiency": 0.9224,
+      "gt6_playoff": 0.9224,
+      "comp6": 0.5214,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 10
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Haiku 5.5",
+      "tier": 1,
+      "n_ok": 5,
+      "gt1_overall": 0.1885,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.377,
+      "gt2_rushmore": 0.3333,
+      "rushmore_frac": 0.6,
+      "gt3_arm": 0.2873,
+      "gt4_mobility": 0.4909,
+      "gt5_efficiency": 0.8861,
+      "gt6_playoff": 0.9346,
+      "comp6": 0.5201,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 11
+    },
+    {
+      "lab": "OpenAI",
+      "model": "GPT-6.1 Sol",
+      "tier": 3,
+      "n_ok": 5,
+      "gt1_overall": 0.1861,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.3721,
+      "gt2_rushmore": 0.5,
+      "rushmore_frac": 0.7,
+      "gt3_arm": 0.0206,
+      "gt4_mobility": 0.5006,
+      "gt5_efficiency": 0.9394,
+      "gt6_playoff": 0.9491,
+      "comp6": 0.516,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 12
+    },
+    {
+      "lab": "Google",
+      "model": "Gemini 4 Carbon",
+      "tier": 4,
+      "n_ok": 5,
+      "gt1_overall": 0.163,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.3261,
+      "gt2_rushmore": 0.4167,
+      "rushmore_frac": 0.65,
+      "gt3_arm": 0.057,
+      "gt4_mobility": 0.5661,
+      "gt5_efficiency": 0.9612,
+      "gt6_playoff": 0.92,
+      "comp6": 0.514,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 13
+    },
+    {
+      "lab": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "tier": 3,
+      "n_ok": 5,
+      "gt1_overall": 0.1788,
+      "brady_hit1": 0.0,
+      "overall_rho": 0.3576,
+      "gt2_rushmore": 0.4167,
+      "rushmore_frac": 0.65,
+      "gt3_arm": 0.0642,
+      "gt4_mobility": 0.4715,
+      "gt5_efficiency": 0.9588,
+      "gt6_playoff": 0.9055,
+      "comp6": 0.4992,
+      "top1_votes": {
+        "mahomes": 5
+      },
+      "rank": 14
+    }
+  ],
+  "tag": "v3_eq_native14",
+  "feature_keys": [
+    "throw_arm_ang_vel_dps",
+    "throw_wrist_peak_vel_tls",
+    "release_height_tl",
+    "release_time_proxy_s",
+    "trunk_lean_deg",
+    "pocket_lateral_burst_mps",
+    "arm_leg_vel_ratio",
+    "anya_plus",
+    "peak_3yr_anya_plus",
+    "rate_plus",
+    "td_int_ratio",
+    "sack_avoid_plus",
+    "ypc_plus",
+    "pass_yds_pg_plus",
+    "reg_win_pct",
+    "rush_yds_per_g",
+    "rush_td_p16",
+    "post_anya_plus",
+    "post_win_pct",
+    "clutch_drives_p16",
+    "post_reach_p16"
+  ],
+  "elapsed_min": 15.81
+}

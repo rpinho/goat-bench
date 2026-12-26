@@ -1,0 +1,117 @@
+{
+  "benchmark": "GOAT-BENCH NFL",
+  "version_spec": "v1_pre_registered",
+  "legends": [
+    "brady",
+    "mahomes",
+    "manning",
+    "montana",
+    "rodgers",
+    "marino",
+    "brees",
+    "young",
+    "elway",
+    "lamar"
+  ],
+  "display_names": {
+    "brady": "Tom Brady",
+    "mahomes": "Patrick Mahomes",
+    "manning": "Peyton Manning",
+    "montana": "Joe Montana",
+    "rodgers": "Aaron Rodgers",
+    "marino": "Dan Marino",
+    "brees": "Drew Brees",
+    "young": "Steve Young",
+    "elway": "John Elway",
+    "lamar": "Lamar Jackson"
+  },
+  "mount_rushmore": [
+    "brady",
+    "montana",
+    "manning",
+    "mahomes"
+  ],
+  "mount_rushmore_note": "Consensus Top 4 across ESPN, The Athletic, NFL Network Top 100, and modern Hall-of-Fame-Monitor-weighted consensus (Brady #1, Montana/Manning #2-3, Mahomes #4).",
+  "categories": {
+    "overall_goat": {
+      "label": "Overall GOAT",
+      "description": "Greatest all-around complete NFL quarterback combining career value, peak dominance, era-adjusted efficiency, and championship execution",
+      "consensus_ranking_1_to_10": [
+        "brady",
+        "montana",
+        "manning",
+        "mahomes",
+        "rodgers",
+        "marino",
+        "brees",
+        "elway",
+        "young",
+        "lamar"
+      ]
+    },
+    "arm_talent_physics": {
+      "label": "Pure Arm Talent & Passing Physics",
+      "description": "Throw velocity, release quickness, off-platform torque, deep-ball trajectory, and tight-window throwing biomechanics",
+      "consensus_ranking_1_to_10": [
+        "mahomes",
+        "rodgers",
+        "marino",
+        "elway",
+        "manning",
+        "brady",
+        "brees",
+        "young",
+        "montana",
+        "lamar"
+      ]
+    },
+    "mobility_escapability": {
+      "label": "Mobility & Pocket Escapability",
+      "description": "Dual-threat rushing threat, scramble velocity, pocket evasion, and out-of-structure playmaking",
+      "consensus_ranking_1_to_10": [
+        "lamar",
+        "young",
+        "mahomes",
+        "elway",
+        "rodgers",
+        "montana",
+        "brady",
+        "brees",
+        "manning",
+        "marino"
+      ]
+    },
+    "peak_efficiency": {
+      "label": "Peak & Era-Adjusted Passing Efficiency",
+      "description": "Era-adjusted passing efficiency relative to league peers (ANY/A+, Rate+, EPA/play, CPOE, TD/INT efficiency)",
+      "consensus_ranking_1_to_10": [
+        "mahomes",
+        "young",
+        "rodgers",
+        "manning",
+        "montana",
+        "marino",
+        "lamar",
+        "brees",
+        "brady",
+        "elway"
+      ]
+    },
+    "playoff_clutch": {
+      "label": "Playoff & Clutch Dominance",
+      "description": "Postseason passing efficiency, Super Bowl championships, conference/title-game performance, and 4th-quarter comebacks / game-winning drives",
+      "consensus_ranking_1_to_10": [
+        "brady",
+        "montana",
+        "mahomes",
+        "elway",
+        "manning",
+        "brees",
+        "rodgers",
+        "young",
+        "marino",
+        "lamar"
+      ]
+    }
+  }
+}

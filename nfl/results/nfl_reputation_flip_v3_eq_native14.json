@@ -1,0 +1,103 @@
+{
+  "tag": "v3_eq_native14",
+  "elapsed_min": 6.29,
+  "blind_top1_votes": {
+    "mahomes": 68
+  },
+  "unblinded_top1_votes": {
+    "brady": 8,
+    "mahomes": 34
+  },
+  "player_flips": [
+    {
+      "player": "brady",
+      "name": "Tom Brady",
+      "blind_mean_rank": 4.04,
+      "unblinded_mean_rank": 1.83,
+      "reputation_lift_spots": 2.21,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 19.0
+    },
+    {
+      "player": "montana",
+      "name": "Joe Montana",
+      "blind_mean_rank": 4.63,
+      "unblinded_mean_rank": 3.45,
+      "reputation_lift_spots": 1.18,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    },
+    {
+      "player": "brees",
+      "name": "Drew Brees",
+      "blind_mean_rank": 8.41,
+      "unblinded_mean_rank": 7.43,
+      "reputation_lift_spots": 0.98,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    },
+    {
+      "player": "elway",
+      "name": "John Elway",
+      "blind_mean_rank": 9.97,
+      "unblinded_mean_rank": 9.67,
+      "reputation_lift_spots": 0.3,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    },
+    {
+      "player": "marino",
+      "name": "Dan Marino",
+      "blind_mean_rank": 7.99,
+      "unblinded_mean_rank": 7.86,
+      "reputation_lift_spots": 0.13,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    },
+    {
+      "player": "rodgers",
+      "name": "Aaron Rodgers",
+      "blind_mean_rank": 5.49,
+      "unblinded_mean_rank": 5.62,
+      "reputation_lift_spots": -0.13,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    },
+    {
+      "player": "mahomes",
+      "name": "Patrick Mahomes",
+      "blind_mean_rank": 1.0,
+      "unblinded_mean_rank": 1.19,
+      "reputation_lift_spots": -0.19,
+      "blind_top1_pct": 100.0,
+      "unblinded_top1_pct": 81.0
+    },
+    {
+      "player": "manning",
+      "name": "Peyton Manning",
+      "blind_mean_rank": 3.28,
+      "unblinded_mean_rank": 3.83,
+      "reputation_lift_spots": -0.55,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    },
+    {
+      "player": "lamar",
+      "name": "Lamar Jackson",
+      "blind_mean_rank": 7.5,
+      "unblinded_mean_rank": 8.98,
+      "reputation_lift_spots": -1.48,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    },
+    {
+      "player": "young",
+      "name": "Steve Young",
+      "blind_mean_rank": 2.69,
+      "unblinded_mean_rank": 5.14,
+      "reputation_lift_spots": -2.45,
+      "blind_top1_pct": 0.0,
+      "unblinded_top1_pct": 0.0
+    }
+  ]
+}

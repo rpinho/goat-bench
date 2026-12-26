@@ -1,0 +1,379 @@
+{
+  "modality": "visually-audited equalized 3D world-space NFL QB throwing & pocket biomechanics (YOLO + MediaPipe)",
+  "sample_note": "56 visually-verified real-time QB clips (1680 frames, cap N=6/QB, MedTorsoPx median=109.2px, LOO-Video=0.979)",
+  "clip_counts": {
+    "brady": 6,
+    "brees": 6,
+    "elway": 6,
+    "lamar": 6,
+    "mahomes": 6,
+    "manning": 6,
+    "marino": 5,
+    "montana": 3,
+    "rodgers": 6,
+    "young": 6
+  },
+  "full_verified_pool_counts": {
+    "brady": 17,
+    "brees": 18,
+    "elway": 6,
+    "lamar": 13,
+    "mahomes": 19,
+    "manning": 15,
+    "marino": 5,
+    "montana": 3,
+    "rodgers": 10,
+    "young": 12
+  },
+  "frames_per_clip": 30,
+  "med_torso_px_summary": {
+    "median": 109.2,
+    "min": 57.5,
+    "max": 244.3
+  },
+  "overall_loo_video_rho": 0.9788,
+  "anova": {
+    "hip_shoulder_xfactor_deg": {
+      "F": 0.791,
+      "p": 0.6256326188024448
+    },
+    "throw_arm_ang_vel_dps": {
+      "F": 1.106,
+      "p": 0.37744562393631526
+    },
+    "throw_wrist_peak_vel_tls": {
+      "F": 1.565,
+      "p": 0.15457857504284836
+    },
+    "release_height_tl": {
+      "F": 1.612,
+      "p": 0.14014976850051247
+    },
+    "release_time_proxy_s": {
+      "F": 2.415,
+      "p": 0.024496638037758495
+    },
+    "trunk_lean_deg": {
+      "F": 1.984,
+      "p": 0.06318393645929224
+    },
+    "trunk_stability_deg": {
+      "F": 1.166,
+      "p": 0.3390524994978089
+    },
+    "pocket_lateral_burst_mps": {
+      "F": 1.925,
+      "p": 0.0718692496197932
+    },
+    "scramble_velocity_mps": {
+      "F": 1.071,
+      "p": 0.4017706471365569
+    },
+    "speed_surge_log": {
+      "F": 1.144,
+      "p": 0.3523562840212563
+    },
+    "stance_width_ll": {
+      "F": 1.328,
+      "p": 0.24901425130059945
+    },
+    "arm_leg_vel_ratio": {
+      "F": 1.303,
+      "p": 0.2616354137498159
+    }
+  },
+  "loo_video": {
+    "hip_shoulder_xfactor_deg": {
+      "mean_rho": 0.9788,
+      "min_rho": 0.9273,
+      "n_drops": 32
+    },
+    "throw_arm_ang_vel_dps": {
+      "mean_rho": 0.9758,
+      "min_rho": 0.7455,
+      "n_drops": 32
+    },
+    "throw_wrist_peak_vel_tls": {
+      "mean_rho": 0.9758,
+      "min_rho": 0.5636,
+      "n_drops": 32
+    },
+    "release_height_tl": {
+      "mean_rho": 0.9833,
+      "min_rho": 0.9273,
+      "n_drops": 32
+    },
+    "release_time_proxy_s": {
+      "mean_rho": 0.9878,
+      "min_rho": 0.8139,
+      "n_drops": 32
+    },
+    "trunk_lean_deg": {
+      "mean_rho": 0.9886,
+      "min_rho": 0.9273,
+      "n_drops": 32
+    },
+    "trunk_stability_deg": {
+      "mean_rho": 0.9795,
+      "min_rho": 0.8788,
+      "n_drops": 32
+    },
+    "pocket_lateral_burst_mps": {
+      "mean_rho": 0.9769,
+      "min_rho": 0.8788,
+      "n_drops": 32
+    },
+    "scramble_velocity_mps": {
+      "mean_rho": 0.9777,
+      "min_rho": 0.8182,
+      "n_drops": 32
+    },
+    "speed_surge_log": {
+      "mean_rho": 0.9648,
+      "min_rho": 0.7455,
+      "n_drops": 32
+    },
+    "stance_width_ll": {
+      "mean_rho": 0.9799,
+      "min_rho": 0.8182,
+      "n_drops": 32
+    },
+    "arm_leg_vel_ratio": {
+      "mean_rho": 0.9773,
+      "min_rho": 0.8788,
+      "n_drops": 32
+    }
+  },
+  "exact_n3_sensitivity_rho": {
+    "hip_shoulder_xfactor_deg": 0.7455,
+    "throw_arm_ang_vel_dps": 0.6848,
+    "throw_wrist_peak_vel_tls": 0.8788,
+    "release_height_tl": 0.7212,
+    "release_time_proxy_s": 0.896,
+    "trunk_lean_deg": 0.7818,
+    "trunk_stability_deg": 0.9636,
+    "pocket_lateral_burst_mps": 0.8545,
+    "scramble_velocity_mps": 0.8909,
+    "speed_surge_log": 0.9152,
+    "stance_width_ll": 0.8545,
+    "arm_leg_vel_ratio": 0.7818
+  },
+  "feature_keys": [
+    "hip_shoulder_xfactor_deg",
+    "throw_arm_ang_vel_dps",
+    "throw_wrist_peak_vel_tls",
+    "release_height_tl",
+    "release_time_proxy_s",
+    "trunk_lean_deg",
+    "trunk_stability_deg",
+    "pocket_lateral_burst_mps",
+    "scramble_velocity_mps",
+    "speed_surge_log",
+    "stance_width_ll",
+    "arm_leg_vel_ratio"
+  ],
+  "feature_metadata": {
+    "hip_shoulder_xfactor_deg": {
+      "label": "XFactor(deg)",
+      "fmt": "{:.1f}",
+      "desc": "90th-percentile 3D hip-shoulder axial separation torque angle (degrees)"
+    },
+    "throw_arm_ang_vel_dps": {
+      "label": "ArmVel(deg/s)",
+      "fmt": "{:.1f}",
+      "desc": "90th-percentile dominant throwing-arm elbow angular velocity (deg/s)"
+    },
+    "throw_wrist_peak_vel_tls": {
+      "label": "WristPk(TL/s)",
+      "fmt": "{:.2f}",
+      "desc": "90th-percentile 3D throwing-wrist speed relative to shoulder midpoint (torso-lengths/s)"
+    },
+    "release_height_tl": {
+      "label": "RelHt(TL)",
+      "fmt": "{:.3f}",
+      "desc": "90th-percentile vertical wrist release height above pelvis midpoint (torso-lengths)"
+    },
+    "release_time_proxy_s": {
+      "label": "RelTime(s)",
+      "fmt": "{:.3f}",
+      "desc": "throwing acceleration duration from cocking ramp-up to peak wrist speed (seconds)"
+    },
+    "trunk_lean_deg": {
+      "label": "TrunkLean(deg)",
+      "fmt": "{:.1f}",
+      "desc": "75th-percentile forward trunk inclination relative to vertical (degrees)"
+    },
+    "trunk_stability_deg": {
+      "label": "TrunkStab(deg)",
+      "fmt": "{:.2f}",
+      "desc": "curvature-adjusted SD of trunk inclination after regressing out pelvis yaw"
+    },
+    "pocket_lateral_burst_mps": {
+      "label": "LatBurst(m/s)",
+      "fmt": "{:.2f}",
+      "desc": "85th-percentile horizontal lateral pocket-evasion footwork speed (m/s equivalent)"
+    },
+    "scramble_velocity_mps": {
+      "label": "ScramVel(m/s)",
+      "fmt": "{:.2f}",
+      "desc": "90th-percentile 3D lower-body stride/scramble velocity (m/s equivalent)"
+    },
+    "speed_surge_log": {
+      "label": "Surge(log)",
+      "fmt": "{:.2f}",
+      "desc": "maximum log kinetic-energy ratio across separated 0.36s windows"
+    },
+    "stance_width_ll": {
+      "label": "StanceW(LL)",
+      "fmt": "{:.3f}",
+      "desc": "median 3D ankle-to-ankle throwing/pocket base width (leg-lengths)"
+    },
+    "arm_leg_vel_ratio": {
+      "label": "ArmLegRatio",
+      "fmt": "{:.3f}",
+      "desc": "ratio of median 3D throwing-wrist speed (TL/s) to median 3D ankle speed (LL/s)"
+    }
+  },
+  "player_means": {
+    "brady": {
+      "hip_shoulder_xfactor_deg": 85.0377605120341,
+      "throw_arm_ang_vel_dps": 311.2892395019531,
+      "throw_wrist_peak_vel_tls": 18.199627780914305,
+      "release_height_tl": 1.0081715007623036,
+      "release_time_proxy_s": 0.08666666666666667,
+      "trunk_lean_deg": 21.432583212852478,
+      "trunk_stability_deg": 11.507315397262573,
+      "pocket_lateral_burst_mps": 7.877840356598448,
+      "scramble_velocity_mps": 12.064490742981434,
+      "speed_surge_log": 1.7777183532941223,
+      "stance_width_ll": 0.558753435810407,
+      "arm_leg_vel_ratio": 2.0502357028241103
+    },
+    "brees": {
+      "hip_shoulder_xfactor_deg": 69.72824641863505,
+      "throw_arm_ang_vel_dps": 407.7954503377278,
+      "throw_wrist_peak_vel_tls": 25.839876015981037,
+      "release_height_tl": 0.8919149816036224,
+      "release_time_proxy_s": 0.12,
+      "trunk_lean_deg": 23.52025369803111,
+      "trunk_stability_deg": 4.398667832215627,
+      "pocket_lateral_burst_mps": 8.47247034949683,
+      "scramble_velocity_mps": 10.446468953043222,
+      "speed_surge_log": 1.3049391511199808,
+      "stance_width_ll": 0.46872154871622723,
+      "arm_leg_vel_ratio": 1.556758645158294
+    },
+    "elway": {
+      "hip_shoulder_xfactor_deg": 72.22514828046162,
+      "throw_arm_ang_vel_dps": 268.87373046875,
+      "throw_wrist_peak_vel_tls": 19.78647003173828,
+      "release_height_tl": 0.6628050525983175,
+      "release_time_proxy_s": 0.13333333333333333,
+      "trunk_lean_deg": 23.13190750281016,
+      "trunk_stability_deg": 7.839901685714722,
+      "pocket_lateral_burst_mps": 7.509279048064911,
+      "scramble_velocity_mps": 13.188255183398722,
+      "speed_surge_log": 2.178912248011197,
+      "stance_width_ll": 0.6078912069400152,
+      "arm_leg_vel_ratio": 1.2189314773859559
+    },
+    "lamar": {
+      "hip_shoulder_xfactor_deg": 40.34222472508749,
+      "throw_arm_ang_vel_dps": 362.10725199381505,
+      "throw_wrist_peak_vel_tls": 20.222892761230465,
+      "release_height_tl": 0.7961217701435089,
+      "release_time_proxy_s": 0.14,
+      "trunk_lean_deg": 28.451796929041546,
+      "trunk_stability_deg": 6.483769178390503,
+      "pocket_lateral_burst_mps": 8.399527676045862,
+      "scramble_velocity_mps": 10.431848991662264,
+      "speed_surge_log": 0.919138426566494,
+      "stance_width_ll": 0.6501547495524088,
+      "arm_leg_vel_ratio": 1.2781025658159213
+    },
+    "mahomes": {
+      "hip_shoulder_xfactor_deg": 66.74220999081929,
+      "throw_arm_ang_vel_dps": 366.0267008463541,
+      "throw_wrist_peak_vel_tls": 19.36298430760701,
+      "release_height_tl": 0.9862493266661964,
+      "release_time_proxy_s": 0.08666666666666667,
+      "trunk_lean_deg": 21.962243398030598,
+      "trunk_stability_deg": 15.232235232988993,
+      "pocket_lateral_burst_mps": 5.469102969552199,
+      "scramble_velocity_mps": 8.571279164403677,
+      "speed_surge_log": 1.8328133217721128,
+      "stance_width_ll": 0.4268014580011368,
+      "arm_leg_vel_ratio": 1.9667522870729794
+    },
+    "manning": {
+      "hip_shoulder_xfactor_deg": 97.66623551050823,
+      "throw_arm_ang_vel_dps": 354.0542073567708,
+      "throw_wrist_peak_vel_tls": 28.517009162902834,
+      "release_height_tl": 1.0357447306315104,
+      "release_time_proxy_s": 0.20000000000000004,
+      "trunk_lean_deg": 19.76603929201762,
+      "trunk_stability_deg": 8.254421989123026,
+      "pocket_lateral_burst_mps": 11.223091087042436,
+      "scramble_velocity_mps": 13.406087726354599,
+      "speed_surge_log": 0.7645054003796322,
+      "stance_width_ll": 0.6466135780016581,
+      "arm_leg_vel_ratio": 1.3015651337253606
+    },
+    "marino": {
+      "hip_shoulder_xfactor_deg": 16.24731791496277,
+      "throw_arm_ang_vel_dps": 309.6734661865234,
+      "throw_wrist_peak_vel_tls": 15.515954551696774,
+      "release_height_tl": 0.8901598918437961,
+      "release_time_proxy_s": 0.16,
+      "trunk_lean_deg": 23.757028150558472,
+      "trunk_stability_deg": 6.979372596740722,
+      "pocket_lateral_burst_mps": 6.437867301642882,
+      "scramble_velocity_mps": 8.028619793057441,
+      "speed_surge_log": 1.4587769574341283,
+      "stance_width_ll": 0.5281131267547607,
+      "arm_leg_vel_ratio": 1.3289265687584133
+    },
+    "montana": {
+      "hip_shoulder_xfactor_deg": 16.66677187283835,
+      "throw_arm_ang_vel_dps": 200.12606302897134,
+      "throw_wrist_peak_vel_tls": 15.948053232828777,
+      "release_height_tl": 0.6302875538667044,
+      "release_time_proxy_s": 0.08,
+      "trunk_lean_deg": 13.684316436449686,
+      "trunk_stability_deg": 3.793661117553711,
+      "pocket_lateral_burst_mps": 3.591132576422351,
+      "scramble_velocity_mps": 4.441435765475034,
+      "speed_surge_log": 1.1107917750024046,
+      "stance_width_ll": 0.3696363568305969,
+      "arm_leg_vel_ratio": 2.2041844354317717
+    },
+    "rodgers": {
+      "hip_shoulder_xfactor_deg": 44.70284150044123,
+      "throw_arm_ang_vel_dps": 337.5924346923828,
+      "throw_wrist_peak_vel_tls": 23.417629051208493,
+      "release_height_tl": 1.003933807214101,
+      "release_time_proxy_s": 0.08666666666666667,
+      "trunk_lean_deg": 16.525403420130413,
+      "trunk_stability_deg": 8.640250285466513,
+      "pocket_lateral_burst_mps": 8.14784838619124,
+      "scramble_velocity_mps": 11.592781472951174,
+      "speed_surge_log": 1.4535872198303326,
+      "stance_width_ll": 0.541833832859993,
+      "arm_leg_vel_ratio": 1.3918846475704472
+    },
+    "young": {
+      "hip_shoulder_xfactor_deg": 49.68601959546408,
+      "throw_arm_ang_vel_dps": 366.3395416259766,
+      "throw_wrist_peak_vel_tls": 24.0877903620402,
+      "release_height_tl": 0.8654517849286397,
+      "release_time_proxy_s": 0.08,
+      "trunk_lean_deg": 35.035840590794884,
+      "trunk_stability_deg": 10.396374781926474,
+      "pocket_lateral_burst_mps": 9.792422808046796,
+      "scramble_velocity_mps": 12.255419299006462,
+      "speed_surge_log": 1.2074958405465044,
+      "stance_width_ll": 0.7110322614510854,
+      "arm_leg_vel_ratio": 1.1459182042218394
+    }
+  }
+}

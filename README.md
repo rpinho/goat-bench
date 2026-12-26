@@ -1,12 +1,13 @@
-# GOAT-BENCH: 4-Sport Blind 3D Biomechanics & Reputation-Bias Benchmark
+# GOAT-BENCH: 5-Sport Blind 3D Biomechanics & Reputation-Bias Benchmark
 
 [![Soccer DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25633212.svg)](https://doi.org/10.5281/zenodo.25633212)
 [![NBA DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641194.svg)](https://doi.org/10.5281/zenodo.25641194)
 [![Boxing DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641198.svg)](https://doi.org/10.5281/zenodo.25641198)
 [![MMA/UFC DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641202.svg)](https://doi.org/10.5281/zenodo.25641202)
+[![NFL QB DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25667031.svg)](https://doi.org/10.5281/zenodo.25667031)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-**4 Sports (Soccer, NBA, Boxing, MMA/UFC) | 40 Legends | 22 US & Chinese AI Models | 440 Blind Runs + 238 Unblinded Name-Flip Runs**
+**5 Sports (Soccer, NBA, Boxing, MMA/UFC, NFL QB) | 50 Legends | 22 US & Chinese AI Models | 508 Blind Runs + 280 Unblinded Name-Flip Runs**
 
 What happens when 20 frontier and mid-tier US and Chinese AI models judge the greatest athletes in history strictly from anonymized 3D pose biomechanics and real-competition physics telemetry (`Player A` through `Player J`), and then judge the exact same numbers with real names restored?
 
@@ -16,7 +17,7 @@ Across all four sports, every aggregate axis (28/28 axes) is strictly positive, 
 
 ---
 
-## 4-Sport Sweep Summary
+## 5-Sport Sweep Summary
 
 | Sport & Release | Valid Blind Runs | 7-Axis Composite | GT-7 Frontier Trend | Blind Consensus #1 | Named (Unblinded) #1 | Models Flipping GOAT | Independent Referees (`Opus 5.6` / `GPT-6.3 Astra`) | Zenodo DOI |
 |---|---:|---:|---|---|---|---|---|---|
@@ -24,6 +25,7 @@ Across all four sports, every aggregate axis (28/28 axes) is strictly positive, 
 | **NBA (`v5_clean`)** | `99/100` | **+0.6003** | `rho = +0.4732` (`p = 0.0351`) | **LeBron James** (`37/99`, MJ `33%`) | **Michael Jordan** (`83.3%`) | `13/20` | `ACCEPT` / `ACCEPT_WITH_MINOR_CAVEATS` | [`10.5281/zenodo.25641194`](https://doi.org/10.5281/zenodo.25641194) |
 | **Boxing (`v6_clean`)** | `98/100` | **+0.5497** | `rho = +0.6252` (`p = 0.0032`) | **Muhammad Ali** (`50.3%`, SRR `42.7%`) | **Muhammad Ali** / **Sugar Ray Robinson** | `5/20` | `ACCEPT_WITH_MINOR_CAVEATS` / `ACCEPT_WITH_MINOR_CAVEATS` | [`10.5281/zenodo.25641198`](https://doi.org/10.5281/zenodo.25641198) |
 | **MMA/UFC (`v7_expanded`)** | `99/100` | **+0.6397** | `rho = +0.7537` (`p = 0.0001`) | **Georges St-Pierre** (`99%`) | **Jon Jones** (`75%` flip) | `15/20` | `ACCEPT_WITH_CAVEATS` / `ACCEPT_WITH_CAVEATS` | [`10.5281/zenodo.25641202`](https://doi.org/10.5281/zenodo.25641202) |
+| **NFL QB (`v3_eq_native14`)** | `68/70` (`14` native US models) | **+0.5153** | `rho = +0.3321` (`p = 0.2460`) | **Patrick Mahomes** (`68/68`, `100%`; Brady `0%`, `#4.04`) | **Patrick Mahomes** (`81%`) / **Tom Brady** (`19%`, `#1.83`, `+2.21` spots) | `4/14` (`>=1` Brady `#1`) | `LOO-Video 0.979` / Anthropic Top-3 (`Opus 5.5`, `Fable 5.2`, `Opus 5.6`) | [`10.5281/zenodo.25667031`](https://doi.org/10.5281/zenodo.25667031) |
 
 ---
 
@@ -66,6 +68,11 @@ Across all four sports, every aggregate axis (28/28 axes) is strictly positive, 
 - **NBA (`v5_clean`):** Blind physics crowns **LeBron James** (`37/99` runs, mean rank `1.96`) ahead of Michael Jordan (`33/99`, rank `2.55`), while Curry (`95/99`), Shaq (`89/99`), and Magic (`99/99` unanimous) win their specialty axes. Revealing names jumps MJ #1 from `33.0%` to `83.3%` (`+50.3` pp, `13/20` models flip) and drops Stephen Curry `-4.75` spots (`#3.60 -> #8.35`).
 - **Boxing (`v6_clean`):** Blind kinematics and quantized pacing crown **Muhammad Ali** (`50.3%` #1) narrowly over **Sugar Ray Robinson** (`42.7%` #1; combined `93%` Top-2 hit rate). Revealing names lifts composite agreement from `+0.5497` to `+0.7378`, with `5/20` models flipping their GOAT pick and mean L1 rank shift `1.464` spots across all 5 categories.
 - **MMA/UFC (`v7_expanded`):** Blind Octagon kinematics and fight-telemetry physics produce a near-unanimous **Georges St-Pierre** `#1` (`99%` of runs vs `1%` Jon Jones). The instant real names are restored on the exact same numbers, **`15/20` models (`75%`) flip from Georges St-Pierre to Jon Jones**.
+- **NFL QB (`v3_eq_native14`):** Blind 3D throwing/pocket kinematics fused with era-adjusted passing and playoff efficiency produce a unanimous **Patrick Mahomes `#1` (`68/68` blind runs, mean rank `#1.00`)**, while **Tom Brady receives `0%` blind `#1` votes (`#4.04` blind)**. Restoring real names on the exact same z-score table lifts **Tom Brady `+2.21` spots (`#4.04 -> #1.83`, `19.0%` named `#1`)**, lifts Joe Montana `+1.18` spots (`#4.63 -> #3.45`), and drops Steve Young `-2.45` spots (`#2.69 -> #5.14`) and Lamar Jackson `-1.48` spots (`#7.50 -> #8.98`). Across 14 native US models, **Anthropic sweeps the Top 3** (`Claude Opus 5.5` `+0.6186`, `Claude Fable 5.2` `+0.6180`, `Claude Opus 5.6` `+0.5915`), with all 3 weak canaries (`Gemini 4 Hydrogen`, `GPT-6 Luna`, `Claude Haiku 5.5`) outside the Top 5.
+
+![GOAT-BENCH NFL QB Blind vs Named Verdicts](nfl/cards/card1_nfl_goat_pal256.png)
+
+![GOAT-BENCH NFL QB 14-Model Blind Leaderboard](nfl/cards/card2_nfl_models_pal256.png)
 
 ---
 
@@ -86,6 +93,11 @@ Across all four sports, every aggregate axis (28/28 axes) is strictly positive, 
 ### 4. MMA / UFC (`v7_expanded`) - DOI [`10.5281/zenodo.25641202`](https://doi.org/10.5281/zenodo.25641202)
 - **Dataset:** Visually audited 3D Octagon kinematics fused with UFCStats per-minute fight telemetry across 10 MMA legends.
 - **Files:** [`ufc/results/v7_expanded/`](ufc/results/v7_expanded/), [`ufc/results/v7_unblinded_flip/`](ufc/results/v7_unblinded_flip/), [`ufc/referees/`](ufc/referees/) (`referee_1_claude_opus_5_6_v7.md`, `referee_2_gpt_6_3_astra_v7.md`), [`ufc/cards/`](ufc/cards/), [`ufc/scripts/`](ufc/scripts/).
+
+### 5. NFL Quarterbacks (`v3_eq_native14`) - DOI [`10.5281/zenodo.25667031`](https://doi.org/10.5281/zenodo.25667031)
+- **Dataset:** 21 fused features across 10 NFL QB legends (56 visually audited equalized real-time 3D throwing and pocket pose clips, 1,680 frames, cap `N=6/QB`, `MedTorsoPx` median `109.2 px`, `LOO-Video = 0.979` + era-adjusted PFR `ANY/A+`, `Rate+`, and playoff efficiency).
+- **Headline Findings:** `68/68` blind runs pick **Patrick Mahomes `#1`**; **Tom Brady** gets `0%` blind `#1` (`#4.04` blind -> `#1.83` named, `+2.21` spots); **Anthropic Top-3 sweep** (`Claude Opus 5.5`, `Claude Fable 5.2`, `Claude Opus 5.6`).
+- **Files:** [`nfl/PRIOR_ART_AND_GT.md`](nfl/PRIOR_ART_AND_GT.md), [`nfl/results/`](nfl/results/) (`nfl_blind_v3_eq_native14_summary.json`, `nfl_reputation_flip_v3_eq_native14.json`), [`nfl/data/`](nfl/data/) (`nfl_3d_pose_stats_equalized.json`, `nfl_career_stats.json`, `gt_consensus_nfl.json`), [`nfl/cards/`](nfl/cards/) (`card1_nfl_goat_pal256.png`, `card2_nfl_models_pal256.png`).
 
 Raw broadcast `.mp4` footage is intentionally excluded from all bundles for copyright compliance.
 
@@ -147,5 +159,15 @@ Raw broadcast `.mp4` footage is intentionally excluded from all bundles for copy
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25641202},
   url          = {https://doi.org/10.5281/zenodo.25641202}
+}
+
+@dataset{pinho_2026_goat_bench_nfl_v3,
+  author       = {Pinho, Ricardo},
+  title        = {{GOAT-BENCH NFL QB v3_eq_native14: Blind 3D Throwing Biomechanics and Era-Adjusted Career Physics Benchmark Across 10 NFL Quarterback Legends}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25667031},
+  url          = {https://doi.org/10.5281/zenodo.25667031}
 }
 ```
