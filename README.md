@@ -7,6 +7,8 @@
 [![NFL QB DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25667031.svg)](https://doi.org/10.5281/zenodo.25667031)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
+![GOAT-BENCH 5-Sport Banner](assets/social_preview.png)
+
 **5 Sports (Soccer, NBA, Boxing, MMA/UFC, NFL QB) | 50 Legends | 22 US & Chinese AI Models | 508 Blind Runs + 280 Unblinded Name-Flip Runs**
 
 What happens when 20 frontier and mid-tier US and Chinese AI models judge the greatest athletes in history strictly from anonymized 3D pose biomechanics and real-competition physics telemetry (`Player A` through `Player J`), and then judge the exact same numbers with real names restored?
