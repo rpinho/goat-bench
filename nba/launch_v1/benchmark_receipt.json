@@ -1,0 +1,37 @@
+{
+  "topic": "NBA GOAT-BENCH blind vs named AI sports benchmark",
+  "posts": [
+    {
+      "handle": "@rpinho_sci",
+      "url": "https://twitter.com/rpinho_sci/status/2136910396200223198",
+      "text": "NFL QB GOAT-BENCH: 68 out of 68 blind AI runs crowned Patrick Mahomes the greatest quarterback of all time.\n\nTom Brady got zero blind first-place votes and finished 4th. The second we put the names back on, Brady jumped two full spots.\n\nWe erased every name off 10 NFL legends across 3D throwing motion and career stats.",
+      "likes": 1,
+      "slop_score": 1.0
+    },
+    {
+      "handle": "@rpinho_sci",
+      "url": "https://twitter.com/rpinho_sci/status/2136847814449664241",
+      "text": "I put 21 AI models from 4 countries inside the exact same simulated human body across 8 Olympic sports.\n\nEveryone tests AI on math olympiads. Nobody ever gave them a body.\n\n1st: Gemini 4 Neon (3 golds, won by 64 points)\n2nd: GPT-6.3 Astra (2 golds)\n3rd: Claude Opus 5.6\n5th: China's Kimi won High Jump gold and beat Grok.\n\nFrance won Weightlifting silver. Canada finished dead last with zero medals.",
+      "likes": 6,
+      "slop_score": 1.0
+    }
+  ],
+  "benchmarks": [
+    {
+      "handle": "@rpinho_sci",
+      "url": "https://twitter.com/rpinho_sci/status/2136910396200223198",
+      "text": "NFL QB GOAT-BENCH: 68 out of 68 blind AI runs crowned Patrick Mahomes the greatest quarterback of all time.\n\nTom Brady got zero blind first-place votes and finished 4th. The second we put the names back on, Brady jumped two full spots.\n\nWe erased every name off 10 NFL legends across 3D throwing motion and career stats.",
+      "likes": 1,
+      "slop_score": 1.0
+    },
+    {
+      "handle": "@rpinho_sci",
+      "url": "https://twitter.com/rpinho_sci/status/2136847814449664241",
+      "text": "I put 21 AI models from 4 countries inside the exact same simulated human body across 8 Olympic sports.\n\nEveryone tests AI on math olympiads. Nobody ever gave them a body.\n\n1st: Gemini 4 Neon (3 golds, won by 64 points)\n2nd: GPT-6.3 Astra (2 golds)\n3rd: Claude Opus 5.6\n5th: China's Kimi won High Jump gold and beat Grok.\n\nFrance won Weightlifting silver. Canada finished dead last with zero medals.",
+      "likes": 6,
+      "slop_score": 1.0
+    }
+  ],
+  "slop_score": 1.2,
+  "draft_slop_score": 1.2
+}

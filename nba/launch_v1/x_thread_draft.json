@@ -1,0 +1,25 @@
+{
+  "benchmark": "GOAT-BENCH NBA (v5_clean)",
+  "zenodo_doi": "10.5281/zenodo.25641194",
+  "repo_url": "https://github.com/rpinho/goat-bench/tree/main/nba",
+  "media": [
+    "nba/cards/card1_nba_goat_pal256.png"
+  ],
+  "posts": [
+    {
+      "post_number": 1,
+      "media": "card1_nba_goat_pal256.png",
+      "text": "When we erased names and jerseys from 10 NBA legends, 20 AI models ranked LeBron James #1 blind (37/99 runs) and Michael Jordan #1 just 33% of the time.\n\nWe restored the real names on the exact same numbers. 13 of 20 models flipped their GOAT, and MJ jumped to 83% #1."
+    },
+    {
+      "post_number": 2,
+      "media": null,
+      "text": "The biggest name-bias swings on the exact same 54-feature table (60 verified 3D pose clips across 30 videos + 322 career seasons):\n\n- Stephen Curry: Blind #3.60 -> Named #8.35 (-4.75 spots)\n- Shaquille O'Neal: #5.20 -> #7.48 (-2.28)\n- Kareem Abdul-Jabbar: #5.53 -> #3.23 (+2.30)\n- Larry Bird: #8.06 -> #6.07 (+2.00)\n- Michael Jordan: #2.55 -> #1.17 (+1.38)"
+    },
+    {
+      "post_number": 3,
+      "media": null,
+      "text": "Every blind sub-category worked cleanly on raw numbers alone: Magic Johnson went 99/99 unanimous #1 in playmaking, Curry 95/99 in shooting gravity, and Shaq 89/99 in paint power.\n\nIndependent two-model blind referee check (Opus 5.6 + GPT-6.3 Astra), full data, and code:\nhttps://github.com/rpinho/goat-bench/tree/main/nba\nDOI: https://doi.org/10.5281/zenodo.25641194"
+    }
+  ]
+}
