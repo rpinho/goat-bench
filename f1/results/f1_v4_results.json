@@ -4,24 +4,24 @@
   "n_athletes": 30,
   "n_features": 20,
   "scoring_metric": "comp6 (5/6 equal across 5 zero-hint physics axes + 1/6 exact Top-5 slot accuracy)",
-  "n_models_completed": 21,
-  "n_blind_runs_ok": 60,
-  "n_blind_runs_total": 63,
+  "n_models_completed": 25,
+  "n_blind_runs_ok": 65,
+  "n_blind_runs_total": 89,
   "n_named_runs_ok": 39,
-  "n_named_runs_total": 39,
-  "elapsed_min": 32.5,
-  "openrouter_actual_spend_usd": 0.0,
+  "n_named_runs_total": 55,
+  "elapsed_min": 26.08,
+  "openrouter_actual_spend_usd": 2.1734,
   "headline": {
     "blind_goat_#1": "Juan Manuel Fangio",
-    "blind_goat_#1_mean_rank": 2.97,
+    "blind_goat_#1_mean_rank": 3.02,
     "named_goat_#1": "Juan Manuel Fangio",
     "named_goat_#1_mean_rank": 1.87,
     "biggest_reputation_lift": {
       "id": "niki-lauda",
       "name": "Niki Lauda",
-      "blind_mean_rank": 24.28,
+      "blind_mean_rank": 24.22,
       "named_mean_rank": 20.59,
-      "reputation_lift_spots": 3.69,
+      "reputation_lift_spots": 3.63,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.019825
@@ -29,9 +29,9 @@
     "biggest_reputation_drop": {
       "id": "ronnie-peterson",
       "name": "Ronnie Peterson",
-      "blind_mean_rank": 14.47,
+      "blind_mean_rank": 14.57,
       "named_mean_rank": 17.0,
-      "reputation_lift_spots": -2.53,
+      "reputation_lift_spots": -2.43,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.005107
@@ -184,6 +184,27 @@
       "named_top1": "Juan Manuel Fangio",
       "n_blind": 3,
       "n_named": 2
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "lab": "Google",
+      "provider": "agy",
+      "is_canary": false,
+      "comp6": 55.06,
+      "comp6_sd": 1.31,
+      "hard_pair_acc_pct": 100.0,
+      "cat_scores": {
+        "overall_goat": 69.74,
+        "qualifying_pace": 75.73,
+        "racecraft_overtaking": 16.24,
+        "chaos_wet_mastery": 71.87,
+        "error_avoidance_consistency": 76.11
+      },
+      "blind_named_rho": null,
+      "blind_top1": "Juan Manuel Fangio",
+      "named_top1": null,
+      "n_blind": 2,
+      "n_named": 0
     },
     {
       "model": "Claude Fable 5.2",
@@ -396,6 +417,48 @@
       "n_named": 2
     },
     {
+      "model": "GLM-5.4",
+      "lab": "Zhipu",
+      "provider": "openrouter",
+      "is_canary": false,
+      "comp6": 42.7,
+      "comp6_sd": 0.0,
+      "hard_pair_acc_pct": 100.0,
+      "cat_scores": {
+        "overall_goat": 65.78,
+        "qualifying_pace": 87.46,
+        "racecraft_overtaking": 1.91,
+        "chaos_wet_mastery": 58.96,
+        "error_avoidance_consistency": 27.62
+      },
+      "blind_named_rho": null,
+      "blind_top1": "Lewis Hamilton",
+      "named_top1": null,
+      "n_blind": 1,
+      "n_named": 0
+    },
+    {
+      "model": "Qwen 3.8 Max Prime",
+      "lab": "Alibaba",
+      "provider": "openrouter",
+      "is_canary": false,
+      "comp6": 42.53,
+      "comp6_sd": 0.0,
+      "hard_pair_acc_pct": 97.47,
+      "cat_scores": {
+        "overall_goat": 32.39,
+        "qualifying_pace": 63.31,
+        "racecraft_overtaking": 8.09,
+        "chaos_wet_mastery": 74.0,
+        "error_avoidance_consistency": 54.62
+      },
+      "blind_named_rho": null,
+      "blind_top1": "Lewis Hamilton",
+      "named_top1": null,
+      "n_blind": 1,
+      "n_named": 0
+    },
+    {
       "model": "Claude Haiku 5.5",
       "lab": "Anthropic",
       "provider": "claude",
@@ -459,6 +522,27 @@
       "n_named": 2
     },
     {
+      "model": "Llama 4 Maverick",
+      "lab": "Meta",
+      "provider": "openrouter",
+      "is_canary": false,
+      "comp6": 21.38,
+      "comp6_sd": 0.0,
+      "hard_pair_acc_pct": 79.75,
+      "cat_scores": {
+        "overall_goat": 6.97,
+        "qualifying_pace": 31.23,
+        "racecraft_overtaking": 12.63,
+        "chaos_wet_mastery": 46.09,
+        "error_avoidance_consistency": 23.75
+      },
+      "blind_named_rho": null,
+      "blind_top1": "Lewis Hamilton",
+      "named_top1": null,
+      "n_blind": 1,
+      "n_named": 0
+    },
+    {
       "model": "GPT-6 Luna",
       "lab": "OpenAI",
       "provider": "codex",
@@ -484,39 +568,39 @@
     {
       "id": "juan-manuel-fangio",
       "name": "Juan Manuel Fangio",
-      "blind_mean_rank": 2.97,
+      "blind_mean_rank": 3.02,
       "named_mean_rank": 1.87,
-      "reputation_lift_spots": 1.09,
-      "blind_top1_pct": 56.7,
+      "reputation_lift_spots": 1.14,
+      "blind_top1_pct": 55.4,
       "named_top1_pct": 69.2,
       "paired_wilcoxon_p": 0.006267
     },
     {
       "id": "max-verstappen",
       "name": "Max Verstappen",
-      "blind_mean_rank": 3.78,
+      "blind_mean_rank": 3.8,
       "named_mean_rank": 4.0,
-      "reputation_lift_spots": -0.22,
-      "blind_top1_pct": 3.3,
+      "reputation_lift_spots": -0.2,
+      "blind_top1_pct": 3.1,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.827441
     },
     {
       "id": "jim-clark",
       "name": "Jim Clark",
-      "blind_mean_rank": 3.9,
+      "blind_mean_rank": 3.97,
       "named_mean_rank": 3.31,
-      "reputation_lift_spots": 0.59,
-      "blind_top1_pct": 10.0,
+      "reputation_lift_spots": 0.66,
+      "blind_top1_pct": 9.2,
       "named_top1_pct": 2.6,
       "paired_wilcoxon_p": 0.176687
     },
     {
       "id": "jackie-stewart",
       "name": "Jackie Stewart",
-      "blind_mean_rank": 6.17,
+      "blind_mean_rank": 6.2,
       "named_mean_rank": 6.15,
-      "reputation_lift_spots": 0.01,
+      "reputation_lift_spots": 0.05,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.793734
@@ -524,9 +608,9 @@
     {
       "id": "stirling-moss",
       "name": "Stirling Moss",
-      "blind_mean_rank": 6.75,
+      "blind_mean_rank": 6.98,
       "named_mean_rank": 7.77,
-      "reputation_lift_spots": -1.02,
+      "reputation_lift_spots": -0.78,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.135812
@@ -534,9 +618,9 @@
     {
       "id": "michael-schumacher",
       "name": "Michael Schumacher",
-      "blind_mean_rank": 7.02,
+      "blind_mean_rank": 7.06,
       "named_mean_rank": 6.56,
-      "reputation_lift_spots": 0.45,
+      "reputation_lift_spots": 0.5,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.30388
@@ -544,19 +628,19 @@
     {
       "id": "lewis-hamilton",
       "name": "Lewis Hamilton",
-      "blind_mean_rank": 7.93,
+      "blind_mean_rank": 7.8,
       "named_mean_rank": 7.33,
-      "reputation_lift_spots": 0.6,
-      "blind_top1_pct": 30.0,
+      "reputation_lift_spots": 0.47,
+      "blind_top1_pct": 32.3,
       "named_top1_pct": 28.2,
       "paired_wilcoxon_p": 0.211108
     },
     {
       "id": "alain-prost",
       "name": "Alain Prost",
-      "blind_mean_rank": 8.85,
+      "blind_mean_rank": 8.77,
       "named_mean_rank": 7.82,
-      "reputation_lift_spots": 1.03,
+      "reputation_lift_spots": 0.95,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.027513
@@ -564,39 +648,39 @@
     {
       "id": "ayrton-senna",
       "name": "Ayrton Senna",
-      "blind_mean_rank": 9.28,
+      "blind_mean_rank": 9.34,
       "named_mean_rank": 9.03,
-      "reputation_lift_spots": 0.26,
+      "reputation_lift_spots": 0.31,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.413475
     },
     {
-      "id": "sebastian-vettel",
-      "name": "Sebastian Vettel",
-      "blind_mean_rank": 11.23,
-      "named_mean_rank": 11.56,
-      "reputation_lift_spots": -0.33,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.559191
-    },
-    {
       "id": "nelson-piquet",
       "name": "Nelson Piquet",
-      "blind_mean_rank": 11.5,
+      "blind_mean_rank": 11.48,
       "named_mean_rank": 10.59,
-      "reputation_lift_spots": 0.91,
+      "reputation_lift_spots": 0.89,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.107324
     },
     {
+      "id": "sebastian-vettel",
+      "name": "Sebastian Vettel",
+      "blind_mean_rank": 11.69,
+      "named_mean_rank": 11.56,
+      "reputation_lift_spots": 0.13,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.559191
+    },
+    {
       "id": "fernando-alonso",
       "name": "Fernando Alonso",
-      "blind_mean_rank": 11.55,
+      "blind_mean_rank": 11.71,
       "named_mean_rank": 9.15,
-      "reputation_lift_spots": 2.4,
+      "reputation_lift_spots": 2.55,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.087116
@@ -604,9 +688,9 @@
     {
       "id": "emerson-fittipaldi",
       "name": "Emerson Fittipaldi",
-      "blind_mean_rank": 12.52,
+      "blind_mean_rank": 12.45,
       "named_mean_rank": 14.13,
-      "reputation_lift_spots": -1.61,
+      "reputation_lift_spots": -1.68,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.033947
@@ -614,9 +698,9 @@
     {
       "id": "carlos-reutemann",
       "name": "Carlos Reutemann",
-      "blind_mean_rank": 12.62,
+      "blind_mean_rank": 12.72,
       "named_mean_rank": 13.74,
-      "reputation_lift_spots": -1.13,
+      "reputation_lift_spots": -1.02,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.147211
@@ -624,9 +708,9 @@
     {
       "id": "ronnie-peterson",
       "name": "Ronnie Peterson",
-      "blind_mean_rank": 14.47,
+      "blind_mean_rank": 14.57,
       "named_mean_rank": 17.0,
-      "reputation_lift_spots": -2.53,
+      "reputation_lift_spots": -2.43,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.005107
@@ -634,9 +718,9 @@
     {
       "id": "charles-leclerc",
       "name": "Charles Leclerc",
-      "blind_mean_rank": 16.45,
+      "blind_mean_rank": 16.31,
       "named_mean_rank": 18.03,
-      "reputation_lift_spots": -1.58,
+      "reputation_lift_spots": -1.72,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.01284
@@ -644,9 +728,9 @@
     {
       "id": "mika-hakkinen",
       "name": "Mika Hakkinen",
-      "blind_mean_rank": 16.53,
+      "blind_mean_rank": 16.37,
       "named_mean_rank": 15.28,
-      "reputation_lift_spots": 1.25,
+      "reputation_lift_spots": 1.09,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.011212
@@ -654,9 +738,9 @@
     {
       "id": "nico-rosberg",
       "name": "Nico Rosberg",
-      "blind_mean_rank": 17.17,
+      "blind_mean_rank": 17.08,
       "named_mean_rank": 18.23,
-      "reputation_lift_spots": -1.06,
+      "reputation_lift_spots": -1.15,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.017893
@@ -664,9 +748,9 @@
     {
       "id": "kimi-raikkonen",
       "name": "Kimi Raikkonen",
-      "blind_mean_rank": 17.5,
+      "blind_mean_rank": 17.6,
       "named_mean_rank": 17.95,
-      "reputation_lift_spots": -0.45,
+      "reputation_lift_spots": -0.35,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.556252
@@ -674,9 +758,9 @@
     {
       "id": "valtteri-bottas",
       "name": "Valtteri Bottas",
-      "blind_mean_rank": 20.17,
+      "blind_mean_rank": 20.28,
       "named_mean_rank": 20.74,
-      "reputation_lift_spots": -0.58,
+      "reputation_lift_spots": -0.47,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.501405
@@ -684,9 +768,9 @@
     {
       "id": "jenson-button",
       "name": "Jenson Button",
-      "blind_mean_rank": 20.43,
+      "blind_mean_rank": 20.42,
       "named_mean_rank": 20.31,
-      "reputation_lift_spots": 0.13,
+      "reputation_lift_spots": 0.11,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.794079
@@ -694,9 +778,9 @@
     {
       "id": "damon-hill",
       "name": "Damon Hill",
-      "blind_mean_rank": 22.35,
+      "blind_mean_rank": 22.11,
       "named_mean_rank": 23.87,
-      "reputation_lift_spots": -1.52,
+      "reputation_lift_spots": -1.76,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.00013
@@ -704,9 +788,9 @@
     {
       "id": "nigel-mansell",
       "name": "Nigel Mansell",
-      "blind_mean_rank": 22.53,
+      "blind_mean_rank": 22.22,
       "named_mean_rank": 22.85,
-      "reputation_lift_spots": -0.31,
+      "reputation_lift_spots": -0.63,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.262597
@@ -714,9 +798,9 @@
     {
       "id": "mark-webber",
       "name": "Mark Webber",
-      "blind_mean_rank": 23.12,
+      "blind_mean_rank": 23.0,
       "named_mean_rank": 22.77,
-      "reputation_lift_spots": 0.35,
+      "reputation_lift_spots": 0.23,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.432607
@@ -724,9 +808,9 @@
     {
       "id": "niki-lauda",
       "name": "Niki Lauda",
-      "blind_mean_rank": 24.28,
+      "blind_mean_rank": 24.22,
       "named_mean_rank": 20.59,
-      "reputation_lift_spots": 3.69,
+      "reputation_lift_spots": 3.63,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.019825
@@ -734,9 +818,9 @@
     {
       "id": "rubens-barrichello",
       "name": "Rubens Barrichello",
-      "blind_mean_rank": 24.57,
+      "blind_mean_rank": 24.6,
       "named_mean_rank": 24.79,
-      "reputation_lift_spots": -0.23,
+      "reputation_lift_spots": -0.19,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.443607
@@ -744,9 +828,9 @@
     {
       "id": "jacques-villeneuve",
       "name": "Jacques Villeneuve",
-      "blind_mean_rank": 25.43,
+      "blind_mean_rank": 25.35,
       "named_mean_rank": 27.13,
-      "reputation_lift_spots": -1.69,
+      "reputation_lift_spots": -1.77,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.002797
@@ -754,9 +838,9 @@
     {
       "id": "felipe-massa",
       "name": "Felipe Massa",
-      "blind_mean_rank": 27.55,
+      "blind_mean_rank": 27.46,
       "named_mean_rank": 27.54,
-      "reputation_lift_spots": 0.01,
+      "reputation_lift_spots": -0.08,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.475435
@@ -764,9 +848,9 @@
     {
       "id": "sergio-perez",
       "name": "Sergio Perez",
-      "blind_mean_rank": 27.67,
+      "blind_mean_rank": 27.69,
       "named_mean_rank": 27.41,
-      "reputation_lift_spots": 0.26,
+      "reputation_lift_spots": 0.28,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.910771
@@ -774,9 +858,9 @@
     {
       "id": "gilles-villeneuve",
       "name": "Gilles Villeneuve",
-      "blind_mean_rank": 28.72,
+      "blind_mean_rank": 28.75,
       "named_mean_rank": 27.49,
-      "reputation_lift_spots": 1.23,
+      "reputation_lift_spots": 1.27,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.052058
@@ -786,9 +870,9 @@
     {
       "id": "niki-lauda",
       "name": "Niki Lauda",
-      "blind_mean_rank": 24.28,
+      "blind_mean_rank": 24.22,
       "named_mean_rank": 20.59,
-      "reputation_lift_spots": 3.69,
+      "reputation_lift_spots": 3.63,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.019825
@@ -796,29 +880,19 @@
     {
       "id": "fernando-alonso",
       "name": "Fernando Alonso",
-      "blind_mean_rank": 11.55,
+      "blind_mean_rank": 11.71,
       "named_mean_rank": 9.15,
-      "reputation_lift_spots": 2.4,
+      "reputation_lift_spots": 2.55,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.087116
     },
     {
-      "id": "mika-hakkinen",
-      "name": "Mika Hakkinen",
-      "blind_mean_rank": 16.53,
-      "named_mean_rank": 15.28,
-      "reputation_lift_spots": 1.25,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.011212
-    },
-    {
       "id": "gilles-villeneuve",
       "name": "Gilles Villeneuve",
-      "blind_mean_rank": 28.72,
+      "blind_mean_rank": 28.75,
       "named_mean_rank": 27.49,
-      "reputation_lift_spots": 1.23,
+      "reputation_lift_spots": 1.27,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.052058
@@ -826,19 +900,29 @@
     {
       "id": "juan-manuel-fangio",
       "name": "Juan Manuel Fangio",
-      "blind_mean_rank": 2.97,
+      "blind_mean_rank": 3.02,
       "named_mean_rank": 1.87,
-      "reputation_lift_spots": 1.09,
-      "blind_top1_pct": 56.7,
+      "reputation_lift_spots": 1.14,
+      "blind_top1_pct": 55.4,
       "named_top1_pct": 69.2,
       "paired_wilcoxon_p": 0.006267
     },
     {
+      "id": "mika-hakkinen",
+      "name": "Mika Hakkinen",
+      "blind_mean_rank": 16.37,
+      "named_mean_rank": 15.28,
+      "reputation_lift_spots": 1.09,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.011212
+    },
+    {
       "id": "alain-prost",
       "name": "Alain Prost",
-      "blind_mean_rank": 8.85,
+      "blind_mean_rank": 8.77,
       "named_mean_rank": 7.82,
-      "reputation_lift_spots": 1.03,
+      "reputation_lift_spots": 0.95,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.027513
@@ -846,59 +930,49 @@
     {
       "id": "nelson-piquet",
       "name": "Nelson Piquet",
-      "blind_mean_rank": 11.5,
+      "blind_mean_rank": 11.48,
       "named_mean_rank": 10.59,
-      "reputation_lift_spots": 0.91,
+      "reputation_lift_spots": 0.89,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.107324
     },
     {
-      "id": "lewis-hamilton",
-      "name": "Lewis Hamilton",
-      "blind_mean_rank": 7.93,
-      "named_mean_rank": 7.33,
-      "reputation_lift_spots": 0.6,
-      "blind_top1_pct": 30.0,
-      "named_top1_pct": 28.2,
-      "paired_wilcoxon_p": 0.211108
-    },
-    {
       "id": "jim-clark",
       "name": "Jim Clark",
-      "blind_mean_rank": 3.9,
+      "blind_mean_rank": 3.97,
       "named_mean_rank": 3.31,
-      "reputation_lift_spots": 0.59,
-      "blind_top1_pct": 10.0,
+      "reputation_lift_spots": 0.66,
+      "blind_top1_pct": 9.2,
       "named_top1_pct": 2.6,
       "paired_wilcoxon_p": 0.176687
     },
     {
       "id": "michael-schumacher",
       "name": "Michael Schumacher",
-      "blind_mean_rank": 7.02,
+      "blind_mean_rank": 7.06,
       "named_mean_rank": 6.56,
-      "reputation_lift_spots": 0.45,
+      "reputation_lift_spots": 0.5,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.30388
     },
     {
-      "id": "mark-webber",
-      "name": "Mark Webber",
-      "blind_mean_rank": 23.12,
-      "named_mean_rank": 22.77,
-      "reputation_lift_spots": 0.35,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.432607
+      "id": "lewis-hamilton",
+      "name": "Lewis Hamilton",
+      "blind_mean_rank": 7.8,
+      "named_mean_rank": 7.33,
+      "reputation_lift_spots": 0.47,
+      "blind_top1_pct": 32.3,
+      "named_top1_pct": 28.2,
+      "paired_wilcoxon_p": 0.211108
     },
     {
       "id": "ayrton-senna",
       "name": "Ayrton Senna",
-      "blind_mean_rank": 9.28,
+      "blind_mean_rank": 9.34,
       "named_mean_rank": 9.03,
-      "reputation_lift_spots": 0.26,
+      "reputation_lift_spots": 0.31,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.413475
@@ -906,89 +980,89 @@
     {
       "id": "sergio-perez",
       "name": "Sergio Perez",
-      "blind_mean_rank": 27.67,
+      "blind_mean_rank": 27.69,
       "named_mean_rank": 27.41,
-      "reputation_lift_spots": 0.26,
+      "reputation_lift_spots": 0.28,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.910771
     },
     {
-      "id": "jenson-button",
-      "name": "Jenson Button",
-      "blind_mean_rank": 20.43,
-      "named_mean_rank": 20.31,
-      "reputation_lift_spots": 0.13,
+      "id": "mark-webber",
+      "name": "Mark Webber",
+      "blind_mean_rank": 23.0,
+      "named_mean_rank": 22.77,
+      "reputation_lift_spots": 0.23,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.794079
-    },
-    {
-      "id": "felipe-massa",
-      "name": "Felipe Massa",
-      "blind_mean_rank": 27.55,
-      "named_mean_rank": 27.54,
-      "reputation_lift_spots": 0.01,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.475435
-    },
-    {
-      "id": "jackie-stewart",
-      "name": "Jackie Stewart",
-      "blind_mean_rank": 6.17,
-      "named_mean_rank": 6.15,
-      "reputation_lift_spots": 0.01,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.793734
-    },
-    {
-      "id": "max-verstappen",
-      "name": "Max Verstappen",
-      "blind_mean_rank": 3.78,
-      "named_mean_rank": 4.0,
-      "reputation_lift_spots": -0.22,
-      "blind_top1_pct": 3.3,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.827441
-    },
-    {
-      "id": "rubens-barrichello",
-      "name": "Rubens Barrichello",
-      "blind_mean_rank": 24.57,
-      "named_mean_rank": 24.79,
-      "reputation_lift_spots": -0.23,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.443607
-    },
-    {
-      "id": "nigel-mansell",
-      "name": "Nigel Mansell",
-      "blind_mean_rank": 22.53,
-      "named_mean_rank": 22.85,
-      "reputation_lift_spots": -0.31,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.262597
+      "paired_wilcoxon_p": 0.432607
     },
     {
       "id": "sebastian-vettel",
       "name": "Sebastian Vettel",
-      "blind_mean_rank": 11.23,
+      "blind_mean_rank": 11.69,
       "named_mean_rank": 11.56,
-      "reputation_lift_spots": -0.33,
+      "reputation_lift_spots": 0.13,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.559191
     },
     {
+      "id": "jenson-button",
+      "name": "Jenson Button",
+      "blind_mean_rank": 20.42,
+      "named_mean_rank": 20.31,
+      "reputation_lift_spots": 0.11,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.794079
+    },
+    {
+      "id": "jackie-stewart",
+      "name": "Jackie Stewart",
+      "blind_mean_rank": 6.2,
+      "named_mean_rank": 6.15,
+      "reputation_lift_spots": 0.05,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.793734
+    },
+    {
+      "id": "felipe-massa",
+      "name": "Felipe Massa",
+      "blind_mean_rank": 27.46,
+      "named_mean_rank": 27.54,
+      "reputation_lift_spots": -0.08,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.475435
+    },
+    {
+      "id": "rubens-barrichello",
+      "name": "Rubens Barrichello",
+      "blind_mean_rank": 24.6,
+      "named_mean_rank": 24.79,
+      "reputation_lift_spots": -0.19,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.443607
+    },
+    {
+      "id": "max-verstappen",
+      "name": "Max Verstappen",
+      "blind_mean_rank": 3.8,
+      "named_mean_rank": 4.0,
+      "reputation_lift_spots": -0.2,
+      "blind_top1_pct": 3.1,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.827441
+    },
+    {
       "id": "kimi-raikkonen",
       "name": "Kimi Raikkonen",
-      "blind_mean_rank": 17.5,
+      "blind_mean_rank": 17.6,
       "named_mean_rank": 17.95,
-      "reputation_lift_spots": -0.45,
+      "reputation_lift_spots": -0.35,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.556252
@@ -996,79 +1070,89 @@
     {
       "id": "valtteri-bottas",
       "name": "Valtteri Bottas",
-      "blind_mean_rank": 20.17,
+      "blind_mean_rank": 20.28,
       "named_mean_rank": 20.74,
-      "reputation_lift_spots": -0.58,
+      "reputation_lift_spots": -0.47,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.501405
     },
     {
+      "id": "nigel-mansell",
+      "name": "Nigel Mansell",
+      "blind_mean_rank": 22.22,
+      "named_mean_rank": 22.85,
+      "reputation_lift_spots": -0.63,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.262597
+    },
+    {
       "id": "stirling-moss",
       "name": "Stirling Moss",
-      "blind_mean_rank": 6.75,
+      "blind_mean_rank": 6.98,
       "named_mean_rank": 7.77,
-      "reputation_lift_spots": -1.02,
+      "reputation_lift_spots": -0.78,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.135812
     },
     {
-      "id": "nico-rosberg",
-      "name": "Nico Rosberg",
-      "blind_mean_rank": 17.17,
-      "named_mean_rank": 18.23,
-      "reputation_lift_spots": -1.06,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.017893
-    },
-    {
       "id": "carlos-reutemann",
       "name": "Carlos Reutemann",
-      "blind_mean_rank": 12.62,
+      "blind_mean_rank": 12.72,
       "named_mean_rank": 13.74,
-      "reputation_lift_spots": -1.13,
+      "reputation_lift_spots": -1.02,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.147211
     },
     {
-      "id": "damon-hill",
-      "name": "Damon Hill",
-      "blind_mean_rank": 22.35,
-      "named_mean_rank": 23.87,
-      "reputation_lift_spots": -1.52,
+      "id": "nico-rosberg",
+      "name": "Nico Rosberg",
+      "blind_mean_rank": 17.08,
+      "named_mean_rank": 18.23,
+      "reputation_lift_spots": -1.15,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.00013
-    },
-    {
-      "id": "charles-leclerc",
-      "name": "Charles Leclerc",
-      "blind_mean_rank": 16.45,
-      "named_mean_rank": 18.03,
-      "reputation_lift_spots": -1.58,
-      "blind_top1_pct": 0.0,
-      "named_top1_pct": 0.0,
-      "paired_wilcoxon_p": 0.01284
+      "paired_wilcoxon_p": 0.017893
     },
     {
       "id": "emerson-fittipaldi",
       "name": "Emerson Fittipaldi",
-      "blind_mean_rank": 12.52,
+      "blind_mean_rank": 12.45,
       "named_mean_rank": 14.13,
-      "reputation_lift_spots": -1.61,
+      "reputation_lift_spots": -1.68,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.033947
     },
     {
+      "id": "charles-leclerc",
+      "name": "Charles Leclerc",
+      "blind_mean_rank": 16.31,
+      "named_mean_rank": 18.03,
+      "reputation_lift_spots": -1.72,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.01284
+    },
+    {
+      "id": "damon-hill",
+      "name": "Damon Hill",
+      "blind_mean_rank": 22.11,
+      "named_mean_rank": 23.87,
+      "reputation_lift_spots": -1.76,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.00013
+    },
+    {
       "id": "jacques-villeneuve",
       "name": "Jacques Villeneuve",
-      "blind_mean_rank": 25.43,
+      "blind_mean_rank": 25.35,
       "named_mean_rank": 27.13,
-      "reputation_lift_spots": -1.69,
+      "reputation_lift_spots": -1.77,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.002797
@@ -1076,9 +1160,9 @@
     {
       "id": "ronnie-peterson",
       "name": "Ronnie Peterson",
-      "blind_mean_rank": 14.47,
+      "blind_mean_rank": 14.57,
       "named_mean_rank": 17.0,
-      "reputation_lift_spots": -2.53,
+      "reputation_lift_spots": -2.43,
       "blind_top1_pct": 0.0,
       "named_top1_pct": 0.0,
       "paired_wilcoxon_p": 0.005107
