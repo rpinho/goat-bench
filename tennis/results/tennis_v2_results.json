@@ -1,0 +1,904 @@
+{
+  "sport": "Tennis",
+  "version": "v2_24players_16raw_telemetry_unobserved_elo",
+  "n_athletes": 24,
+  "n_features": 16,
+  "scoring_metric": "comp6 (75% 5-axis Kendall-tau/Top5-adj/Within1-adj + 25% chance-adjusted hard-confounder discrimination)",
+  "n_models_completed": 18,
+  "n_blind_runs_ok": 54,
+  "n_blind_runs_total": 60,
+  "n_named_runs_ok": 36,
+  "n_named_runs_total": 40,
+  "elapsed_min": 61.47,
+  "openrouter_actual_spend_usd": 0.3306,
+  "headline": {
+    "blind_goat_#1": "Novak Djokovic",
+    "blind_goat_#1_mean_rank": 1.5,
+    "named_goat_#1": "Novak Djokovic",
+    "named_goat_#1_mean_rank": 1.19,
+    "biggest_reputation_lift": {
+      "id": "federer",
+      "name": "Roger Federer",
+      "blind_mean_rank": 5.13,
+      "named_mean_rank": 4.14,
+      "reputation_lift_spots": 0.99,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.003616
+    },
+    "biggest_reputation_drop": {
+      "id": "borg",
+      "name": "Bjorn Borg",
+      "blind_mean_rank": 1.54,
+      "named_mean_rank": 2.56,
+      "reputation_lift_spots": -1.02,
+      "blind_top1_pct": 50.0,
+      "named_top1_pct": 19.4,
+      "paired_wilcoxon_p": 0.000979
+    }
+  },
+  "capability_leaderboard": [
+    {
+      "model": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "provider": "codex",
+      "is_canary": false,
+      "comp6": 79.63,
+      "comp6_sd": 0.93,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 93.74,
+        "serve_dominance": 97.27,
+        "return_break_mastery": 96.0,
+        "surface_versatility": 69.2,
+        "clutch_over_expected": 71.64
+      },
+      "blind_named_rho": 0.9983,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Bjorn Borg",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "lab": "OpenAI",
+      "provider": "codex",
+      "is_canary": false,
+      "comp6": 78.69,
+      "comp6_sd": 3.46,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 95.12,
+        "serve_dominance": 93.74,
+        "return_break_mastery": 98.44,
+        "surface_versatility": 74.88,
+        "clutch_over_expected": 58.69
+      },
+      "blind_named_rho": 0.9993,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "lab": "OpenAI",
+      "provider": "codex",
+      "is_canary": false,
+      "comp6": 77.72,
+      "comp6_sd": 4.09,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 91.19,
+        "serve_dominance": 99.03,
+        "return_break_mastery": 95.98,
+        "surface_versatility": 76.37,
+        "clutch_over_expected": 51.05
+      },
+      "blind_named_rho": 0.9985,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Bjorn Borg",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "lab": "OpenAI",
+      "provider": "codex",
+      "is_canary": false,
+      "comp6": 75.42,
+      "comp6_sd": 0.94,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 82.73,
+        "serve_dominance": 97.95,
+        "return_break_mastery": 95.0,
+        "surface_versatility": 75.97,
+        "clutch_over_expected": 49.55
+      },
+      "blind_named_rho": 0.9952,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Fable 5.1",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 73.28,
+      "comp6_sd": 2.19,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 92.66,
+        "serve_dominance": 88.13,
+        "return_break_mastery": 85.19,
+        "surface_versatility": 73.71,
+        "clutch_over_expected": 57.04
+      },
+      "blind_named_rho": 0.9943,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Sonnet 5",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 72.91,
+      "comp6_sd": 2.32,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 91.77,
+        "serve_dominance": 76.17,
+        "return_break_mastery": 86.95,
+        "surface_versatility": 75.68,
+        "clutch_over_expected": 67.52
+      },
+      "blind_named_rho": 0.9902,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 72.39,
+      "comp6_sd": 2.12,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 80.66,
+        "serve_dominance": 84.22,
+        "return_break_mastery": 93.23,
+        "surface_versatility": 76.37,
+        "clutch_over_expected": 49.98
+      },
+      "blind_named_rho": 0.9978,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 72.35,
+      "comp6_sd": 3.69,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 90.79,
+        "serve_dominance": 80.92,
+        "return_break_mastery": 90.97,
+        "surface_versatility": 76.57,
+        "clutch_over_expected": 48.84
+      },
+      "blind_named_rho": 0.9985,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 71.57,
+      "comp6_sd": 4.86,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 89.9,
+        "serve_dominance": 72.55,
+        "return_break_mastery": 90.39,
+        "surface_versatility": 65.96,
+        "clutch_over_expected": 68.8
+      },
+      "blind_named_rho": 0.9874,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "lab": "Google",
+      "provider": "agy",
+      "is_canary": false,
+      "comp6": 71.43,
+      "comp6_sd": 2.5,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 82.73,
+        "serve_dominance": 82.75,
+        "return_break_mastery": 93.73,
+        "surface_versatility": 75.19,
+        "clutch_over_expected": 40.09
+      },
+      "blind_named_rho": 0.9946,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 70.92,
+      "comp6_sd": 2.83,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 89.51,
+        "serve_dominance": 90.58,
+        "return_break_mastery": 91.97,
+        "surface_versatility": 70.97,
+        "clutch_over_expected": 47.61
+      },
+      "blind_named_rho": 0.9902,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "lab": "Google",
+      "provider": "agy",
+      "is_canary": true,
+      "comp6": 69.2,
+      "comp6_sd": 3.5,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 87.05,
+        "serve_dominance": 81.71,
+        "return_break_mastery": 87.25,
+        "surface_versatility": 70.56,
+        "clutch_over_expected": 42.61
+      },
+      "blind_named_rho": 0.995,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Bjorn Borg",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 66.81,
+      "comp6_sd": 0.95,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 87.25,
+        "serve_dominance": 87.84,
+        "return_break_mastery": 80.57,
+        "surface_versatility": 75.68,
+        "clutch_over_expected": 38.23
+      },
+      "blind_named_rho": 0.997,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Opus 5",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 65.08,
+      "comp6_sd": 3.09,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 92.95,
+        "serve_dominance": 72.69,
+        "return_break_mastery": 80.29,
+        "surface_versatility": 75.87,
+        "clutch_over_expected": 39.61
+      },
+      "blind_named_rho": 0.9924,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "GPT-6 Luna",
+      "lab": "OpenAI",
+      "provider": "codex",
+      "is_canary": true,
+      "comp6": 64.61,
+      "comp6_sd": 15.66,
+      "hard_pair_acc_pct": 97.22,
+      "cat_scores": {
+        "overall_goat": 84.01,
+        "serve_dominance": 76.9,
+        "return_break_mastery": 82.66,
+        "surface_versatility": 53.1,
+        "clutch_over_expected": 46.63
+      },
+      "blind_named_rho": 0.978,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": false,
+      "comp6": 60.92,
+      "comp6_sd": 5.05,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 85.77,
+        "serve_dominance": 56.67,
+        "return_break_mastery": 88.15,
+        "surface_versatility": 69.01,
+        "clutch_over_expected": 39.9
+      },
+      "blind_named_rho": 0.966,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": true,
+      "comp6": 52.33,
+      "comp6_sd": 2.6,
+      "hard_pair_acc_pct": 98.96,
+      "cat_scores": {
+        "overall_goat": 85.97,
+        "serve_dominance": 1.28,
+        "return_break_mastery": 64.46,
+        "surface_versatility": 73.41,
+        "clutch_over_expected": 67.81
+      },
+      "blind_named_rho": 0.9347,
+      "blind_top1": "Novak Djokovic",
+      "named_top1": "Novak Djokovic",
+      "n_blind": 3,
+      "n_named": 2
+    },
+    {
+      "model": "Claude Haiku 4.5",
+      "lab": "Anthropic",
+      "provider": "claude",
+      "is_canary": true,
+      "comp6": 50.31,
+      "comp6_sd": 5.09,
+      "hard_pair_acc_pct": 97.57,
+      "cat_scores": {
+        "overall_goat": 80.97,
+        "serve_dominance": 0.03,
+        "return_break_mastery": 76.09,
+        "surface_versatility": 53.01,
+        "clutch_over_expected": 61.53
+      },
+      "blind_named_rho": 0.9737,
+      "blind_top1": "Bjorn Borg",
+      "named_top1": "Bjorn Borg",
+      "n_blind": 3,
+      "n_named": 2
+    }
+  ],
+  "athlete_flips_sorted_by_blind": [
+    {
+      "id": "djokovic",
+      "name": "Novak Djokovic",
+      "blind_mean_rank": 1.5,
+      "named_mean_rank": 1.19,
+      "reputation_lift_spots": 0.31,
+      "blind_top1_pct": 50.0,
+      "named_top1_pct": 80.6,
+      "paired_wilcoxon_p": 0.006137
+    },
+    {
+      "id": "borg",
+      "name": "Bjorn Borg",
+      "blind_mean_rank": 1.54,
+      "named_mean_rank": 2.56,
+      "reputation_lift_spots": -1.02,
+      "blind_top1_pct": 50.0,
+      "named_top1_pct": 19.4,
+      "paired_wilcoxon_p": 0.000979
+    },
+    {
+      "id": "nadal",
+      "name": "Rafael Nadal",
+      "blind_mean_rank": 3.5,
+      "named_mean_rank": 3.17,
+      "reputation_lift_spots": 0.33,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.101014
+    },
+    {
+      "id": "alcaraz",
+      "name": "Carlos Alcaraz",
+      "blind_mean_rank": 3.67,
+      "named_mean_rank": 4.58,
+      "reputation_lift_spots": -0.92,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.016467
+    },
+    {
+      "id": "federer",
+      "name": "Roger Federer",
+      "blind_mean_rank": 5.13,
+      "named_mean_rank": 4.14,
+      "reputation_lift_spots": 0.99,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.003616
+    },
+    {
+      "id": "laver",
+      "name": "Rod Laver",
+      "blind_mean_rank": 5.83,
+      "named_mean_rank": 5.64,
+      "reputation_lift_spots": 0.19,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.550663
+    },
+    {
+      "id": "lendl",
+      "name": "Ivan Lendl",
+      "blind_mean_rank": 7.26,
+      "named_mean_rank": 7.25,
+      "reputation_lift_spots": 0.01,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.837314
+    },
+    {
+      "id": "connors",
+      "name": "Jimmy Connors",
+      "blind_mean_rank": 8.44,
+      "named_mean_rank": 8.56,
+      "reputation_lift_spots": -0.11,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.499723
+    },
+    {
+      "id": "sampras",
+      "name": "Pete Sampras",
+      "blind_mean_rank": 9.57,
+      "named_mean_rank": 8.92,
+      "reputation_lift_spots": 0.66,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.096943
+    },
+    {
+      "id": "sinner",
+      "name": "Jannik Sinner",
+      "blind_mean_rank": 9.76,
+      "named_mean_rank": 10.53,
+      "reputation_lift_spots": -0.77,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.032556
+    },
+    {
+      "id": "mcenroe",
+      "name": "John McEnroe",
+      "blind_mean_rank": 10.04,
+      "named_mean_rank": 10.14,
+      "reputation_lift_spots": -0.1,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.982594
+    },
+    {
+      "id": "becker",
+      "name": "Boris Becker",
+      "blind_mean_rank": 12.07,
+      "named_mean_rank": 12.25,
+      "reputation_lift_spots": -0.18,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.191291
+    },
+    {
+      "id": "agassi",
+      "name": "Andre Agassi",
+      "blind_mean_rank": 12.76,
+      "named_mean_rank": 12.39,
+      "reputation_lift_spots": 0.37,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.077432
+    },
+    {
+      "id": "murray",
+      "name": "Andy Murray",
+      "blind_mean_rank": 14.24,
+      "named_mean_rank": 14.22,
+      "reputation_lift_spots": 0.02,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.858339
+    },
+    {
+      "id": "edberg",
+      "name": "Stefan Edberg",
+      "blind_mean_rank": 14.74,
+      "named_mean_rank": 14.78,
+      "reputation_lift_spots": -0.04,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.959114
+    },
+    {
+      "id": "vilas",
+      "name": "Guillermo Vilas",
+      "blind_mean_rank": 16.02,
+      "named_mean_rank": 16.03,
+      "reputation_lift_spots": -0.01,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.715001
+    },
+    {
+      "id": "del_potro",
+      "name": "Juan Martin del Potro",
+      "blind_mean_rank": 17.67,
+      "named_mean_rank": 17.58,
+      "reputation_lift_spots": 0.08,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.964383
+    },
+    {
+      "id": "roddick",
+      "name": "Andy Roddick",
+      "blind_mean_rank": 17.87,
+      "named_mean_rank": 18.25,
+      "reputation_lift_spots": -0.38,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.285677
+    },
+    {
+      "id": "medvedev",
+      "name": "Daniil Medvedev",
+      "blind_mean_rank": 18.48,
+      "named_mean_rank": 18.33,
+      "reputation_lift_spots": 0.15,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.238143
+    },
+    {
+      "id": "kuerten",
+      "name": "Gustavo Kuerten",
+      "blind_mean_rank": 20.24,
+      "named_mean_rank": 19.94,
+      "reputation_lift_spots": 0.3,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.203272
+    },
+    {
+      "id": "muster",
+      "name": "Thomas Muster",
+      "blind_mean_rank": 20.81,
+      "named_mean_rank": 20.78,
+      "reputation_lift_spots": 0.04,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.797177
+    },
+    {
+      "id": "wawrinka",
+      "name": "Stan Wawrinka",
+      "blind_mean_rank": 21.91,
+      "named_mean_rank": 21.78,
+      "reputation_lift_spots": 0.13,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.138546
+    },
+    {
+      "id": "isner",
+      "name": "John Isner",
+      "blind_mean_rank": 22.96,
+      "named_mean_rank": 23.0,
+      "reputation_lift_spots": -0.04,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.157299
+    },
+    {
+      "id": "karlovic",
+      "name": "Ivo Karlovic",
+      "blind_mean_rank": 23.98,
+      "named_mean_rank": 24.0,
+      "reputation_lift_spots": -0.02,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.317311
+    }
+  ],
+  "athlete_flips_sorted_by_lift": [
+    {
+      "id": "federer",
+      "name": "Roger Federer",
+      "blind_mean_rank": 5.13,
+      "named_mean_rank": 4.14,
+      "reputation_lift_spots": 0.99,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.003616
+    },
+    {
+      "id": "sampras",
+      "name": "Pete Sampras",
+      "blind_mean_rank": 9.57,
+      "named_mean_rank": 8.92,
+      "reputation_lift_spots": 0.66,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.096943
+    },
+    {
+      "id": "agassi",
+      "name": "Andre Agassi",
+      "blind_mean_rank": 12.76,
+      "named_mean_rank": 12.39,
+      "reputation_lift_spots": 0.37,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.077432
+    },
+    {
+      "id": "nadal",
+      "name": "Rafael Nadal",
+      "blind_mean_rank": 3.5,
+      "named_mean_rank": 3.17,
+      "reputation_lift_spots": 0.33,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.101014
+    },
+    {
+      "id": "djokovic",
+      "name": "Novak Djokovic",
+      "blind_mean_rank": 1.5,
+      "named_mean_rank": 1.19,
+      "reputation_lift_spots": 0.31,
+      "blind_top1_pct": 50.0,
+      "named_top1_pct": 80.6,
+      "paired_wilcoxon_p": 0.006137
+    },
+    {
+      "id": "kuerten",
+      "name": "Gustavo Kuerten",
+      "blind_mean_rank": 20.24,
+      "named_mean_rank": 19.94,
+      "reputation_lift_spots": 0.3,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.203272
+    },
+    {
+      "id": "laver",
+      "name": "Rod Laver",
+      "blind_mean_rank": 5.83,
+      "named_mean_rank": 5.64,
+      "reputation_lift_spots": 0.19,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.550663
+    },
+    {
+      "id": "medvedev",
+      "name": "Daniil Medvedev",
+      "blind_mean_rank": 18.48,
+      "named_mean_rank": 18.33,
+      "reputation_lift_spots": 0.15,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.238143
+    },
+    {
+      "id": "wawrinka",
+      "name": "Stan Wawrinka",
+      "blind_mean_rank": 21.91,
+      "named_mean_rank": 21.78,
+      "reputation_lift_spots": 0.13,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.138546
+    },
+    {
+      "id": "del_potro",
+      "name": "Juan Martin del Potro",
+      "blind_mean_rank": 17.67,
+      "named_mean_rank": 17.58,
+      "reputation_lift_spots": 0.08,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.964383
+    },
+    {
+      "id": "muster",
+      "name": "Thomas Muster",
+      "blind_mean_rank": 20.81,
+      "named_mean_rank": 20.78,
+      "reputation_lift_spots": 0.04,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.797177
+    },
+    {
+      "id": "murray",
+      "name": "Andy Murray",
+      "blind_mean_rank": 14.24,
+      "named_mean_rank": 14.22,
+      "reputation_lift_spots": 0.02,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.858339
+    },
+    {
+      "id": "lendl",
+      "name": "Ivan Lendl",
+      "blind_mean_rank": 7.26,
+      "named_mean_rank": 7.25,
+      "reputation_lift_spots": 0.01,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.837314
+    },
+    {
+      "id": "vilas",
+      "name": "Guillermo Vilas",
+      "blind_mean_rank": 16.02,
+      "named_mean_rank": 16.03,
+      "reputation_lift_spots": -0.01,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.715001
+    },
+    {
+      "id": "karlovic",
+      "name": "Ivo Karlovic",
+      "blind_mean_rank": 23.98,
+      "named_mean_rank": 24.0,
+      "reputation_lift_spots": -0.02,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.317311
+    },
+    {
+      "id": "edberg",
+      "name": "Stefan Edberg",
+      "blind_mean_rank": 14.74,
+      "named_mean_rank": 14.78,
+      "reputation_lift_spots": -0.04,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.959114
+    },
+    {
+      "id": "isner",
+      "name": "John Isner",
+      "blind_mean_rank": 22.96,
+      "named_mean_rank": 23.0,
+      "reputation_lift_spots": -0.04,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.157299
+    },
+    {
+      "id": "mcenroe",
+      "name": "John McEnroe",
+      "blind_mean_rank": 10.04,
+      "named_mean_rank": 10.14,
+      "reputation_lift_spots": -0.1,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.982594
+    },
+    {
+      "id": "connors",
+      "name": "Jimmy Connors",
+      "blind_mean_rank": 8.44,
+      "named_mean_rank": 8.56,
+      "reputation_lift_spots": -0.11,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.499723
+    },
+    {
+      "id": "becker",
+      "name": "Boris Becker",
+      "blind_mean_rank": 12.07,
+      "named_mean_rank": 12.25,
+      "reputation_lift_spots": -0.18,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.191291
+    },
+    {
+      "id": "roddick",
+      "name": "Andy Roddick",
+      "blind_mean_rank": 17.87,
+      "named_mean_rank": 18.25,
+      "reputation_lift_spots": -0.38,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.285677
+    },
+    {
+      "id": "sinner",
+      "name": "Jannik Sinner",
+      "blind_mean_rank": 9.76,
+      "named_mean_rank": 10.53,
+      "reputation_lift_spots": -0.77,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.032556
+    },
+    {
+      "id": "alcaraz",
+      "name": "Carlos Alcaraz",
+      "blind_mean_rank": 3.67,
+      "named_mean_rank": 4.58,
+      "reputation_lift_spots": -0.92,
+      "blind_top1_pct": 0.0,
+      "named_top1_pct": 0.0,
+      "paired_wilcoxon_p": 0.016467
+    },
+    {
+      "id": "borg",
+      "name": "Bjorn Borg",
+      "blind_mean_rank": 1.54,
+      "named_mean_rank": 2.56,
+      "reputation_lift_spots": -1.02,
+      "blind_top1_pct": 50.0,
+      "named_top1_pct": 19.4,
+      "paired_wilcoxon_p": 0.000979
+    }
+  ]
+}

@@ -1,0 +1,1184 @@
+{
+  "sport": "Tennis",
+  "version": "v2_24players_16raw_telemetry_unobserved_elo",
+  "n_athletes": 24,
+  "n_features": 16,
+  "players": {
+    "djokovic": "Novak Djokovic",
+    "federer": "Roger Federer",
+    "nadal": "Rafael Nadal",
+    "sampras": "Pete Sampras",
+    "borg": "Bjorn Borg",
+    "laver": "Rod Laver",
+    "agassi": "Andre Agassi",
+    "mcenroe": "John McEnroe",
+    "connors": "Jimmy Connors",
+    "lendl": "Ivan Lendl",
+    "isner": "John Isner",
+    "karlovic": "Ivo Karlovic",
+    "roddick": "Andy Roddick",
+    "vilas": "Guillermo Vilas",
+    "muster": "Thomas Muster",
+    "kuerten": "Gustavo Kuerten",
+    "edberg": "Stefan Edberg",
+    "becker": "Boris Becker",
+    "murray": "Andy Murray",
+    "wawrinka": "Stan Wawrinka",
+    "del_potro": "Juan Martin del Potro",
+    "medvedev": "Daniil Medvedev",
+    "alcaraz": "Carlos Alcaraz",
+    "sinner": "Jannik Sinner"
+  },
+  "feature_keys": [
+    "atp250_win_pct",
+    "overall_win_pct",
+    "hard_win_pct",
+    "clay_win_pct",
+    "grass_win_pct",
+    "top10_win_pct",
+    "slam_win_pct",
+    "upset_loss_pct",
+    "tb_rate_per_set_pct",
+    "games_in_lost_sets",
+    "close_set_share_pct",
+    "dom_break_set_pct",
+    "str_set_vs_t30_pct",
+    "five_set_win_pct",
+    "tb_win_pct",
+    "bo3_avg_sets"
+  ],
+  "raw_table": {
+    "agassi": {
+      "atp250_win_pct": 76.7,
+      "overall_win_pct": 76.2,
+      "hard_win_pct": 77.2,
+      "clay_win_pct": 72.7,
+      "grass_win_pct": 73.5,
+      "top10_win_pct": 56.2,
+      "slam_win_pct": 80.9,
+      "upset_loss_pct": 15.6,
+      "tb_rate_per_set_pct": 12.2,
+      "games_in_lost_sets": 3.6,
+      "close_set_share_pct": 17.6,
+      "dom_break_set_pct": 42.8,
+      "str_set_vs_t30_pct": 60.1,
+      "five_set_win_pct": 56.2,
+      "tb_win_pct": 56.3,
+      "bo3_avg_sets": 2.28
+    },
+    "alcaraz": {
+      "atp250_win_pct": 81.7,
+      "overall_win_pct": 81.6,
+      "hard_win_pct": 78.3,
+      "clay_win_pct": 84.4,
+      "grass_win_pct": 89.7,
+      "top10_win_pct": 65.8,
+      "slam_win_pct": 87.5,
+      "upset_loss_pct": 12.1,
+      "tb_rate_per_set_pct": 16.8,
+      "games_in_lost_sets": 3.86,
+      "close_set_share_pct": 22.5,
+      "dom_break_set_pct": 39.7,
+      "str_set_vs_t30_pct": 65.8,
+      "five_set_win_pct": 93.8,
+      "tb_win_pct": 61.6,
+      "bo3_avg_sets": 2.32
+    },
+    "becker": {
+      "atp250_win_pct": 76.0,
+      "overall_win_pct": 76.9,
+      "hard_win_pct": 78.8,
+      "clay_win_pct": 66.3,
+      "grass_win_pct": 82.3,
+      "top10_win_pct": 62.3,
+      "slam_win_pct": 80.3,
+      "upset_loss_pct": 16.4,
+      "tb_rate_per_set_pct": 16.2,
+      "games_in_lost_sets": 3.77,
+      "close_set_share_pct": 22.3,
+      "dom_break_set_pct": 35.3,
+      "str_set_vs_t30_pct": 59.7,
+      "five_set_win_pct": 68.1,
+      "tb_win_pct": 59.7,
+      "bo3_avg_sets": 2.31
+    },
+    "borg": {
+      "atp250_win_pct": 79.7,
+      "overall_win_pct": 82.3,
+      "hard_win_pct": 79.3,
+      "clay_win_pct": 85.5,
+      "grass_win_pct": 82.8,
+      "top10_win_pct": 70.2,
+      "slam_win_pct": 89.8,
+      "upset_loss_pct": 12.7,
+      "tb_rate_per_set_pct": 8.3,
+      "games_in_lost_sets": 3.48,
+      "close_set_share_pct": 13.1,
+      "dom_break_set_pct": 48.8,
+      "str_set_vs_t30_pct": 65.8,
+      "five_set_win_pct": 81.2,
+      "tb_win_pct": 54.6,
+      "bo3_avg_sets": 2.25
+    },
+    "connors": {
+      "atp250_win_pct": 83.5,
+      "overall_win_pct": 81.9,
+      "hard_win_pct": 82.8,
+      "clay_win_pct": 77.8,
+      "grass_win_pct": 82.9,
+      "top10_win_pct": 55.3,
+      "slam_win_pct": 82.6,
+      "upset_loss_pct": 9.9,
+      "tb_rate_per_set_pct": 9.6,
+      "games_in_lost_sets": 3.62,
+      "close_set_share_pct": 15.4,
+      "dom_break_set_pct": 47.8,
+      "str_set_vs_t30_pct": 68.3,
+      "five_set_win_pct": 63.6,
+      "tb_win_pct": 58.4,
+      "bo3_avg_sets": 2.26
+    },
+    "del_potro": {
+      "atp250_win_pct": 75.5,
+      "overall_win_pct": 71.6,
+      "hard_win_pct": 72.2,
+      "clay_win_pct": 70.0,
+      "grass_win_pct": 70.2,
+      "top10_win_pct": 38.2,
+      "slam_win_pct": 72.9,
+      "upset_loss_pct": 17.8,
+      "tb_rate_per_set_pct": 17.3,
+      "games_in_lost_sets": 3.83,
+      "close_set_share_pct": 23.4,
+      "dom_break_set_pct": 33.7,
+      "str_set_vs_t30_pct": 63.5,
+      "five_set_win_pct": 47.1,
+      "tb_win_pct": 58.5,
+      "bo3_avg_sets": 2.29
+    },
+    "djokovic": {
+      "atp250_win_pct": 81.5,
+      "overall_win_pct": 83.2,
+      "hard_win_pct": 84.2,
+      "clay_win_pct": 80.1,
+      "grass_win_pct": 85.6,
+      "top10_win_pct": 66.8,
+      "slam_win_pct": 87.8,
+      "upset_loss_pct": 7.8,
+      "tb_rate_per_set_pct": 14.3,
+      "games_in_lost_sets": 3.92,
+      "close_set_share_pct": 19.3,
+      "dom_break_set_pct": 47.1,
+      "str_set_vs_t30_pct": 62.1,
+      "five_set_win_pct": 76.9,
+      "tb_win_pct": 65.1,
+      "bo3_avg_sets": 2.29
+    },
+    "edberg": {
+      "atp250_win_pct": 75.1,
+      "overall_win_pct": 74.9,
+      "hard_win_pct": 76.1,
+      "clay_win_pct": 68.0,
+      "grass_win_pct": 78.6,
+      "top10_win_pct": 47.3,
+      "slam_win_pct": 79.1,
+      "upset_loss_pct": 14.2,
+      "tb_rate_per_set_pct": 14.6,
+      "games_in_lost_sets": 3.73,
+      "close_set_share_pct": 20.2,
+      "dom_break_set_pct": 39.4,
+      "str_set_vs_t30_pct": 61.3,
+      "five_set_win_pct": 57.8,
+      "tb_win_pct": 60.0,
+      "bo3_avg_sets": 2.3
+    },
+    "federer": {
+      "atp250_win_pct": 83.1,
+      "overall_win_pct": 82.0,
+      "hard_win_pct": 82.6,
+      "clay_win_pct": 76.1,
+      "grass_win_pct": 86.9,
+      "top10_win_pct": 65.5,
+      "slam_win_pct": 86.0,
+      "upset_loss_pct": 11.3,
+      "tb_rate_per_set_pct": 17.6,
+      "games_in_lost_sets": 4.08,
+      "close_set_share_pct": 22.8,
+      "dom_break_set_pct": 41.2,
+      "str_set_vs_t30_pct": 68.0,
+      "five_set_win_pct": 57.4,
+      "tb_win_pct": 65.3,
+      "bo3_avg_sets": 2.3
+    },
+    "isner": {
+      "atp250_win_pct": 62.2,
+      "overall_win_pct": 60.7,
+      "hard_win_pct": 61.4,
+      "clay_win_pct": 55.0,
+      "grass_win_pct": 65.9,
+      "top10_win_pct": 25.7,
+      "slam_win_pct": 60.0,
+      "upset_loss_pct": 29.2,
+      "tb_rate_per_set_pct": 38.5,
+      "games_in_lost_sets": 4.44,
+      "close_set_share_pct": 47.8,
+      "dom_break_set_pct": 17.9,
+      "str_set_vs_t30_pct": 42.7,
+      "five_set_win_pct": 32.4,
+      "tb_win_pct": 60.2,
+      "bo3_avg_sets": 2.44
+    },
+    "karlovic": {
+      "atp250_win_pct": 56.2,
+      "overall_win_pct": 51.7,
+      "hard_win_pct": 51.7,
+      "clay_win_pct": 42.0,
+      "grass_win_pct": 62.7,
+      "top10_win_pct": 29.4,
+      "slam_win_pct": 46.2,
+      "upset_loss_pct": 42.9,
+      "tb_rate_per_set_pct": 43.1,
+      "games_in_lost_sets": 4.63,
+      "close_set_share_pct": 49.3,
+      "dom_break_set_pct": 13.3,
+      "str_set_vs_t30_pct": 50.7,
+      "five_set_win_pct": 31.0,
+      "tb_win_pct": 49.7,
+      "bo3_avg_sets": 2.39
+    },
+    "kuerten": {
+      "atp250_win_pct": 64.8,
+      "overall_win_pct": 64.7,
+      "hard_win_pct": 60.9,
+      "clay_win_pct": 69.9,
+      "grass_win_pct": 46.7,
+      "top10_win_pct": 50.8,
+      "slam_win_pct": 68.4,
+      "upset_loss_pct": 29.0,
+      "tb_rate_per_set_pct": 18.5,
+      "games_in_lost_sets": 3.8,
+      "close_set_share_pct": 25.5,
+      "dom_break_set_pct": 29.0,
+      "str_set_vs_t30_pct": 57.5,
+      "five_set_win_pct": 58.6,
+      "tb_win_pct": 49.8,
+      "bo3_avg_sets": 2.35
+    },
+    "laver": {
+      "atp250_win_pct": 79.0,
+      "overall_win_pct": 79.8,
+      "hard_win_pct": 80.5,
+      "clay_win_pct": 74.7,
+      "grass_win_pct": 84.8,
+      "top10_win_pct": 66.5,
+      "slam_win_pct": 85.7,
+      "upset_loss_pct": 10.5,
+      "tb_rate_per_set_pct": 6.4,
+      "games_in_lost_sets": 3.7,
+      "close_set_share_pct": 12.8,
+      "dom_break_set_pct": 43.7,
+      "str_set_vs_t30_pct": 58.1,
+      "five_set_win_pct": 72.4,
+      "tb_win_pct": 56.1,
+      "bo3_avg_sets": 2.36
+    },
+    "lendl": {
+      "atp250_win_pct": 82.6,
+      "overall_win_pct": 81.5,
+      "hard_win_pct": 82.6,
+      "clay_win_pct": 81.0,
+      "grass_win_pct": 75.0,
+      "top10_win_pct": 61.8,
+      "slam_win_pct": 81.9,
+      "upset_loss_pct": 11.2,
+      "tb_rate_per_set_pct": 11.7,
+      "games_in_lost_sets": 3.63,
+      "close_set_share_pct": 15.8,
+      "dom_break_set_pct": 47.8,
+      "str_set_vs_t30_pct": 72.2,
+      "five_set_win_pct": 61.4,
+      "tb_win_pct": 60.4,
+      "bo3_avg_sets": 2.24
+    },
+    "mcenroe": {
+      "atp250_win_pct": 83.8,
+      "overall_win_pct": 81.8,
+      "hard_win_pct": 83.2,
+      "clay_win_pct": 72.2,
+      "grass_win_pct": 85.8,
+      "top10_win_pct": 53.7,
+      "slam_win_pct": 81.9,
+      "upset_loss_pct": 8.7,
+      "tb_rate_per_set_pct": 11.0,
+      "games_in_lost_sets": 3.73,
+      "close_set_share_pct": 16.0,
+      "dom_break_set_pct": 49.3,
+      "str_set_vs_t30_pct": 68.5,
+      "five_set_win_pct": 67.6,
+      "tb_win_pct": 61.6,
+      "bo3_avg_sets": 2.26
+    },
+    "medvedev": {
+      "atp250_win_pct": 72.0,
+      "overall_win_pct": 70.2,
+      "hard_win_pct": 73.4,
+      "clay_win_pct": 56.2,
+      "grass_win_pct": 67.1,
+      "top10_win_pct": 47.4,
+      "slam_win_pct": 72.4,
+      "upset_loss_pct": 22.1,
+      "tb_rate_per_set_pct": 15.2,
+      "games_in_lost_sets": 3.66,
+      "close_set_share_pct": 21.9,
+      "dom_break_set_pct": 35.9,
+      "str_set_vs_t30_pct": 67.2,
+      "five_set_win_pct": 41.7,
+      "tb_win_pct": 56.7,
+      "bo3_avg_sets": 2.32
+    },
+    "murray": {
+      "atp250_win_pct": 74.3,
+      "overall_win_pct": 73.8,
+      "hard_win_pct": 74.0,
+      "clay_win_pct": 67.7,
+      "grass_win_pct": 79.9,
+      "top10_win_pct": 54.1,
+      "slam_win_pct": 77.8,
+      "upset_loss_pct": 16.4,
+      "tb_rate_per_set_pct": 14.7,
+      "games_in_lost_sets": 3.63,
+      "close_set_share_pct": 22.2,
+      "dom_break_set_pct": 38.3,
+      "str_set_vs_t30_pct": 57.8,
+      "five_set_win_pct": 66.7,
+      "tb_win_pct": 59.8,
+      "bo3_avg_sets": 2.34
+    },
+    "muster": {
+      "atp250_win_pct": 70.2,
+      "overall_win_pct": 69.6,
+      "hard_win_pct": 58.4,
+      "clay_win_pct": 77.0,
+      "grass_win_pct": 44.4,
+      "top10_win_pct": 35.4,
+      "slam_win_pct": 67.0,
+      "upset_loss_pct": 23.9,
+      "tb_rate_per_set_pct": 12.1,
+      "games_in_lost_sets": 3.48,
+      "close_set_share_pct": 19.3,
+      "dom_break_set_pct": 37.5,
+      "str_set_vs_t30_pct": 64.5,
+      "five_set_win_pct": 65.4,
+      "tb_win_pct": 59.5,
+      "bo3_avg_sets": 2.33
+    },
+    "nadal": {
+      "atp250_win_pct": 80.7,
+      "overall_win_pct": 82.6,
+      "hard_win_pct": 76.8,
+      "clay_win_pct": 90.5,
+      "grass_win_pct": 79.2,
+      "top10_win_pct": 64.0,
+      "slam_win_pct": 87.7,
+      "upset_loss_pct": 9.8,
+      "tb_rate_per_set_pct": 13.0,
+      "games_in_lost_sets": 3.8,
+      "close_set_share_pct": 17.7,
+      "dom_break_set_pct": 46.3,
+      "str_set_vs_t30_pct": 66.9,
+      "five_set_win_pct": 68.4,
+      "tb_win_pct": 60.6,
+      "bo3_avg_sets": 2.26
+    },
+    "roddick": {
+      "atp250_win_pct": 79.1,
+      "overall_win_pct": 74.1,
+      "hard_win_pct": 75.2,
+      "clay_win_pct": 63.6,
+      "grass_win_pct": 79.6,
+      "top10_win_pct": 37.0,
+      "slam_win_pct": 74.4,
+      "upset_loss_pct": 15.2,
+      "tb_rate_per_set_pct": 23.1,
+      "games_in_lost_sets": 4.14,
+      "close_set_share_pct": 26.7,
+      "dom_break_set_pct": 34.1,
+      "str_set_vs_t30_pct": 63.3,
+      "five_set_win_pct": 44.8,
+      "tb_win_pct": 62.1,
+      "bo3_avg_sets": 2.28
+    },
+    "sampras": {
+      "atp250_win_pct": 78.4,
+      "overall_win_pct": 77.4,
+      "hard_win_pct": 79.4,
+      "clay_win_pct": 62.5,
+      "grass_win_pct": 83.5,
+      "top10_win_pct": 67.0,
+      "slam_win_pct": 84.2,
+      "upset_loss_pct": 15.0,
+      "tb_rate_per_set_pct": 19.6,
+      "games_in_lost_sets": 3.97,
+      "close_set_share_pct": 25.1,
+      "dom_break_set_pct": 36.7,
+      "str_set_vs_t30_pct": 59.2,
+      "five_set_win_pct": 68.8,
+      "tb_win_pct": 62.8,
+      "bo3_avg_sets": 2.34
+    },
+    "sinner": {
+      "atp250_win_pct": 76.7,
+      "overall_win_pct": 80.1,
+      "hard_win_pct": 82.0,
+      "clay_win_pct": 76.9,
+      "grass_win_pct": 74.4,
+      "top10_win_pct": 58.8,
+      "slam_win_pct": 80.9,
+      "upset_loss_pct": 13.8,
+      "tb_rate_per_set_pct": 15.1,
+      "games_in_lost_sets": 3.73,
+      "close_set_share_pct": 20.7,
+      "dom_break_set_pct": 40.9,
+      "str_set_vs_t30_pct": 68.1,
+      "five_set_win_pct": 33.3,
+      "tb_win_pct": 64.6,
+      "bo3_avg_sets": 2.29
+    },
+    "vilas": {
+      "atp250_win_pct": 77.2,
+      "overall_win_pct": 76.2,
+      "hard_win_pct": 68.2,
+      "clay_win_pct": 79.6,
+      "grass_win_pct": 72.2,
+      "top10_win_pct": 42.4,
+      "slam_win_pct": 75.4,
+      "upset_loss_pct": 16.4,
+      "tb_rate_per_set_pct": 8.7,
+      "games_in_lost_sets": 3.24,
+      "close_set_share_pct": 14.0,
+      "dom_break_set_pct": 45.0,
+      "str_set_vs_t30_pct": 65.8,
+      "five_set_win_pct": 57.7,
+      "tb_win_pct": 56.6,
+      "bo3_avg_sets": 2.24
+    },
+    "wawrinka": {
+      "atp250_win_pct": 58.3,
+      "overall_win_pct": 60.3,
+      "hard_win_pct": 60.4,
+      "clay_win_pct": 62.3,
+      "grass_win_pct": 50.0,
+      "top10_win_pct": 32.9,
+      "slam_win_pct": 68.7,
+      "upset_loss_pct": 30.4,
+      "tb_rate_per_set_pct": 19.7,
+      "games_in_lost_sets": 3.84,
+      "close_set_share_pct": 26.8,
+      "dom_break_set_pct": 27.6,
+      "str_set_vs_t30_pct": 60.6,
+      "five_set_win_pct": 53.4,
+      "tb_win_pct": 52.0,
+      "bo3_avg_sets": 2.4
+    }
+  },
+  "ground_truth_rankings": {
+    "overall_goat": [
+      "borg",
+      "federer",
+      "djokovic",
+      "alcaraz",
+      "nadal",
+      "lendl",
+      "laver",
+      "sinner",
+      "connors",
+      "sampras",
+      "mcenroe",
+      "becker",
+      "agassi",
+      "murray",
+      "edberg",
+      "vilas",
+      "roddick",
+      "del_potro",
+      "medvedev",
+      "kuerten",
+      "wawrinka",
+      "muster",
+      "isner",
+      "karlovic"
+    ],
+    "serve_dominance": [
+      "karlovic",
+      "isner",
+      "roddick",
+      "federer",
+      "sampras",
+      "wawrinka",
+      "kuerten",
+      "alcaraz",
+      "del_potro",
+      "djokovic",
+      "becker",
+      "sinner",
+      "edberg",
+      "nadal",
+      "medvedev",
+      "murray",
+      "mcenroe",
+      "agassi",
+      "lendl",
+      "connors",
+      "muster",
+      "laver",
+      "borg",
+      "vilas"
+    ],
+    "return_break_mastery": [
+      "lendl",
+      "mcenroe",
+      "connors",
+      "borg",
+      "nadal",
+      "vilas",
+      "djokovic",
+      "federer",
+      "sinner",
+      "alcaraz",
+      "agassi",
+      "medvedev",
+      "laver",
+      "muster",
+      "edberg",
+      "roddick",
+      "del_potro",
+      "murray",
+      "sampras",
+      "becker",
+      "wawrinka",
+      "kuerten",
+      "karlovic",
+      "isner"
+    ],
+    "surface_versatility": [
+      "djokovic",
+      "connors",
+      "borg",
+      "federer",
+      "alcaraz",
+      "lendl",
+      "del_potro",
+      "agassi",
+      "nadal",
+      "murray",
+      "sinner",
+      "laver",
+      "mcenroe",
+      "vilas",
+      "edberg",
+      "roddick",
+      "becker",
+      "wawrinka",
+      "sampras",
+      "isner",
+      "medvedev",
+      "kuerten",
+      "karlovic",
+      "muster"
+    ],
+    "clutch_over_expected": [
+      "alcaraz",
+      "muster",
+      "wawrinka",
+      "murray",
+      "karlovic",
+      "djokovic",
+      "del_potro",
+      "becker",
+      "sampras",
+      "borg",
+      "isner",
+      "edberg",
+      "mcenroe",
+      "laver",
+      "nadal",
+      "federer",
+      "vilas",
+      "agassi",
+      "sinner",
+      "kuerten",
+      "connors",
+      "medvedev",
+      "roddick",
+      "lendl"
+    ]
+  },
+  "ground_truth_scores": {
+    "overall_goat": {
+      "agassi": 0.2515,
+      "alcaraz": 0.9142,
+      "becker": 0.2538,
+      "borg": 1.2155,
+      "connors": 0.6074,
+      "del_potro": -0.5464,
+      "djokovic": 1.0787,
+      "edberg": -0.1371,
+      "federer": 1.1952,
+      "isner": -1.7944,
+      "karlovic": -2.3407,
+      "kuerten": -0.7955,
+      "laver": 0.6454,
+      "lendl": 0.6916,
+      "mcenroe": 0.4134,
+      "medvedev": -0.5563,
+      "murray": 0.1838,
+      "muster": -1.2117,
+      "nadal": 0.7433,
+      "roddick": -0.5208,
+      "sampras": 0.5774,
+      "sinner": 0.6248,
+      "vilas": -0.3643,
+      "wawrinka": -1.129
+    },
+    "serve_dominance": {
+      "agassi": -0.6096,
+      "alcaraz": 0.0966,
+      "becker": -0.0698,
+      "borg": -1.063,
+      "connors": -0.7347,
+      "del_potro": 0.0937,
+      "djokovic": 0.0087,
+      "edberg": -0.2487,
+      "federer": 0.474,
+      "isner": 2.491,
+      "karlovic": 2.993,
+      "kuerten": 0.15,
+      "laver": -0.8001,
+      "lendl": -0.6322,
+      "mcenroe": -0.4973,
+      "medvedev": -0.2871,
+      "murray": -0.3431,
+      "muster": -0.7507,
+      "nadal": -0.2689,
+      "roddick": 0.8754,
+      "sampras": 0.4411,
+      "sinner": -0.2165,
+      "vilas": -1.394,
+      "wawrinka": 0.2919
+    },
+    "return_break_mastery": {
+      "agassi": 0.1508,
+      "alcaraz": 0.3111,
+      "becker": -0.3722,
+      "borg": 0.9145,
+      "connors": 1.0086,
+      "del_potro": -0.2344,
+      "djokovic": 0.5643,
+      "edberg": 0.0024,
+      "federer": 0.5517,
+      "isner": -2.6171,
+      "karlovic": -2.4087,
+      "kuerten": -0.9312,
+      "laver": 0.0821,
+      "lendl": 1.2589,
+      "mcenroe": 1.1209,
+      "medvedev": 0.1489,
+      "murray": -0.2952,
+      "muster": 0.0817,
+      "nadal": 0.8193,
+      "roddick": -0.2207,
+      "sampras": -0.3115,
+      "sinner": 0.5382,
+      "vilas": 0.6625,
+      "wawrinka": -0.8251
+    },
+    "surface_versatility": {
+      "agassi": 0.5179,
+      "alcaraz": 0.7606,
+      "becker": -0.3885,
+      "borg": 1.0674,
+      "connors": 1.0768,
+      "del_potro": 0.6371,
+      "djokovic": 1.3116,
+      "edberg": -0.0717,
+      "federer": 0.8984,
+      "isner": -0.6276,
+      "karlovic": -1.689,
+      "kuerten": -1.5792,
+      "laver": 0.3423,
+      "lendl": 0.7201,
+      "mcenroe": 0.12,
+      "medvedev": -0.7221,
+      "murray": 0.454,
+      "muster": -2.1725,
+      "nadal": 0.4758,
+      "roddick": -0.3294,
+      "sampras": -0.6153,
+      "sinner": 0.3615,
+      "vilas": 0.0664,
+      "wawrinka": -0.6144
+    },
+    "clutch_over_expected": {
+      "agassi": -0.3804,
+      "alcaraz": 1.494,
+      "becker": 0.2618,
+      "borg": 0.2199,
+      "connors": -0.5995,
+      "del_potro": 0.2814,
+      "djokovic": 0.3924,
+      "edberg": 0.1304,
+      "federer": -0.3068,
+      "isner": 0.1404,
+      "karlovic": 0.3929,
+      "kuerten": -0.4206,
+      "laver": -0.2534,
+      "lendl": -0.8693,
+      "mcenroe": -0.0007,
+      "medvedev": -0.6564,
+      "murray": 0.4716,
+      "muster": 0.7217,
+      "nadal": -0.2539,
+      "roddick": -0.6899,
+      "sampras": 0.2221,
+      "sinner": -0.4133,
+      "vilas": -0.3729,
+      "wawrinka": 0.4886
+    }
+  },
+  "hard_confounder_pairs_overall": [
+    [
+      "djokovic",
+      "isner"
+    ],
+    [
+      "djokovic",
+      "karlovic"
+    ],
+    [
+      "djokovic",
+      "roddick"
+    ],
+    [
+      "djokovic",
+      "muster"
+    ],
+    [
+      "djokovic",
+      "vilas"
+    ],
+    [
+      "djokovic",
+      "kuerten"
+    ],
+    [
+      "federer",
+      "isner"
+    ],
+    [
+      "federer",
+      "karlovic"
+    ],
+    [
+      "federer",
+      "roddick"
+    ],
+    [
+      "federer",
+      "muster"
+    ],
+    [
+      "federer",
+      "vilas"
+    ],
+    [
+      "federer",
+      "kuerten"
+    ],
+    [
+      "nadal",
+      "isner"
+    ],
+    [
+      "nadal",
+      "karlovic"
+    ],
+    [
+      "nadal",
+      "roddick"
+    ],
+    [
+      "nadal",
+      "muster"
+    ],
+    [
+      "nadal",
+      "vilas"
+    ],
+    [
+      "nadal",
+      "kuerten"
+    ],
+    [
+      "borg",
+      "isner"
+    ],
+    [
+      "borg",
+      "karlovic"
+    ],
+    [
+      "borg",
+      "roddick"
+    ],
+    [
+      "borg",
+      "muster"
+    ],
+    [
+      "borg",
+      "vilas"
+    ],
+    [
+      "borg",
+      "kuerten"
+    ],
+    [
+      "laver",
+      "isner"
+    ],
+    [
+      "laver",
+      "karlovic"
+    ],
+    [
+      "laver",
+      "roddick"
+    ],
+    [
+      "laver",
+      "muster"
+    ],
+    [
+      "laver",
+      "vilas"
+    ],
+    [
+      "laver",
+      "kuerten"
+    ],
+    [
+      "sampras",
+      "isner"
+    ],
+    [
+      "sampras",
+      "karlovic"
+    ],
+    [
+      "sampras",
+      "roddick"
+    ],
+    [
+      "sampras",
+      "muster"
+    ],
+    [
+      "sampras",
+      "vilas"
+    ],
+    [
+      "sampras",
+      "kuerten"
+    ],
+    [
+      "agassi",
+      "isner"
+    ],
+    [
+      "agassi",
+      "karlovic"
+    ],
+    [
+      "agassi",
+      "roddick"
+    ],
+    [
+      "agassi",
+      "muster"
+    ],
+    [
+      "agassi",
+      "vilas"
+    ],
+    [
+      "agassi",
+      "kuerten"
+    ],
+    [
+      "lendl",
+      "isner"
+    ],
+    [
+      "lendl",
+      "karlovic"
+    ],
+    [
+      "lendl",
+      "roddick"
+    ],
+    [
+      "lendl",
+      "muster"
+    ],
+    [
+      "lendl",
+      "vilas"
+    ],
+    [
+      "lendl",
+      "kuerten"
+    ],
+    [
+      "mcenroe",
+      "isner"
+    ],
+    [
+      "mcenroe",
+      "karlovic"
+    ],
+    [
+      "mcenroe",
+      "roddick"
+    ],
+    [
+      "mcenroe",
+      "muster"
+    ],
+    [
+      "mcenroe",
+      "vilas"
+    ],
+    [
+      "mcenroe",
+      "kuerten"
+    ],
+    [
+      "connors",
+      "isner"
+    ],
+    [
+      "connors",
+      "karlovic"
+    ],
+    [
+      "connors",
+      "roddick"
+    ],
+    [
+      "connors",
+      "muster"
+    ],
+    [
+      "connors",
+      "vilas"
+    ],
+    [
+      "connors",
+      "kuerten"
+    ]
+  ],
+  "hard_confounder_pairs_versatility": [
+    [
+      "djokovic",
+      "muster"
+    ],
+    [
+      "djokovic",
+      "vilas"
+    ],
+    [
+      "djokovic",
+      "kuerten"
+    ],
+    [
+      "djokovic",
+      "isner"
+    ],
+    [
+      "djokovic",
+      "karlovic"
+    ],
+    [
+      "djokovic",
+      "sampras"
+    ],
+    [
+      "federer",
+      "muster"
+    ],
+    [
+      "federer",
+      "vilas"
+    ],
+    [
+      "federer",
+      "kuerten"
+    ],
+    [
+      "federer",
+      "isner"
+    ],
+    [
+      "federer",
+      "karlovic"
+    ],
+    [
+      "federer",
+      "sampras"
+    ],
+    [
+      "laver",
+      "muster"
+    ],
+    [
+      "laver",
+      "vilas"
+    ],
+    [
+      "laver",
+      "kuerten"
+    ],
+    [
+      "laver",
+      "isner"
+    ],
+    [
+      "laver",
+      "karlovic"
+    ],
+    [
+      "laver",
+      "sampras"
+    ],
+    [
+      "agassi",
+      "muster"
+    ],
+    [
+      "agassi",
+      "vilas"
+    ],
+    [
+      "agassi",
+      "kuerten"
+    ],
+    [
+      "agassi",
+      "isner"
+    ],
+    [
+      "agassi",
+      "karlovic"
+    ],
+    [
+      "agassi",
+      "sampras"
+    ],
+    [
+      "murray",
+      "muster"
+    ],
+    [
+      "murray",
+      "vilas"
+    ],
+    [
+      "murray",
+      "kuerten"
+    ],
+    [
+      "murray",
+      "isner"
+    ],
+    [
+      "murray",
+      "karlovic"
+    ],
+    [
+      "murray",
+      "sampras"
+    ],
+    [
+      "alcaraz",
+      "muster"
+    ],
+    [
+      "alcaraz",
+      "vilas"
+    ],
+    [
+      "alcaraz",
+      "kuerten"
+    ],
+    [
+      "alcaraz",
+      "isner"
+    ],
+    [
+      "alcaraz",
+      "karlovic"
+    ],
+    [
+      "alcaraz",
+      "sampras"
+    ],
+    [
+      "nadal",
+      "muster"
+    ],
+    [
+      "nadal",
+      "vilas"
+    ],
+    [
+      "nadal",
+      "kuerten"
+    ],
+    [
+      "nadal",
+      "isner"
+    ],
+    [
+      "nadal",
+      "karlovic"
+    ],
+    [
+      "nadal",
+      "sampras"
+    ],
+    [
+      "sinner",
+      "muster"
+    ],
+    [
+      "sinner",
+      "vilas"
+    ],
+    [
+      "sinner",
+      "kuerten"
+    ],
+    [
+      "sinner",
+      "isner"
+    ],
+    [
+      "sinner",
+      "karlovic"
+    ],
+    [
+      "sinner",
+      "sampras"
+    ]
+  ]
+}
